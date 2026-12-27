@@ -11,7 +11,7 @@ These licences cover what the author can license, and nothing more:
 
 - **Model outputs** (`data/outputs/`). The author claims no right on the models. Their licences are listed below. No clause about outputs was found on the pages read.
 - **Voices.** Voice identifiers and voice names in `frozen/petit-jeu/voix.json` are references to a third-party library. They give no right on these voices.
-- **Listening service.** A few short transcripts of our own sentences, produced by a third-party service, appear in `frozen/petit-jeu/signales.json`.
+- **Listening service.** A few short transcripts of our own sentences, produced by the transcription service of ElevenLabs, appear in `frozen/petit-jeu/signales.json`. They are shown as a record of the checks. They are not covered by CC BY 4.0, and nothing here gives more rights on them than the terms of that service.
 - **Product and company names** belong to their owners. They are used only to say what was tested. Nobody named here made, reviewed or endorsed this study.
 
 The audio is not published and is not covered by these licences. See [docs/SOUNDS.md](docs/SOUNDS.md).
