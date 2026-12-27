@@ -91,8 +91,21 @@ How to read them:
 ## Tested versions
 
 - **App:** commit [`cbeee7b6`](https://github.com/damione1/souffle/commit/cbeee7b663c0b27ad7e25a5e85a7be2441452ba0), merged into `develop` by [pull request #528](https://github.com/damione1/souffle/pull/528) (merge commit `248a72f7`), history unchanged.
-- **GigaAM v4:** [damgoe/gigaam-v4-streaming-onnx-int8](https://huggingface.co/damgoe/gigaam-v4-streaming-onnx-int8/tree/c7db75832de7ca690a6e643b9cd1757db56040ce), version `c7db7583`. The seven files measured in this study have the same sha256 as the published ones, checked on 26 December 2026. The frozen protocol calls this conversion "still private": that was true on its date, and the frozen file is not changed.
-- **All model files:** fingerprints in [checksums/tested-files/empreintes-modeles.txt](checksums/tested-files/empreintes-modeles.txt).
+- **Models:** the files are not in this repository. Each link opens the version whose model files have the same sha256 as the measured ones, checked on 27 December 2026.
+
+| Model | Files | Version | Files published by |
+|---|---|---|---|
+| Cohere Transcribe 2.0 Nano | [damgoe/cohere-transcribe-2.0-nano-onnx-int8](https://huggingface.co/damgoe/cohere-transcribe-2.0-nano-onnx-int8/tree/c34bf692ae11a1c134899d7ebecf25485557eff1) | `c34bf692` | me |
+| Parakeet Ultra | [damgoe/parakeet-ultra-onnx-int8](https://huggingface.co/damgoe/parakeet-ultra-onnx-int8/tree/3e80cb29da4443dcbbf81fb7c747ac288d9a69ef) | `3e80cb29` | me |
+| GigaAM v4 | [damgoe/gigaam-v4-streaming-onnx-int8](https://huggingface.co/damgoe/gigaam-v4-streaming-onnx-int8/tree/c7db75832de7ca690a6e643b9cd1757db56040ce) | `c7db7583` | me |
+| Parakeet TDT 0.6B v3 | [istupakov/parakeet-tdt-0.6b-v3-onnx](https://huggingface.co/istupakov/parakeet-tdt-0.6b-v3-onnx/tree/14bad591109f9512ad41f964d38c55b3c5d4a67e) | `14bad591` | istupakov |
+| Whisper Large V3 Turbo and Q5 | [ggerganov/whisper.cpp](https://huggingface.co/ggerganov/whisper.cpp/tree/5359861c739e955e79d9a303bcbc70fb988958b1) | `5359861c` | whisper.cpp |
+| Kyutai STT 1B | [kyutai/stt-1b-en_fr-candle](https://huggingface.co/kyutai/stt-1b-en_fr-candle/tree/095e38f6242006a93c2541149b181988397f5c7c) | `095e38f6` | Kyutai |
+| Kyutai STT 2.6B | [kyutai/stt-2.6b-en-candle](https://huggingface.co/kyutai/stt-2.6b-en-candle/tree/8d380a4d647cd8f67b22e58f50424c8bf04c182b) | `8d380a4d` | Kyutai |
+
+The first three are my own conversions of models made by Cohere Labs, Moondream (from an NVIDIA model) and the GigaAM team. The frozen protocol calls the GigaAM conversion "still private": that was true on its date, and the frozen file is not changed.
+
+All fingerprints: [checksums/tested-files/empreintes-modeles.txt](checksums/tested-files/empreintes-modeles.txt). For Parakeet v3, the main study uses the files under `v3nouveau`; the other v3 files are an older version.
 
 ## Licence
 

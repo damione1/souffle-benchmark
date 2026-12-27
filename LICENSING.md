@@ -23,9 +23,9 @@ As read on their Hugging Face pages in December 2026. No model file is included 
 | Model | Licence |
 |---|---|
 | Whisper Large V3 Turbo and Q5 (whisper.cpp files) | MIT |
-| Parakeet Ultra (int8 conversion), from Moondream, based on NVIDIA Parakeet | CC BY 4.0 |
+| Parakeet Ultra ([int8 conversion](https://huggingface.co/damgoe/parakeet-ultra-onnx-int8/tree/3e80cb29da4443dcbbf81fb7c747ac288d9a69ef)), from Moondream, based on NVIDIA Parakeet | CC BY 4.0 |
 | Parakeet TDT 0.6B v3 (ONNX conversion) | CC BY 4.0 |
-| Cohere Transcribe 2.0 Nano (int8 conversion) | Apache-2.0 |
+| Cohere Transcribe 2.0 Nano ([int8 conversion](https://huggingface.co/damgoe/cohere-transcribe-2.0-nano-onnx-int8/tree/c34bf692ae11a1c134899d7ebecf25485557eff1)) | Apache-2.0 |
 | GigaAM v4 ([int8 conversion](https://huggingface.co/damgoe/gigaam-v4-streaming-onnx-int8/tree/c7db75832de7ca690a6e643b9cd1757db56040ce)) | MIT |
 | Kyutai STT 1B and 2.6B | CC BY 4.0 |
 
