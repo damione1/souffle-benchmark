@@ -4,7 +4,7 @@ Which speech recognition model should a macOS dictation app use by default, in e
 
 Author: Damien Goehrig ([damione1](https://github.com/damione1)), who makes Soufflé.
 
-**Status of the results: see [RESULTS_STATUS.md](RESULTS_STATUS.md).** Read them on the Soufflé site: [results](https://usesouffle.app/benchmark/) and [how the study was made](https://usesouffle.app/benchmark/study/), also [in French](https://usesouffle.app/fr/benchmark/).
+**Status of the results: see [RESULTS_STATUS.md](RESULTS_STATUS.md).** Read them on the Soufflé site: [results](https://usesouffle.app/benchmark/) and [how the study was made](https://usesouffle.app/research/synthetic-speech-benchmark/), also [in French](https://usesouffle.app/fr/benchmark/).
 
 ## Read this first
 
