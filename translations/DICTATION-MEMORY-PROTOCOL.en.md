@@ -2,7 +2,7 @@
 
 > **English translation, for reading only.** The French original is the reference: [`memory-protocols/PROTOCOLE-DICTEE.md`](../memory-protocols/PROTOCOLE-DICTEE.md), sha256 `0ae9c9276490e273962513259a45658b7e506c23504bf031e2005a8c7bfe56c6`. Translated with an AI tool, not checked by a professional translator. Known mistakes of the original are kept here; see the [deviations](../deviations/DEVIATIONS.en.md).
 
-Addition to PROTOCOLE-MEMOIRE.md, written before the series. Added because the author allowed the microphone for the bench copy of the app on 25 December at about 18:38, by clicking himself.
+Addition to PROTOCOLE-MEMOIRE.md, written before the series. Added on 25 December, once the bench copy of the app had access to the microphone. (Sentence shortened in this translation.)
 
 **Question.** How much memory does the real app take at the highest point of a dictation, for each model?
 
