@@ -1,0 +1,43 @@
+départ/rivaux | rivaux | groupement | égalité, non prouvé, remplacé (%)
+1.3 1.3 | 2 | aucun | 100 0 0
+1.3 1.3 | 2 | 1 | 98 1 1
+1.3 1.3 | 2 | 0.3 | 94 5 0
+1.3 1.3 | 2 | 0.1 | 75 25 0
+1.3 1.3 | 5 | aucun | 100 0 0
+1.3 1.3 | 5 | 1 | 98 0 1
+1.3 1.3 | 5 | 0.3 | 94 5 1
+1.3 1.3 | 5 | 0.1 | 76 24 1
+1.6 1.15 | 2 | aucun | 92 4 4
+1.6 1.15 | 2 | 1 | 86 9 5
+1.6 1.15 | 2 | 0.3 | 74 22 5
+1.6 1.15 | 2 | 0.1 | 52 46 2
+1.6 1.15 | 5 | aucun | 92 2 6
+1.6 1.15 | 5 | 1 | 86 6 8
+1.6 1.15 | 5 | 0.3 | 69 18 14
+1.6 1.15 | 5 | 0.1 | 44 46 10
+2.6 1.3 | 2 | aucun | 22 24 53
+2.6 1.3 | 2 | 1 | 16 45 39
+2.6 1.3 | 2 | 0.3 | 18 54 28
+2.6 1.3 | 2 | 0.1 | 14 70 16
+2.6 1.3 | 5 | aucun | 14 13 72
+2.6 1.3 | 5 | 1 | 15 22 62
+2.6 1.3 | 5 | 0.3 | 12 38 50
+2.6 1.3 | 5 | 0.1 | 18 56 26
+3.3 1.3 | 2 | aucun | 0 10 90
+3.3 1.3 | 2 | 1 | 2 15 84
+3.3 1.3 | 2 | 0.3 | 4 40 56
+3.3 1.3 | 2 | 0.1 | 4 61 36
+3.3 1.3 | 5 | aucun | 1 2 97
+3.3 1.3 | 5 | 1 | 2 8 89
+3.3 1.3 | 5 | 0.3 | 3 24 72
+3.3 1.3 | 5 | 0.1 | 6 48 47
+réel fr kyutai-1b fautes 21 phrases fausses 19
+réel fr nano fautes 14 phrases fausses 10
+réel fr parakeet-ultra fautes 14 phrases fausses 13
+réel fr parakeet-v3-nouveau fautes 27 phrases fausses 24
+réel fr whisper-q5 fautes 15 phrases fausses 12
+réel fr whisper-turbo fautes 14 phrases fausses 12
+simulé 1,3 %, groupement aucun fautes par phrase fausse 1.09
+simulé 1,3 %, groupement 1 fautes par phrase fausse 1.15
+simulé 1,3 %, groupement 0.3 fautes par phrase fausse 1.33
+simulé 1,3 %, groupement 0.1 fautes par phrase fausse 1.74

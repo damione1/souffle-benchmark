@@ -1,0 +1,45 @@
+{
+ "note": "Écritures peut-être justes, absentes de la liste gelée. Jugées par l'outil automatique des mesures (un outil, pas une personne) sur erreurs-sans-modele.tsv, sans voir le nom des modèles, après l'ouverture. Servent seulement au quatrième chiffre, « après relecture ». À confirmer par une personne.",
+ "sures": {
+  "fr": {
+   "C18": [
+    "A quelle heure ferme la pharmacie ?"
+   ],
+   "V16": [
+    "Où est la gare ? A gauche, après le pont."
+   ]
+  },
+  "en": {
+   "L08": [
+    "The wind knocked a branch on to the roof of the car, but luckily nobody was in the street."
+   ]
+  },
+  "de": {
+   "L15": [
+    "Sie lernt seit dem Frühling Klavierspielen und übt jeden Abend nach dem Essen."
+   ]
+  },
+  "pt-BR": {
+   "N19": [
+    "Sobraram 3 quartos do bolo."
+   ],
+   "N27": [
+    "O jogo terminou 3x1."
+   ]
+  },
+  "ru": {
+   "N07": [
+    "Температура упала до минус 5°."
+   ],
+   "N19": [
+    "Осталось 3 четверти торта."
+   ]
+  }
+ },
+ "douteuses": [
+  "heure écrite avec une espace avant les deux-points : 14 :30 (toutes les langues)",
+  "ukrainien : й et і comme mot seul, йти et іти, jugés équivalents",
+  "français N22 : pourcent en un mot"
+ ],
+ "refusees": "Noms propres qui sonnent pareil (Margot, Teissier, Thorsten, Yannick, Theo) : la phrase gelée donne une seule écriture, donc erreur pour tous les modèles. Autres formes du verbe (Installiere, Instale, Coloque), mots coupés ou collés, accents oubliés : erreurs."
+}

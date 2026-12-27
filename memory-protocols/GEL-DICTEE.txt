@@ -1,0 +1,8 @@
+Gelé le 2026-12-25 18:41:43 -0500, avant la première dictée comptée.
+0ae9c9276490e273962513259a45658b7e506c23504bf031e2005a8c7bfe56c6  ../PROTOCOLE-DICTEE.md
+9a1ff91ed9b255543bfae2340b574610aee0cc9fbcb3ac9a34ea13813ca580f7  app_dictee.py
+5ff7276a310f1d6a8ba8344d1bdc5b6031dd526578fa068f83a469e403b346f9  serie_dictee.py
+21b790237eb1d49614f7d9e32326d34b5d4823286e4b55bfabe39d34a30d4d1f  jouer_liste.py
+6a66b1bfd3ce83b05283535cdef1f480f5ff527ed4553cb7c63263fd6ff45fb8  presse.py
+Ordre 35s : [["parakeet-ultra", "gigaam", "kyutai-1b", "whisper-turbo", "parakeet-v3-nouveau", "whisper-q5", "kyutai-2.6b-en", "nano"], ["parakeet-v3-nouveau", "whisper-turbo", "kyutai-2.6b-en", "nano", "kyutai-1b", "parakeet-ultra", "whisper-q5", "gigaam"], ["kyutai-2.6b-en", "whisper-turbo", "parakeet-v3-nouveau", "nano", "kyutai-1b", "gigaam", "parakeet-ultra", "whisper-q5"], ["kyutai-2.6b-en", "nano", "whisper-q5", "kyutai-1b", "gigaam", "parakeet-ultra", "whisper-turbo", "parakeet-v3-nouveau"], ["parakeet-ultra", "whisper-turbo", "gigaam", "kyutai-2.6b-en", "whisper-q5", "kyutai-1b", "nano", "parakeet-v3-nouveau"]]
+Ordre 609s : [["whisper-q5", "whisper-turbo", "nano", "parakeet-ultra", "kyutai-1b", "parakeet-v3-nouveau", "kyutai-2.6b-en", "gigaam"], ["nano", "whisper-turbo", "gigaam", "whisper-q5", "parakeet-ultra", "kyutai-2.6b-en", "kyutai-1b", "parakeet-v3-nouveau"], ["whisper-q5", "parakeet-ultra", "gigaam", "kyutai-2.6b-en", "parakeet-v3-nouveau", "nano", "kyutai-1b", "whisper-turbo"]]

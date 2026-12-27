@@ -1,0 +1,8 @@
+langue-auto-nano : 1280 lignes, attendu 1280, manque 0, en trop 0, doubles 0, erreurs {}, vides {}
+langue-auto-whisper-q5 : 1600 lignes, attendu 1600, manque 0, en trop 0, doubles 0, erreurs {}, vides {}
+langue-auto-whisper-turbo : 1600 lignes, attendu 1600, manque 0, en trop 0, doubles 0, erreurs {}, vides {}
+langue-imposee-nano : 1280 lignes, attendu 1280, manque 0, en trop 0, doubles 0, erreurs {}, vides {}
+langue-imposee-whisper-q5 : 1600 lignes, attendu 1600, manque 0, en trop 0, doubles 0, erreurs {}, vides {}
+langue-imposee-whisper-turbo : 1600 lignes, attendu 1600, manque 0, en trop 0, doubles 0, erreurs {}, vides {}
+propre : 8692 lignes, attendu 8692, manque 0, en trop 0, doubles 0, erreurs {}, vides {}
+variantes : 16960 lignes, attendu 16960, manque 0, en trop 0, doubles 0, erreurs {}, vides {('whisper-turbo', 'fr'): 1, ('whisper-q5', 'fr'): 1, ('whisper-turbo', 'en'): 3, ('whisper-q5', 'en'): 4, ('whisper-turbo', 'ru'): 1, ('whisper-q5', 'ru'): 1, ('whisper-turbo', 'uk'): 3, ('whisper-q5', 'uk'): 2, ('whisper-turbo', 'de'): 1, ('whisper-q5', 'de'): 1, ('whisper-turbo', 'es'): 5, ('whisper-q5', 'es'): 5, ('whisper-turbo', 'it'): 1, ('whisper-q5', 'it'): 1, ('whisper-q5', 'nl'): 2, ('whisper-turbo', 'nl'): 1, ('whisper-turbo', 'pl'): 3, ('whisper-q5', 'pl'): 3, ('whisper-turbo', 'pt-BR'): 1, ('whisper-q5', 'pt-BR'): 1}

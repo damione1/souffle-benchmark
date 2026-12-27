@@ -1,0 +1,9 @@
+# Empreintes des mesures brutes de la phase B, prises le 2026-12-26 17:52:23 -0500, avant tout calcul de taux d'erreur
+d2e999f17c5e36a02bf869ab1cce18b33a3be3f372439f9160d7b209af8bdc45  langue-auto-nano.jsonl
+9b2e07d6c3409d9469aab155de32ac1dda290327cb0410d7d5669d82a2b1d2dc  langue-auto-whisper-q5.jsonl
+0ef7e0625a0d079fd01f65b25be540b1069e4727fa07f9e0618f1aaea45b2c98  langue-auto-whisper-turbo.jsonl
+bc1751641e1a60bd90269529e422e48a00d3a7b44c4dff427ee2f24d3786c0ad  langue-imposee-nano.jsonl
+eaf090b1c96f02efc77fc082bd183bdfc3e380dab4d3661eaed9d9f9847a5b8c  langue-imposee-whisper-q5.jsonl
+1fd224da34dd3c046e45786513503e77e9128494883be27ef59d5e95863448af  langue-imposee-whisper-turbo.jsonl
+b6563ec75c0bdea45aa23858e9a074b4ccecd0e9f28364d9d7531f084810825b  propre.jsonl
+cdae17de0eddbf76f7b056a181daa49c42c8ead0d930f0c3d5ff7af33635d931  variantes.jsonl

@@ -1,0 +1,838 @@
+{
+ "apres_relecture": {
+  "fr": {
+   "principale": {
+    "erreurs": {
+     "whisper-turbo": 14,
+     "whisper-q5": 15,
+     "parakeet-ultra": 14,
+     "parakeet-v3-nouveau": 27,
+     "nano": 14,
+     "kyutai-1b": 21
+    },
+    "taux": {
+     "whisper-turbo": 0.8934269304403318,
+     "whisper-q5": 0.9572431397574984,
+     "parakeet-ultra": 0.8934269304403318,
+     "parakeet-v3-nouveau": 1.723037651563497,
+     "nano": 0.8934269304403318,
+     "kyutai-1b": 1.3401403956604978
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures": {
+    "erreurs": {
+     "whisper-turbo": 13,
+     "whisper-q5": 14,
+     "parakeet-ultra": 14,
+     "parakeet-v3-nouveau": 26,
+     "nano": 14,
+     "kyutai-1b": 21
+    },
+    "taux": {
+     "whisper-turbo": 0.8296107211231653,
+     "whisper-q5": 0.8934269304403318,
+     "parakeet-ultra": 0.8934269304403318,
+     "parakeet-v3-nouveau": 1.6592214422463305,
+     "nano": 0.8934269304403318,
+     "kyutai-1b": 1.3401403956604978
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures et douteuses": {
+    "erreurs": {
+     "whisper-turbo": 13,
+     "whisper-q5": 14,
+     "parakeet-ultra": 14,
+     "parakeet-v3-nouveau": 24,
+     "nano": 14,
+     "kyutai-1b": 21
+    },
+    "taux": {
+     "whisper-turbo": 0.8296107211231653,
+     "whisper-q5": 0.8934269304403318,
+     "parakeet-ultra": 0.8934269304403318,
+     "parakeet-v3-nouveau": 1.5315890236119976,
+     "nano": 0.8934269304403318,
+     "kyutai-1b": 1.3401403956604978
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   }
+  },
+  "en": {
+   "principale": {
+    "erreurs": {
+     "whisper-turbo": 10,
+     "whisper-q5": 8,
+     "parakeet-ultra": 11,
+     "parakeet-v3-nouveau": 20,
+     "nano": 9,
+     "gigaam": 23,
+     "kyutai-1b": 12,
+     "kyutai-2.6b-en": 12
+    },
+    "taux": {
+     "whisper-turbo": 0.6738544474393531,
+     "whisper-q5": 0.5390835579514824,
+     "parakeet-ultra": 0.7412398921832885,
+     "parakeet-v3-nouveau": 1.3477088948787062,
+     "nano": 0.6064690026954178,
+     "gigaam": 1.5498652291105122,
+     "kyutai-1b": 0.8086253369272237,
+     "kyutai-2.6b-en": 0.8086253369272237
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures": {
+    "erreurs": {
+     "whisper-turbo": 10,
+     "whisper-q5": 8,
+     "parakeet-ultra": 11,
+     "parakeet-v3-nouveau": 20,
+     "nano": 9,
+     "gigaam": 23,
+     "kyutai-1b": 12,
+     "kyutai-2.6b-en": 10
+    },
+    "taux": {
+     "whisper-turbo": 0.6738544474393531,
+     "whisper-q5": 0.5390835579514824,
+     "parakeet-ultra": 0.7412398921832885,
+     "parakeet-v3-nouveau": 1.3477088948787062,
+     "nano": 0.6064690026954178,
+     "gigaam": 1.5498652291105122,
+     "kyutai-1b": 0.8086253369272237,
+     "kyutai-2.6b-en": 0.6738544474393531
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures et douteuses": {
+    "erreurs": {
+     "whisper-turbo": 10,
+     "whisper-q5": 8,
+     "parakeet-ultra": 9,
+     "parakeet-v3-nouveau": 20,
+     "nano": 9,
+     "gigaam": 23,
+     "kyutai-1b": 12,
+     "kyutai-2.6b-en": 10
+    },
+    "taux": {
+     "whisper-turbo": 0.6738544474393531,
+     "whisper-q5": 0.5390835579514824,
+     "parakeet-ultra": 0.6064690026954178,
+     "parakeet-v3-nouveau": 1.3477088948787062,
+     "nano": 0.6064690026954178,
+     "gigaam": 1.5498652291105122,
+     "kyutai-1b": 0.8086253369272237,
+     "kyutai-2.6b-en": 0.6738544474393531
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   }
+  },
+  "de": {
+   "principale": {
+    "erreurs": {
+     "whisper-turbo": 23,
+     "whisper-q5": 24,
+     "parakeet-ultra": 19,
+     "parakeet-v3-nouveau": 30,
+     "nano": 11
+    },
+    "taux": {
+     "whisper-turbo": 1.5894955079474775,
+     "whisper-q5": 1.65860400829302,
+     "parakeet-ultra": 1.3130615065653075,
+     "parakeet-v3-nouveau": 2.073255010366275,
+     "nano": 0.7601935038009675
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures": {
+    "erreurs": {
+     "whisper-turbo": 23,
+     "whisper-q5": 22,
+     "parakeet-ultra": 19,
+     "parakeet-v3-nouveau": 28,
+     "nano": 11
+    },
+    "taux": {
+     "whisper-turbo": 1.5894955079474775,
+     "whisper-q5": 1.520387007601935,
+     "parakeet-ultra": 1.3130615065653075,
+     "parakeet-v3-nouveau": 1.93503800967519,
+     "nano": 0.7601935038009675
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures et douteuses": {
+    "erreurs": {
+     "whisper-turbo": 23,
+     "whisper-q5": 22,
+     "parakeet-ultra": 19,
+     "parakeet-v3-nouveau": 28,
+     "nano": 11
+    },
+    "taux": {
+     "whisper-turbo": 1.5894955079474775,
+     "whisper-q5": 1.520387007601935,
+     "parakeet-ultra": 1.3130615065653075,
+     "parakeet-v3-nouveau": 1.93503800967519,
+     "nano": 0.7601935038009675
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   }
+  },
+  "es": {
+   "principale": {
+    "erreurs": {
+     "whisper-turbo": 19,
+     "whisper-q5": 16,
+     "parakeet-ultra": 9,
+     "parakeet-v3-nouveau": 22,
+     "nano": 7
+    },
+    "taux": {
+     "whisper-turbo": 1.307639366827254,
+     "whisper-q5": 1.1011699931176875,
+     "parakeet-ultra": 0.6194081211286993,
+     "parakeet-v3-nouveau": 1.5141087405368203,
+     "nano": 0.4817618719889883
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures": {
+    "erreurs": {
+     "whisper-turbo": 19,
+     "whisper-q5": 16,
+     "parakeet-ultra": 9,
+     "parakeet-v3-nouveau": 22,
+     "nano": 7
+    },
+    "taux": {
+     "whisper-turbo": 1.307639366827254,
+     "whisper-q5": 1.1011699931176875,
+     "parakeet-ultra": 0.6194081211286993,
+     "parakeet-v3-nouveau": 1.5141087405368203,
+     "nano": 0.4817618719889883
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures et douteuses": {
+    "erreurs": {
+     "whisper-turbo": 19,
+     "whisper-q5": 16,
+     "parakeet-ultra": 9,
+     "parakeet-v3-nouveau": 22,
+     "nano": 7
+    },
+    "taux": {
+     "whisper-turbo": 1.307639366827254,
+     "whisper-q5": 1.1011699931176875,
+     "parakeet-ultra": 0.6194081211286993,
+     "parakeet-v3-nouveau": 1.5141087405368203,
+     "nano": 0.4817618719889883
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   }
+  },
+  "it": {
+   "principale": {
+    "erreurs": {
+     "whisper-turbo": 18,
+     "whisper-q5": 18,
+     "parakeet-ultra": 9,
+     "parakeet-v3-nouveau": 20,
+     "nano": 9
+    },
+    "taux": {
+     "whisper-turbo": 1.2949640287769784,
+     "whisper-q5": 1.2949640287769784,
+     "parakeet-ultra": 0.6474820143884892,
+     "parakeet-v3-nouveau": 1.4388489208633093,
+     "nano": 0.6474820143884892
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures": {
+    "erreurs": {
+     "whisper-turbo": 18,
+     "whisper-q5": 18,
+     "parakeet-ultra": 9,
+     "parakeet-v3-nouveau": 20,
+     "nano": 9
+    },
+    "taux": {
+     "whisper-turbo": 1.2949640287769784,
+     "whisper-q5": 1.2949640287769784,
+     "parakeet-ultra": 0.6474820143884892,
+     "parakeet-v3-nouveau": 1.4388489208633093,
+     "nano": 0.6474820143884892
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures et douteuses": {
+    "erreurs": {
+     "whisper-turbo": 18,
+     "whisper-q5": 18,
+     "parakeet-ultra": 9,
+     "parakeet-v3-nouveau": 20,
+     "nano": 9
+    },
+    "taux": {
+     "whisper-turbo": 1.2949640287769784,
+     "whisper-q5": 1.2949640287769784,
+     "parakeet-ultra": 0.6474820143884892,
+     "parakeet-v3-nouveau": 1.4388489208633093,
+     "nano": 0.6474820143884892
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   }
+  },
+  "nl": {
+   "principale": {
+    "erreurs": {
+     "whisper-turbo": 30,
+     "whisper-q5": 26,
+     "parakeet-ultra": 37,
+     "parakeet-v3-nouveau": 50,
+     "nano": 21
+    },
+    "taux": {
+     "whisper-turbo": 2.028397565922921,
+     "whisper-q5": 1.7579445571331982,
+     "parakeet-ultra": 2.501690331304936,
+     "parakeet-v3-nouveau": 3.3806626098715347,
+     "nano": 1.4198782961460445
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures": {
+    "erreurs": {
+     "whisper-turbo": 30,
+     "whisper-q5": 26,
+     "parakeet-ultra": 37,
+     "parakeet-v3-nouveau": 50,
+     "nano": 21
+    },
+    "taux": {
+     "whisper-turbo": 2.028397565922921,
+     "whisper-q5": 1.7579445571331982,
+     "parakeet-ultra": 2.501690331304936,
+     "parakeet-v3-nouveau": 3.3806626098715347,
+     "nano": 1.4198782961460445
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures et douteuses": {
+    "erreurs": {
+     "whisper-turbo": 30,
+     "whisper-q5": 26,
+     "parakeet-ultra": 37,
+     "parakeet-v3-nouveau": 50,
+     "nano": 21
+    },
+    "taux": {
+     "whisper-turbo": 2.028397565922921,
+     "whisper-q5": 1.7579445571331982,
+     "parakeet-ultra": 2.501690331304936,
+     "parakeet-v3-nouveau": 3.3806626098715347,
+     "nano": 1.4198782961460445
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   }
+  },
+  "pl": {
+   "principale": {
+    "erreurs": {
+     "whisper-turbo": 16,
+     "whisper-q5": 15,
+     "parakeet-ultra": 25,
+     "parakeet-v3-nouveau": 37,
+     "nano": 17
+    },
+    "taux": {
+     "whisper-turbo": 1.3781223083548666,
+     "whisper-q5": 1.2919896640826873,
+     "parakeet-ultra": 2.153316106804479,
+     "parakeet-v3-nouveau": 3.1869078380706286,
+     "nano": 1.4642549526270456
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures": {
+    "erreurs": {
+     "whisper-turbo": 16,
+     "whisper-q5": 15,
+     "parakeet-ultra": 25,
+     "parakeet-v3-nouveau": 37,
+     "nano": 17
+    },
+    "taux": {
+     "whisper-turbo": 1.3781223083548666,
+     "whisper-q5": 1.2919896640826873,
+     "parakeet-ultra": 2.153316106804479,
+     "parakeet-v3-nouveau": 3.1869078380706286,
+     "nano": 1.4642549526270456
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures et douteuses": {
+    "erreurs": {
+     "whisper-turbo": 16,
+     "whisper-q5": 15,
+     "parakeet-ultra": 21,
+     "parakeet-v3-nouveau": 35,
+     "nano": 17
+    },
+    "taux": {
+     "whisper-turbo": 1.3781223083548666,
+     "whisper-q5": 1.2919896640826873,
+     "parakeet-ultra": 1.8087855297157622,
+     "parakeet-v3-nouveau": 3.0146425495262705,
+     "nano": 1.4642549526270456
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   }
+  },
+  "pt-BR": {
+   "principale": {
+    "erreurs": {
+     "whisper-turbo": 32,
+     "whisper-q5": 31,
+     "parakeet-ultra": 16,
+     "parakeet-v3-nouveau": 31,
+     "nano": 15
+    },
+    "taux": {
+     "whisper-turbo": 2.1798365122615806,
+     "whisper-q5": 2.111716621253406,
+     "parakeet-ultra": 1.0899182561307903,
+     "parakeet-v3-nouveau": 2.111716621253406,
+     "nano": 1.021798365122616
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures": {
+    "erreurs": {
+     "whisper-turbo": 31,
+     "whisper-q5": 30,
+     "parakeet-ultra": 16,
+     "parakeet-v3-nouveau": 30,
+     "nano": 15
+    },
+    "taux": {
+     "whisper-turbo": 2.111716621253406,
+     "whisper-q5": 2.043596730245232,
+     "parakeet-ultra": 1.0899182561307903,
+     "parakeet-v3-nouveau": 2.043596730245232,
+     "nano": 1.021798365122616
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   },
+   "sures et douteuses": {
+    "erreurs": {
+     "whisper-turbo": 31,
+     "whisper-q5": 30,
+     "parakeet-ultra": 15,
+     "parakeet-v3-nouveau": 30,
+     "nano": 15
+    },
+    "taux": {
+     "whisper-turbo": 2.111716621253406,
+     "whisper-q5": 2.043596730245232,
+     "parakeet-ultra": 1.021798365122616,
+     "parakeet-v3-nouveau": 2.043596730245232,
+     "nano": 1.021798365122616
+    },
+    "choix": "nano",
+    "conclusion": "à égalité"
+   }
+  },
+  "ru": {
+   "principale": {
+    "erreurs": {
+     "whisper-turbo": 21,
+     "whisper-q5": 21,
+     "parakeet-ultra": 10,
+     "parakeet-v3-nouveau": 18,
+     "gigaam": 5
+    },
+    "taux": {
+     "whisper-turbo": 1.8453427065026362,
+     "whisper-q5": 1.8453427065026362,
+     "parakeet-ultra": 0.8787346221441125,
+     "parakeet-v3-nouveau": 1.5817223198594024,
+     "gigaam": 0.43936731107205623
+    },
+    "choix": "gigaam",
+    "conclusion": "à égalité"
+   },
+   "sures": {
+    "erreurs": {
+     "whisper-turbo": 20,
+     "whisper-q5": 20,
+     "parakeet-ultra": 10,
+     "parakeet-v3-nouveau": 18,
+     "gigaam": 4
+    },
+    "taux": {
+     "whisper-turbo": 1.757469244288225,
+     "whisper-q5": 1.757469244288225,
+     "parakeet-ultra": 0.8787346221441125,
+     "parakeet-v3-nouveau": 1.5817223198594024,
+     "gigaam": 0.351493848857645
+    },
+    "choix": "gigaam",
+    "conclusion": "à égalité"
+   },
+   "sures et douteuses": {
+    "erreurs": {
+     "whisper-turbo": 20,
+     "whisper-q5": 20,
+     "parakeet-ultra": 10,
+     "parakeet-v3-nouveau": 18,
+     "gigaam": 4
+    },
+    "taux": {
+     "whisper-turbo": 1.757469244288225,
+     "whisper-q5": 1.757469244288225,
+     "parakeet-ultra": 0.8787346221441125,
+     "parakeet-v3-nouveau": 1.5817223198594024,
+     "gigaam": 0.351493848857645
+    },
+    "choix": "gigaam",
+    "conclusion": "à égalité"
+   }
+  },
+  "uk": {
+   "principale": {
+    "erreurs": {
+     "whisper-turbo": 57,
+     "whisper-q5": 56,
+     "parakeet-ultra": 29,
+     "parakeet-v3-nouveau": 42
+    },
+    "taux": {
+     "whisper-turbo": 5.080213903743315,
+     "whisper-q5": 4.991087344028521,
+     "parakeet-ultra": 2.584670231729055,
+     "parakeet-v3-nouveau": 3.7433155080213902
+    },
+    "choix": "parakeet-ultra",
+    "conclusion": "à égalité"
+   },
+   "sures": {
+    "erreurs": {
+     "whisper-turbo": 57,
+     "whisper-q5": 56,
+     "parakeet-ultra": 29,
+     "parakeet-v3-nouveau": 42
+    },
+    "taux": {
+     "whisper-turbo": 5.080213903743315,
+     "whisper-q5": 4.991087344028521,
+     "parakeet-ultra": 2.584670231729055,
+     "parakeet-v3-nouveau": 3.7433155080213902
+    },
+    "choix": "parakeet-ultra",
+    "conclusion": "à égalité"
+   },
+   "sures et douteuses": {
+    "erreurs": {
+     "whisper-turbo": 50,
+     "whisper-q5": 48,
+     "parakeet-ultra": 27,
+     "parakeet-v3-nouveau": 41
+    },
+    "taux": {
+     "whisper-turbo": 4.45632798573975,
+     "whisper-q5": 4.278074866310161,
+     "parakeet-ultra": 2.406417112299465,
+     "parakeet-v3-nouveau": 3.6541889483065955
+    },
+    "choix": "parakeet-ultra",
+    "conclusion": "à égalité"
+   }
+  }
+ },
+ "exploratoire": {
+  "phrases_avec_mots_ajoutes_a_la_fin": {
+   "parakeet-ultra": {
+    "propre": 17,
+    "propre, sons de 4,5 s ou plus": 16,
+    "bruit": 7
+   },
+   "parakeet-v3-nouveau": {
+    "propre": 70,
+    "propre, sons de 4,5 s ou plus": 70,
+    "bruit": 9
+   },
+   "nano": {
+    "propre": 25,
+    "propre, sons de 4,5 s ou plus": 25,
+    "bruit": 7
+   },
+   "whisper-turbo": {
+    "propre": 45,
+    "propre, sons de 4,5 s ou plus": 45,
+    "bruit": 14
+   },
+   "whisper-q5": {
+    "propre": 44,
+    "propre, sons de 4,5 s ou plus": 44,
+    "bruit": 13
+   }
+  },
+  "par_modele": {
+   "whisper-turbo": {
+    "phrases": 1600,
+    "erreurs": 240,
+    "phrases fausses": 140,
+    "erreurs type C": 17,
+    "erreurs type L": 137,
+    "erreurs type P": 36,
+    "erreurs type V": 12,
+    "phrases justes avec des mots ajoutés à la fin": 45,
+    "erreurs de ces mots ajoutés": 77,
+    "mots ajoutés, en": 5,
+    "mots ajoutés, de": 14,
+    "erreurs type A": 21,
+    "mots ajoutés, es": 13,
+    "mots ajoutés, it": 10,
+    "erreurs type N": 17,
+    "mots ajoutés, nl": 1,
+    "mots ajoutés, pl": 8,
+    "mots ajoutés, pt-BR": 8,
+    "mots ajoutés, ru": 12,
+    "mots ajoutés, uk": 6
+   },
+   "whisper-q5": {
+    "phrases": 1600,
+    "erreurs": 230,
+    "phrases fausses": 141,
+    "erreurs type C": 19,
+    "erreurs type P": 38,
+    "erreurs type V": 11,
+    "phrases justes avec des mots ajoutés à la fin": 44,
+    "erreurs de ces mots ajoutés": 76,
+    "mots ajoutés, en": 3,
+    "erreurs type L": 133,
+    "mots ajoutés, de": 14,
+    "erreurs type A": 19,
+    "mots ajoutés, es": 13,
+    "mots ajoutés, it": 10,
+    "erreurs type N": 10,
+    "mots ajoutés, nl": 1,
+    "mots ajoutés, pl": 8,
+    "mots ajoutés, pt-BR": 9,
+    "mots ajoutés, ru": 12,
+    "mots ajoutés, uk": 6
+   },
+   "parakeet-ultra": {
+    "phrases": 1600,
+    "erreurs": 179,
+    "phrases fausses": 137,
+    "erreurs type C": 10,
+    "phrases justes avec des mots ajoutés à la fin": 17,
+    "erreurs de ces mots ajoutés": 21,
+    "mots ajoutés, fr": 1,
+    "erreurs type L": 73,
+    "erreurs type N": 28,
+    "erreurs type P": 46,
+    "erreurs type V": 11,
+    "mots ajoutés, en": 4,
+    "textes avec <unk>": 6,
+    "mots ajoutés, de": 1,
+    "erreurs type A": 11,
+    "mots ajoutés, es": 6,
+    "mots ajoutés, it": 2,
+    "mots ajoutés, nl": 3,
+    "mots ajoutés, pt-BR": 1,
+    "mots ajoutés, ru": 2,
+    "mots ajoutés, uk": 1
+   },
+   "parakeet-v3-nouveau": {
+    "phrases": 1600,
+    "erreurs": 297,
+    "phrases fausses": 219,
+    "erreurs type C": 13,
+    "phrases justes avec des mots ajoutés à la fin": 70,
+    "erreurs de ces mots ajoutés": 79,
+    "mots ajoutés, fr": 10,
+    "erreurs type L": 153,
+    "erreurs type N": 55,
+    "erreurs type P": 44,
+    "erreurs type V": 15,
+    "mots ajoutés, en": 14,
+    "mots ajoutés, de": 7,
+    "erreurs type A": 17,
+    "mots ajoutés, es": 11,
+    "mots ajoutés, it": 6,
+    "mots ajoutés, nl": 12,
+    "mots ajoutés, pl": 3,
+    "mots ajoutés, pt-BR": 6,
+    "mots ajoutés, ru": 6,
+    "textes avec <unk>": 2,
+    "mots ajoutés, uk": 4
+   },
+   "nano": {
+    "phrases": 1280,
+    "erreurs": 103,
+    "phrases fausses": 74,
+    "erreurs type C": 7,
+    "phrases justes avec des mots ajoutés à la fin": 25,
+    "erreurs de ces mots ajoutés": 40,
+    "mots ajoutés, fr": 8,
+    "erreurs type L": 56,
+    "erreurs type P": 22,
+    "erreurs type A": 12,
+    "mots ajoutés, en": 6,
+    "mots ajoutés, de": 1,
+    "mots ajoutés, es": 7,
+    "mots ajoutés, it": 3,
+    "mots ajoutés, nl": 9,
+    "erreurs type N": 2,
+    "erreurs type V": 4,
+    "mots ajoutés, pl": 3,
+    "mots ajoutés, pt-BR": 3
+   },
+   "kyutai-1b": {
+    "phrases": 320,
+    "erreurs": 33,
+    "phrases fausses": 26,
+    "erreurs type C": 4,
+    "erreurs type L": 5,
+    "erreurs type N": 3,
+    "erreurs type P": 17,
+    "erreurs type A": 1,
+    "erreurs type V": 3
+   },
+   "gigaam": {
+    "phrases": 320,
+    "erreurs": 28,
+    "phrases fausses": 16,
+    "erreurs type C": 5,
+    "erreurs type L": 2,
+    "erreurs type N": 4,
+    "erreurs type P": 7,
+    "erreurs type A": 3,
+    "erreurs type V": 7
+   },
+   "kyutai-2.6b-en": {
+    "phrases": 160,
+    "erreurs": 12,
+    "phrases fausses": 5,
+    "erreurs type C": 2,
+    "erreurs type L": 4,
+    "erreurs type P": 2,
+    "erreurs type V": 4
+   }
+  },
+  "mots_ajoutes_a_la_fin": {
+   "parakeet-v3-nouveau": {
+    "yeah": 42,
+    "okay": 13,
+    "thank you": 6,
+    "продолжение следует": 2,
+    "but": 1,
+    "thanks": 1,
+    "back": 1,
+    "mm": 1,
+    "gracias": 1,
+    "for now": 1,
+    "peace": 1
+   },
+   "nano": {
+    "thank you": 14,
+    "yeah": 5,
+    "okay": 2,
+    "but": 1,
+    "for now": 1,
+    "dure": 1,
+    "ulice": 1
+   },
+   "parakeet-ultra": {
+    "yeah": 4,
+    "okay": 2,
+    "продолжение следует": 2,
+    "and": 1,
+    "back": 1,
+    "thank you": 1,
+    "but": 1,
+    "people": 1,
+    "gracias": 1,
+    "for now": 1,
+    "mezzo": 1,
+    "peace": 1
+   },
+   "whisper-turbo": {
+    "gracias": 6,
+    "vielen dank": 5,
+    "dziękuję": 5,
+    "продолжение следует": 5,
+    "grazie a tutti": 3,
+    "obrigado": 3,
+    "thanks": 2,
+    "субтитры создавал dimatorzok": 2,
+    "дякую": 2,
+    "risk": 1,
+    "thank you": 1,
+    "untertitelung des zdf 2020": 1,
+    "gracias por ver el video": 1,
+    "por no": 1,
+    "grazie": 1,
+    "um": 1,
+    "ulicy": 1,
+    "dziękujemy": 1,
+    "pięć": 1,
+    "latest": 1,
+    "legenda por sônia ruberti": 1
+   },
+   "whisper-q5": {
+    "gracias": 6,
+    "vielen dank": 5,
+    "dziękuję": 5,
+    "продолжение следует": 5,
+    "e aí": 4,
+    "grazie a tutti": 3,
+    "thanks": 2,
+    "субтитры создавал dimatorzok": 2,
+    "дякую": 2,
+    "risk": 1,
+    "untertitelung des zdf 2020": 1,
+    "gracias por ver el video": 1,
+    "por no": 1,
+    "grazie": 1,
+    "um": 1,
+    "ulicy": 1,
+    "dziękujemy": 1,
+    "pięć": 1,
+    "status": 1
+   }
+  }
+ }
+}

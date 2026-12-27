@@ -1,0 +1,15 @@
+Gel du protocole mémoire
+2026-12-25 17:31:52 -0500
+Aucune mesure de la série n'existe à cette heure. Les essais pilotes sont dans brut/pilote/.
+pilote
+8a8ef36cb33f2f69837acd0a1bd6e7bc69f7cd93a83d4a3148d3b0827c9c4314  PROTOCOLE-MEMOIRE.md
+99784b493ea292ab5c31cec5d1c7180d6262f07c5a98cfde264e1f18b66aa6e3  plan-memoire.json
+8b17583fd05916da4642a75f4b79deb218879b2d29a824a343d93fa9c6c7ed17  scripts/mem.py
+67f5980ef37da2b080f6031fc080f801a91e7947c54bbc5b2e975bff1d89b864  scripts/valider_outil.py
+a1e17a8062cf78884920be09eb9f55ab12e5f8f260e34e065f4a18e7ebdfaf59  scripts/app_commun.py
+907be65b59d2096ba10cbc6f85e64c6535326189a2c2031cb4491533a897fbd9  scripts/app_run.py
+1ecdcca2e7c848968fe03a60411580723f6fb747e3f292a62d92d5b921875b15  scripts/outil_run.py
+bdc7a9f12c4cacc2f2f278ac13d5503a2ca81f28e42fc731ed85f9c1f82e3566  scripts/serie_memoire.py
+cd138e1292275a6b6cca69d8f7b4a2e43ccd28109e81c8eb5b56b1e59c8af480  scripts/analyse_memoire.py
+c3664c0c97ed84448e61b6ac9c193ee59cdb9851f77b25c0eb0ce8be75679015  scripts/plan.py
+b8449690d51bc972224333411e8a95676d80107bdf3edbcab06e0718f789d7e4  scripts/profil_memoire.sh

@@ -1,0 +1,300 @@
+{
+ "modele": "eleven_v4",
+ "reglages": "valeurs par défaut du modèle, code de langue imposé, 1 prise",
+ "date": "2026-12-25",
+ "regle": "Bibliothèque ElevenLabs, voix professionnelles marquées de langue maternelle, triées par usage sur un an. Prises parmi les premières : ton neutre, conversation ou narration, variante du pays visé. Écartées : personnages, voix portant le nom d'une personne connue, Fedor. Choisies avant d'avoir entendu ou mesuré un son. L'origine maternelle vient de la fiche de la voix, personne ne l'a vérifiée.",
+ "voix": {
+  "fr": {
+   "F1": {
+    "id": "YxrwjAKoUKULGd0g8K9Y",
+    "nom": "Lucie - Professional Customer Care Agent",
+    "sexe": "femme",
+    "age": "middle-aged",
+    "accent": "fr-standard"
+   },
+   "H1": {
+    "id": "AfbuxQ9DVtS4azaxN1W7",
+    "nom": "Léo - French Pro Voice Artist for Narration & More",
+    "sexe": "homme",
+    "age": "middle-aged",
+    "accent": "fr-parisian"
+   },
+   "F2": {
+    "id": "d3AXX0BlgJHYFCuH9X88",
+    "nom": "Emilie - Friendly podcast voice ",
+    "sexe": "femme",
+    "age": "middle-aged",
+    "accent": "fr-standard"
+   },
+   "H2": {
+    "id": "EIe4oLyymVX7lKVYli9m",
+    "nom": "Voix audiobook Nicolas P",
+    "sexe": "homme",
+    "age": "middle-aged",
+    "accent": "fr-parisian"
+   }
+  },
+  "en": {
+   "F1": {
+    "id": "jqcCZkN6Knx8BJ5TBdYR",
+    "nom": "Zara – The Warm, Real-World Conversationalist",
+    "sexe": "femme",
+    "age": "young",
+    "accent": "en-american"
+   },
+   "H1": {
+    "id": "s3TPKV1kjDlVtZbl4Ksh",
+    "nom": "Adam - Authentic & Engaging Conversationalist",
+    "sexe": "homme",
+    "age": "young",
+    "accent": "en-american"
+   },
+   "F2": {
+    "id": "EST9Ui6982FZPSi7gCHi",
+    "nom": "Elise – Warm, Natural and Engaging",
+    "sexe": "femme",
+    "age": "young",
+    "accent": "en-american"
+   },
+   "H2": {
+    "id": "7EzWGsX10sAS4c9m9cPf",
+    "nom": "Jack John - Natural Customer Support Agent",
+    "sexe": "homme",
+    "age": "middle-aged",
+    "accent": "en-american"
+   }
+  },
+  "de": {
+   "F1": {
+    "id": "zKHQdbB8oaQ7roNTiDTK",
+    "nom": "Laura - Customer Agent",
+    "sexe": "femme",
+    "age": "middle-aged",
+    "accent": "de-standard"
+   },
+   "H1": {
+    "id": "TUKJhQmz3RPYBNAgC5A1",
+    "nom": "Helmut - Warm Trustworthy Narrator",
+    "sexe": "homme",
+    "age": "middle-aged",
+    "accent": "de-standard"
+   },
+   "F2": {
+    "id": "8wPhfH9uUzEMHTmRkoAR",
+    "nom": "Irene middle aged german explainer elearning",
+    "sexe": "femme",
+    "age": "middle-aged",
+    "accent": "de-standard"
+   },
+   "H2": {
+    "id": "rDmv3mOhK6TnhYWckFaD",
+    "nom": "Felix Serenitas - German Top Voice",
+    "sexe": "homme",
+    "age": "middle-aged",
+    "accent": "de-standard"
+   }
+  },
+  "es": {
+   "F1": {
+    "id": "1eHrpOW5l98cxiSRjbzJ",
+    "nom": "Raquel pro v1",
+    "sexe": "femme",
+    "age": "young",
+    "accent": "es-peninsular"
+   },
+   "H1": {
+    "id": "t9LRTh3y1ioN00e9wsNh",
+    "nom": "Aaron Abad - Storyteller en Castellano ",
+    "sexe": "homme",
+    "age": "middle-aged",
+    "accent": "es-peninsular"
+   },
+   "F2": {
+    "id": "ERYLdjEaddaiN9sDjaMX",
+    "nom": "Gabriela Sainz",
+    "sexe": "femme",
+    "age": "middle-aged",
+    "accent": "es-peninsular"
+   },
+   "H2": {
+    "id": "851ejYcv2BoNPjrkw93G",
+    "nom": "Tony Your Casual Voice",
+    "sexe": "homme",
+    "age": "middle-aged",
+    "accent": "es-peninsular"
+   }
+  },
+  "it": {
+   "F1": {
+    "id": "MuTiG4dbrEGYEy3XP4iP",
+    "nom": "Rossana - Warm Italian Conversational ",
+    "sexe": "femme",
+    "age": "middle-aged",
+    "accent": "it-standard"
+   },
+   "H1": {
+    "id": "CITWdMEsnRduEUkNWXQv",
+    "nom": "Thomas A. – Italian PRO Narrator Voice",
+    "sexe": "homme",
+    "accent": "it-standard"
+   },
+   "F2": {
+    "id": "QITiGyM4owEZrBEf0QV8",
+    "nom": "Ginevra",
+    "sexe": "femme",
+    "accent": "it-standard"
+   },
+   "H2": {
+    "id": "covxL85MSd0uUrktE45z",
+    "nom": "Adriatico - Warm Italian Voice",
+    "sexe": "homme",
+    "age": "middle-aged",
+    "accent": "it-standard"
+   }
+  },
+  "nl": {
+   "F1": {
+    "id": "OlBRrVAItyi00MuGMbna",
+    "nom": "Roos natural conversations in Dutch",
+    "sexe": "femme",
+    "age": "young",
+    "accent": "nl-standard"
+   },
+   "H1": {
+    "id": "60CwgZt94Yf7yYIXMDDe",
+    "nom": "Peter - Dutch e-learning narrator",
+    "sexe": "homme",
+    "accent": "nl-standard"
+   },
+   "F2": {
+    "id": "8B6lPskx1bcErhNkFdqo",
+    "nom": "Lotte - Bright, Friendly and Warm",
+    "sexe": "femme",
+    "age": "middle-aged",
+    "accent": "nl-standard"
+   },
+   "H2": {
+    "id": "vjeU1L5RIGPyrwuboFwz",
+    "nom": "Remko - Warm, Natural Dutch Narrator",
+    "sexe": "homme",
+    "age": "middle-aged",
+    "accent": "nl-standard"
+   }
+  },
+  "pl": {
+   "F1": {
+    "id": "8EWWaNTDrqObI22Gvo1q",
+    "nom": "Klara",
+    "sexe": "femme",
+    "accent": "pl-standard"
+   },
+   "H1": {
+    "id": "4vbMkg7ssABMdO4dMh9i",
+    "nom": "James - natural, conversational, podcast",
+    "sexe": "homme",
+    "age": "middle-aged",
+    "accent": "pl-standard"
+   },
+   "F2": {
+    "id": "F9eb9uZYeJuHuO7Uvs1R",
+    "nom": "Arleta - Calm Instructor, Clear Voice",
+    "sexe": "femme",
+    "accent": "pl-standard"
+   },
+   "H2": {
+    "id": "Tq9w09mAjuFKRAZRcBR5",
+    "nom": "Marek - Conversational",
+    "sexe": "homme",
+    "age": "middle-aged",
+    "accent": "pl-standard"
+   }
+  },
+  "pt-BR": {
+   "F1": {
+    "id": "KHmfNHtEjHhLK9eER20w",
+    "nom": "Fernanda - Natural Conversations",
+    "sexe": "femme",
+    "age": "middle-aged",
+    "accent": "pt-brazilian"
+   },
+   "H1": {
+    "id": "IKpiSijWzlhOL6uX83EH",
+    "nom": "Will - For institutional videos",
+    "sexe": "homme",
+    "age": "young",
+    "accent": "pt-brazilian"
+   },
+   "F2": {
+    "id": "ORgG8rwdAiMYRug8RJwR",
+    "nom": "Ana Alice - Friendly and Clear",
+    "sexe": "femme",
+    "age": "young",
+    "accent": "pt-brazilian"
+   },
+   "H2": {
+    "id": "lvkgCBi6spByiTZMPJEK",
+    "nom": "Gabriel - Calm and friendly",
+    "sexe": "homme",
+    "accent": "pt-brazilian"
+   }
+  },
+  "ru": {
+   "F1": {
+    "id": "7G0NvIkWRnU0Dqjgz13p",
+    "nom": "Kate's Russian Female Voice - Human, Warm, Narrative & Versatile",
+    "sexe": "femme",
+    "age": "middle-aged",
+    "accent": "ru-standard"
+   },
+   "H1": {
+    "id": "HcaxAsrhw4ByUo4CBCBN",
+    "nom": "Maxim - Calm & Neutral",
+    "sexe": "homme",
+    "age": "middle-aged",
+    "accent": "ru-moscow"
+   },
+   "F2": {
+    "id": "t6lBrEl93uCiLR1Lgm8v",
+    "nom": "Alisa Natural Russian Female",
+    "sexe": "femme",
+    "age": "young",
+    "accent": "ru-standard"
+   },
+   "H2": {
+    "id": "zWSsRd3J6WyZFl12aGMB",
+    "nom": "Alan (Russian soft calming voice)",
+    "sexe": "homme",
+    "age": "middle-aged",
+    "accent": "ru-saint-petersburg"
+   }
+  },
+  "uk": {
+   "F1": {
+    "id": "X1WtgMmQUBwtiAPn4j1P",
+    "nom": "Kateryna | Native Ukrainian",
+    "sexe": "femme",
+    "age": "young",
+    "accent": "uk-kiev"
+   },
+   "H1": {
+    "id": "zCW9T5OJ4bUQxldhLWUA",
+    "nom": "Ivo | Ukrainian Native – Calm & Clear",
+    "sexe": "homme",
+    "age": "young",
+    "accent": "uk-standard"
+   },
+   "F2": {
+    "id": "5erHrdsmUNM63rFLhYiV",
+    "nom": "Calm Ana",
+    "sexe": "femme",
+    "accent": "uk-standard"
+   },
+   "H2": {
+    "id": "0CH1jv2shWMGGZ3uM0rX",
+    "nom": "Yevhenii Pro UA",
+    "sexe": "homme",
+    "accent": "uk-standard"
+   }
+  }
+ }
+}

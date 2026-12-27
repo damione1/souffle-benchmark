@@ -1,0 +1,27 @@
+Gel du protocole de l'étude 2
+Statut : gelé, approuvé par Damien le 25 décembre 2026
+Heure du gel : 2026-12-25 20:07:19 -0500
+Damien a approuvé la marge de 2 points, GigaAM comme départ en russe et le lancement des mesures. Il n'a pas relu les phrases : limite déclarée.
+Aucun modèle testé n'a été mesuré sur ces phrases à cette date.
+Ensuite, aucun de ces fichiers ne change. Tout écart va dans mesures/ecarts.md, avec la date. Contrôle : scripts/a_blanc.py
+
+084d667ea27fb2af797e915091d666c1fec19608728f35ecb1401e761547a7cf  PROTOCOLE.md
+cd21e2663f3a8da6036364c59c6af4259bdc677e161db2d3e5c6f8af1ccebba1  petit-jeu/reference.md
+b06e4b2e9a29bafef2e9684b0b6feecdeb0624ea676c22a5565173a67bdddca8  petit-jeu/RELECTURE.md
+930c23db1f366dd23a54b5d7db893d62d217475faf5e21df3db6907ce8c391ff  petit-jeu/fr.md
+e421edd5266a8fae9783e8c1e3724b07a03515a1fd60dcb51ab3ccca4e23abfe  petit-jeu/en.md
+d5893201fed8f57611d08fbc126f4f49cd0577600ebe9bd013c4fbfcd6b3f8c5  petit-jeu/de.md
+362cb669d460a18dd78fefd8056a4cc70c26b894fecd218571d8fe8a6c2a996d  petit-jeu/es.md
+2b92865f566c435ae22c59d90d6e0b5e554d7de65d3a5f138e051c239c5e617a  petit-jeu/it.md
+a7939a9a508f240367e322460970d9ddef12059d9451895d6c017718fb790fd9  petit-jeu/nl.md
+9cb22d7a51341719ec0f842513466383d69c8bee836f04d68a67e23a36c7b1fc  petit-jeu/pl.md
+7bda3d897b744a8579e6447500ec178efbf8f21aa2a22aa211da230b6e683aff  petit-jeu/pt-BR.md
+0ed0feb3a14bb1521f37c55eb6df12e1a9d876022b2ae28a6db5652260306cf0  petit-jeu/ru.md
+5add5ee850786ac6bc7123c82245021ec3b812ba007c4bdf40fb11d78349c768  petit-jeu/uk.md
+f80e03415284f353603d87193a49e22ad5edd8bb7eddea41c13a3f1cd647d391  petit-jeu/regles.py
+7a03d1a7b6c12f793f601f6aa2b5e4b97ee5a76d8cac15ce7cd5bcc29b52a0c8  petit-jeu/voix.json
+86b377654fdf134f5980a42e490baf68511e6f18116e57c3c00a86782a977d70  scripts/calcul.py
+d6c3a694cb4a792ffcc57d4a1d7cb924655d496c81cc8afddc7c466ca2d595cc  petit-jeu/sons.sha256
+d0c385b26cee6fc15629f9dc4cdec4d968332e72e66648c16c652c110a5abce0  petit-jeu/signales.json
+96f98946e693b56f6a92254705449d104587ea8d6b53353c9d3c509c3ae22260  petit-jeu/plan-propre.jsonl
+6d8ab23fbca70914b0becb63c0edccb7c9b4d0a07bc9cf8b7da7260516bdfebb  petit-jeu/plan-variantes.jsonl

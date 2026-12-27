@@ -1,0 +1,5 @@
+Sat 26 Dec 2026 22:20:57 EST
+dc93417f2960c5529b93efda32f8e2bea2b352bfa08aebde78fdcda671c31c71  verif.py
+76b4c19ffd36ee26ee2ad86cb5319d5b230075c5da8f4fd53eeed778ecfedd70  phrases-v1.tsv
+32ee91310bcf1c0854de9838daf3f15cb3a85850b9bfde12b01e9254804dcfae  sorties-v1.json
+12dfdda1bdf299f8eb3af5f9447118ee5e1eef66e5b87d3fedb3d68a5551b531  sortie-v1.txt

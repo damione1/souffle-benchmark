@@ -1,0 +1,32 @@
+{
+ "modele": {
+  "name": "qwen2.5:7b",
+  "model": "qwen2.5:7b",
+  "modified_at": "2026-12-26T17:52:38.585673806-05:00",
+  "size": 4683087332,
+  "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "details": {
+   "parent_model": "",
+   "format": "gguf",
+   "family": "qwen2",
+   "families": [
+    "qwen2"
+   ],
+   "parameter_size": "7.6B",
+   "quantization_level": "Q4_K_M",
+   "context_length": 32768,
+   "embedding_length": 3584,
+   "runner": "ggml"
+  },
+  "capabilities": [
+   "completion",
+   "tools"
+  ]
+ },
+ "version_ollama": {
+  "version": "0.40.17"
+ },
+ "dossier": "~/Library/Application Support/com.souffle.desktop.bancmemoire-ollama/models",
+ "taille_disque": 4683094203,
+ "date": "2026-12-26T17:52:38-0500"
+}
