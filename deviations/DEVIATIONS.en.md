@@ -2,7 +2,7 @@
 
 > **English translation, for reading only.** The French text is the reference. It is a cleaned copy: the fingerprint of the original is in checksums/originals.tsv: [`deviations/ECARTS.md`](ECARTS.md), sha256 `d421d2252079181e2eef64093d08bed57cf6931516c1c9c687611adfa0c9747d`. Translated with an AI tool, not checked by a professional translator.
 
-BM means the benchmark working folder: `BM/PROTOCOLE.md` is `frozen/PROTOCOLE.md`, `BM/scripts/` is `frozen/scripts/`. Files under `journal/` and `BM/MESURES.md` are working notes that are not published, except the two copied in `data/`. "Automatic tool" means an AI tool working under the author's instructions.
+BM means the benchmark working folder: `BM/PROTOCOLE.md` is `frozen/PROTOCOLE.md`, `BM/scripts/` is `frozen/scripts/`. Files under `journal/` and `BM/MESURES.md` are working notes that are not published, except the two copied in `data/`. "Automatic tool" means an AI tool working under the author's instructions. The "independent review of the method" was also made by such a tool, not by an outside person.
 
 | Date | Deviation | Reason |
 |---|---|---|

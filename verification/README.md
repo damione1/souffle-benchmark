@@ -1,6 +1,6 @@
 # Second computation
 
-**Made by an automatic tool (AI), started by the author. Not by a person, and not by an outside team.** In the French report, "vérificateur" and "je" mean this tool, and "contrôle à la main" means that the tool read the sentences one by one.
+**Made by an automatic tool (AI), started by the author. Not by a person, and not by an outside team.** In the French report, "vérificateur" and "je" mean this tool, and "contrôle à la main" means that the tool read the sentences one by one. "Independent" ("indépendant") only means that this tool wrote its own program before it read the code or the results of the study.
 
 | File | Content |
 |---|---|

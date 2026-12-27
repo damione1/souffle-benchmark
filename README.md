@@ -9,8 +9,8 @@ Author: Damien Goehrig ([damione1](https://github.com/damione1)), who makes Souf
 ## Read this first
 
 - **All voices are synthetic.** No human recording was used. Real speech is harder, so expect more errors, and the order of close models may differ.
-- **Conflict of interest.** I am an independent developer and I make Soufflé, the app tested here. I also made some of the converted model files. I ran these measurements myself.
-- **AI tools helped** to prepare the sentences, the scoring rules, the programs, the analysis and these documents.
+- **Conflict of interest.** I am an independent developer and I make Soufflé, the app tested here. I also made some of the converted model files. I decided this study and its rules. AI tools helped to prepare it and ran the measurements.
+- **AI tools** helped to prepare the sentences, the scoring rules, the programs, the analysis and these documents. They also ran the measurements and the analysis, under my instructions.
 - **Review by a person: French and English only**, by me, before the results were opened. Nobody has reviewed the eight other languages. See [docs/REVIEW-STATUS.md](docs/REVIEW-STATUS.md).
 - This work has not been peer reviewed. The protocol was frozen on my own computer: no third party dated it.
 
@@ -23,7 +23,7 @@ python3 -m pip install -r requirements.txt
 python3 -B verify.py
 ```
 
-It takes about half a minute. It checks every fingerprint, runs the frozen analysis on the raw outputs, and compares the numbers with the published ones: error rates, decisions, secondary analyses, descriptions, memory, and all tables. `--quick` stops after the main result. `--second` also runs the separate program described below.
+It takes about half a minute. It checks every fingerprint, runs the frozen analysis on the raw outputs, and compares the numbers with the published ones: error rates, decisions, secondary analyses, descriptions, memory (from the values of each run), and all tables. `--quick` stops after the main result. `--second` also runs the separate program described below.
 
 Error counts do not depend on the version of numpy. The intervals and p-values come from random draws, and numpy does not promise the same draws in every version, so use the version above to get exactly the same digits.
 
@@ -83,9 +83,9 @@ How to read them:
 
 - **The sounds.** The terms of the voice provider do not clearly allow an open publication. Their fingerprints and the full recipe are in [docs/SOUNDS.md](docs/SOUNDS.md).
 - **Study 1**, the exploratory study in French and English. Part of its clips use macOS system voices, whose licence limits use and sharing. Some of its sentences come from a session that I read aloud myself, and its long texts have not been confirmed one by one as invented. It served to choose the design. The frozen protocol and the deviations quote some of its error rates: they are not results of this repository, they were not all found again, and they should not be quoted.
-- **Response times.** They come from study 1 only: real time elapsed after the end of the sound, 156 measurements on 39 clips for most models. The frozen program holds their medians to separate two winners if needed. That was not needed.
+- **Response times.** They come from study 1 only: real time elapsed after the end of the sound, 156 measurements on 39 clips, in French and English, for most models. GigaAM v4 and Kyutai STT 2.6B were timed in English only, with 76 measurements on 19 clips each: there is no response time for GigaAM in Russian. The frozen program holds their medians to separate two winners if needed. That was not needed.
 - **The compiled programs.** The source of the tested app is public: see below. The compiled app and the compiled bench program are not here, only their fingerprints. The source of the bench program is in [programs/bench-tool/](programs/bench-tool/README.md).
-- **Heavy memory traces**, about 37 MB of system reports that also describe other programs of my computer. The light records are enough to compute every published value.
+- **Heavy memory traces**, about 37 MB of system reports that also describe other programs of my computer. The light records keep the values of each run, such as its medians, but not the readings behind them. They are enough to compute the tables again from these values, not to compute the medians of each run again.
 - Working notes, the raw review form and the review of the method made before the results were opened, which are internal documents.
 
 ## Tested versions
