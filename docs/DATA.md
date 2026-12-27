@@ -59,7 +59,7 @@ Removed: the hundreds of readings behind each median, full system reports, proce
 ## Fingerprints
 
 - `checksums/SHA256SUMS`: every file of this folder, except the status file and the list itself.
-- `checksums/originals.tsv`: for each copied file, the sha256 of the original and of the published copy, before compression. `verbatim`: identical. `text`: private paths, first name and internal ticket numbers replaced, and "agent" written "outil automatique" (automatic tool). `fields`: only some fields kept. The rules are in `tools/clean.py`.
+- `checksums/originals.tsv`: for each copied file, the sha256 of the original and of the published copy, before compression. `verbatim`: identical. `text`: private paths, first name and internal ticket numbers replaced, and "agent" written "outil automatique" (automatic tool). `fields`: only some fields kept. The rules are in `tools/clean.py`. In `deviations/ECARTS.md`, notes on organisation were also removed by hand, as said at the top of that file.
 - `checksums/tested-files/`: tested models and programs.
 
 18 of the 20 frozen files are identical to the originals. The two plans had a private folder in each line: this was removed, and `verify.py` rebuilds both plans from the frozen sentences. **For a cleaned file, you cannot check the fingerprint of the original yourself.** You have to trust it, or ask the author.
