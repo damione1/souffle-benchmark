@@ -4,7 +4,7 @@ Which speech recognition model should a macOS dictation app use by default, in e
 
 Author: Damien Goehrig ([damione1](https://github.com/damione1)), who makes Soufflé.
 
-**Status of the results: see [RESULTS_STATUS.md](RESULTS_STATUS.md).** The article will be linked here when it is online.
+**Status of the results: see [RESULTS_STATUS.md](RESULTS_STATUS.md).** Read them on the Soufflé site: [results](https://usesouffle.app/benchmark/) and [how the study was made](https://usesouffle.app/benchmark/study/), also [in French](https://usesouffle.app/fr/benchmark/).
 
 ## Read this first
 
@@ -37,6 +37,12 @@ Error counts do not depend on the version of numpy. The intervals and p-values c
 | [results/secondary.md](results/secondary.md) | Eight secondary analyses, declared before the results were opened |
 | [results/descriptions.md](results/descriptions.md) | Low volume, noise, language setting, added words |
 | [results/memory.md](results/memory.md) | Memory of the models, of the app, and with AI rewriting |
+
+Pages on the site, made from these tables:
+
+- [Cohere Transcribe Nano](https://usesouffle.app/benchmark/cohere-transcribe-nano/) ([French](https://usesouffle.app/fr/benchmark/cohere-transcribe-nano/))
+- [Parakeet vs Whisper](https://usesouffle.app/benchmark/parakeet-vs-whisper/) ([French](https://usesouffle.app/fr/benchmark/parakeet-vs-whisper/))
+- [Dictation in French](https://usesouffle.app/benchmark/french/) ([French](https://usesouffle.app/fr/benchmark/french/))
 
 How to read them:
 
