@@ -1,6 +1,13 @@
 # Soufflé speech benchmark
 
-Which speech recognition model should a macOS dictation app use by default, in each of ten languages? This folder holds the sentences, the rules, the raw model outputs, the programs and the results of one study made for [Soufflé](https://github.com/damione1/souffle).
+Which speech recognition model should a macOS dictation app use by default, in each of ten languages? This repository holds two studies made for [Soufflé](https://github.com/damione1/souffle), with their rules, raw model outputs, programs and results.
+
+| Study | Where |
+|---|---|
+| Synthetic voices | this page and the folders next to it, except `studies/` |
+| Real people reading sentences (FLEURS) | [studies/fleurs-read-speech/](studies/fleurs-read-speech/README.md) |
+
+The second study adds to the first one and does not replace it. Its rules were written after the results of the first one were known. **Everything below is about the study on synthetic voices.**
 
 Author: Damien Goehrig ([damione1](https://github.com/damione1)), who makes Soufflé.
 
@@ -115,4 +122,4 @@ All fingerprints: [checksums/tested-files/empreintes-modeles.txt](checksums/test
 
 ## Licence
 
-Programs: GPL-3.0-or-later. Everything else: CC BY 4.0. Details and exceptions: [LICENSING.md](LICENSING.md).
+Programs: GPL-3.0-or-later. Everything else: CC BY 4.0. Details and exceptions: [LICENSING.md](LICENSING.md). The study on FLEURS has its own [licence page](studies/fleurs-read-speech/LICENSING.md).

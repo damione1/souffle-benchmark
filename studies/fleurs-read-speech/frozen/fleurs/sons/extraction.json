@@ -1,0 +1,42 @@
+{
+ "de_de": {
+  "fichiers": 862,
+  "octets": 726405196
+ },
+ "en_us": {
+  "fichiers": 647,
+  "octets": 408863126
+ },
+ "es_419": {
+  "fichiers": 908,
+  "octets": 712123064
+ },
+ "fr_fr": {
+  "fichiers": 676,
+  "octets": 449580328
+ },
+ "it_it": {
+  "fichiers": 865,
+  "octets": 811330810
+ },
+ "nl_nl": {
+  "fichiers": 364,
+  "octets": 223213432
+ },
+ "pl_pl": {
+  "fichiers": 758,
+  "octets": 472521404
+ },
+ "pt_br": {
+  "fichiers": 919,
+  "octets": 746299702
+ },
+ "ru_ru": {
+  "fichiers": 775,
+  "octets": 575649430
+ },
+ "uk_ua": {
+  "fichiers": 750,
+  "octets": 521331180
+ }
+}

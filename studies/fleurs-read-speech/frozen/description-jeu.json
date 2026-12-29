@@ -1,0 +1,2596 @@
+{
+ "fr": {
+  "sons": 676,
+  "phrases": 332,
+  "textes_differents": 332,
+  "phrases_avec_plusieurs_textes": [],
+  "textes_sous_plusieurs_numeros": [],
+  "lectures_par_phrase": {
+   "1": 92,
+   "2": 136,
+   "3": 104
+  },
+  "genre": {
+   "FEMALE": 175,
+   "MALE": 501
+  },
+  "lignes_en_double": 0,
+  "sons_absents": [],
+  "sons_sans_ligne": [],
+  "textes_vides": [],
+  "phrases_avec_chiffre": 70,
+  "brut_et_simple_chiffres_differents": 0,
+  "duree": {
+   "total_h": 1.9511333333333334,
+   "mediane_s": 9.9,
+   "moyenne_s": 10.390650887573964,
+   "min_s": 3.54,
+   "max_s": 33.54,
+   "p95_s": 16.515,
+   "moins_de_7s": 106,
+   "plus_de_28s": 2
+  },
+  "mots_bruts": {
+   "total": 17119,
+   "mediane": 24.0,
+   "min": 9,
+   "max": 65,
+   "uniques": 8520
+  },
+  "niveau_rms_min_p5_med_p95_max": [
+   0.0007,
+   0.0047,
+   0.0349,
+   0.0726,
+   0.089
+  ],
+  "formats": {
+   "16000 Hz, 1 voie, 32 bits, format 3": 676
+  },
+  "defauts": [
+   [
+    "fr_118005971910520590",
+    "presque muet, crête 0.0047"
+   ],
+   [
+    "fr_14348895125714870649",
+    "presque muet, crête 0.0052"
+   ],
+   [
+    "fr_16264538655325299705",
+    "presque muet, crête 0.0044"
+   ],
+   [
+    "fr_8690355220879657696",
+    "presque muet, crête 0.0077"
+   ],
+   [
+    "fr_13215458268584779067",
+    "presque muet, crête 0.0045"
+   ],
+   [
+    "fr_16238108457719488387",
+    "presque muet, crête 0.0055"
+   ],
+   [
+    "fr_10043298898524273336",
+    "presque muet, crête 0.0042"
+   ],
+   [
+    "fr_14878083544049672174",
+    "presque muet, crête 0.0057"
+   ],
+   [
+    "fr_5982567161370394797",
+    "presque muet, crête 0.0042"
+   ],
+   [
+    "fr_2385921400569855551",
+    "presque muet, crête 0.0050"
+   ],
+   [
+    "fr_16363899699243522172",
+    "presque muet, crête 0.0051"
+   ],
+   [
+    "fr_2635745390982738628",
+    "presque muet, crête 0.0062"
+   ],
+   [
+    "fr_22577913367051236",
+    "presque muet, crête 0.0052"
+   ],
+   [
+    "fr_16900291026528238866",
+    "presque muet, crête 0.0062"
+   ],
+   [
+    "fr_5102105339215288814",
+    "presque muet, crête 0.0053"
+   ],
+   [
+    "fr_9984922725503397568",
+    "presque muet, crête 0.0047"
+   ],
+   [
+    "fr_1342051868789643204",
+    "presque muet, crête 0.0051"
+   ],
+   [
+    "fr_161027952606316846",
+    "presque muet, crête 0.0054"
+   ],
+   [
+    "fr_15406143425379165453",
+    "presque muet, crête 0.0050"
+   ],
+   [
+    "fr_7247907611588271766",
+    "presque muet, crête 0.0055"
+   ],
+   [
+    "fr_16106836482408969060",
+    "presque muet, crête 0.0059"
+   ],
+   [
+    "fr_4616776316801604903",
+    "presque muet, crête 0.0053"
+   ],
+   [
+    "fr_13534209647622702605",
+    "presque muet, crête 0.0050"
+   ],
+   [
+    "fr_2274557611628732428",
+    "presque muet, crête 0.0072"
+   ]
+  ],
+  "sons_identiques": 0,
+  "signes": ",.'’-()«»:;\"–—/![]?%"
+ },
+ "en": {
+  "sons": 647,
+  "phrases": 350,
+  "textes_differents": 350,
+  "phrases_avec_plusieurs_textes": [],
+  "textes_sous_plusieurs_numeros": [],
+  "lectures_par_phrase": {
+   "1": 53,
+   "2": 297
+  },
+  "genre": {
+   "MALE": 235,
+   "FEMALE": 412
+  },
+  "lignes_en_double": 0,
+  "sons_absents": [],
+  "sons_sans_ligne": [],
+  "textes_vides": [],
+  "phrases_avec_chiffre": 69,
+  "brut_et_simple_chiffres_differents": 0,
+  "duree": {
+   "total_h": 1.7744166666666665,
+   "mediane_s": 9.48,
+   "moyenne_s": 9.873106646058732,
+   "min_s": 3.6,
+   "max_s": 29.3,
+   "p95_s": 16.481999999999996,
+   "moins_de_7s": 139,
+   "plus_de_28s": 1
+  },
+  "mots_bruts": {
+   "total": 14352,
+   "mediane": 21.0,
+   "min": 7,
+   "max": 52,
+   "uniques": 7792
+  },
+  "niveau_rms_min_p5_med_p95_max": [
+   0.0003,
+   0.0005,
+   0.001,
+   0.0821,
+   0.1224
+  ],
+  "formats": {
+   "16000 Hz, 1 voie, 32 bits, format 3": 647
+  },
+  "defauts": [
+   [
+    "en_9055240296608129734",
+    "presque muet, crête 0.0073"
+   ],
+   [
+    "en_621925716775998155",
+    "presque muet, crête 0.0022"
+   ],
+   [
+    "en_10335587906469246566",
+    "presque muet, crête 0.0051"
+   ],
+   [
+    "en_2589557553267364799",
+    "presque muet, crête 0.0078"
+   ],
+   [
+    "en_15618717836108767541",
+    "presque muet, crête 0.0056"
+   ],
+   [
+    "en_2652155470394119415",
+    "presque muet, crête 0.0073"
+   ],
+   [
+    "en_14585898865749103727",
+    "presque muet, crête 0.0079"
+   ],
+   [
+    "en_18066939864018796519",
+    "presque muet, crête 0.0087"
+   ],
+   [
+    "en_15648812079343683412",
+    "presque muet, crête 0.0054"
+   ],
+   [
+    "en_1596269393232229615",
+    "presque muet, crête 0.0074"
+   ],
+   [
+    "en_16355757648693617724",
+    "presque muet, crête 0.0042"
+   ],
+   [
+    "en_2637301866626572038",
+    "presque muet, crête 0.0052"
+   ],
+   [
+    "en_2939761992885557861",
+    "presque muet, crête 0.0043"
+   ],
+   [
+    "en_18080893208509673354",
+    "presque muet, crête 0.0047"
+   ],
+   [
+    "en_13230261475791184258",
+    "presque muet, crête 0.0079"
+   ],
+   [
+    "en_10492135991603561867",
+    "presque muet, crête 0.0063"
+   ],
+   [
+    "en_2254021119996292300",
+    "presque muet, crête 0.0031"
+   ],
+   [
+    "en_6817878979697223927",
+    "presque muet, crête 0.0032"
+   ],
+   [
+    "en_10197164397713068203",
+    "presque muet, crête 0.0060"
+   ],
+   [
+    "en_13006273800980159403",
+    "presque muet, crête 0.0041"
+   ],
+   [
+    "en_283614893570272908",
+    "presque muet, crête 0.0084"
+   ],
+   [
+    "en_4498797456222901763",
+    "presque muet, crête 0.0048"
+   ],
+   [
+    "en_9431561488681290113",
+    "presque muet, crête 0.0031"
+   ],
+   [
+    "en_2467414061703477879",
+    "presque muet, crête 0.0053"
+   ],
+   [
+    "en_6917907748364342404",
+    "presque muet, crête 0.0077"
+   ],
+   [
+    "en_8546403500877190903",
+    "presque muet, crête 0.0048"
+   ],
+   [
+    "en_16851035292487940942",
+    "presque muet, crête 0.0059"
+   ],
+   [
+    "en_6852813781354643345",
+    "presque muet, crête 0.0057"
+   ],
+   [
+    "en_11536232800365538941",
+    "presque muet, crête 0.0084"
+   ],
+   [
+    "en_11593450817032542587",
+    "presque muet, crête 0.0072"
+   ],
+   [
+    "en_3927163358777802368",
+    "presque muet, crête 0.0045"
+   ],
+   [
+    "en_11705046490861852963",
+    "presque muet, crête 0.0055"
+   ],
+   [
+    "en_559615000143317446",
+    "presque muet, crête 0.0080"
+   ],
+   [
+    "en_18320871674783850842",
+    "presque muet, crête 0.0073"
+   ],
+   [
+    "en_3502277023574363012",
+    "presque muet, crête 0.0051"
+   ],
+   [
+    "en_15592925372393530543",
+    "presque muet, crête 0.0063"
+   ],
+   [
+    "en_17087438879836851456",
+    "presque muet, crête 0.0079"
+   ],
+   [
+    "en_6507390080013738113",
+    "presque muet, crête 0.0063"
+   ],
+   [
+    "en_11265842188315045636",
+    "presque muet, crête 0.0028"
+   ],
+   [
+    "en_8324220666349639753",
+    "presque muet, crête 0.0048"
+   ],
+   [
+    "en_3529855487992513201",
+    "presque muet, crête 0.0074"
+   ],
+   [
+    "en_6656552880161745727",
+    "presque muet, crête 0.0092"
+   ],
+   [
+    "en_17737260257548671107",
+    "presque muet, crête 0.0041"
+   ],
+   [
+    "en_5433314566767233828",
+    "presque muet, crête 0.0078"
+   ],
+   [
+    "en_2786302614981736925",
+    "presque muet, crête 0.0051"
+   ],
+   [
+    "en_12381237049043414166",
+    "presque muet, crête 0.0068"
+   ],
+   [
+    "en_5657427923960079748",
+    "presque muet, crête 0.0060"
+   ],
+   [
+    "en_837008417921522673",
+    "presque muet, crête 0.0039"
+   ],
+   [
+    "en_1944915261206096046",
+    "presque muet, crête 0.0053"
+   ],
+   [
+    "en_14076834086577911298",
+    "presque muet, crête 0.0089"
+   ],
+   [
+    "en_3362263413020550013",
+    "presque muet, crête 0.0059"
+   ],
+   [
+    "en_13029464143980259888",
+    "presque muet, crête 0.0040"
+   ],
+   [
+    "en_2642023010607031328",
+    "presque muet, crête 0.0028"
+   ],
+   [
+    "en_8491962032427728850",
+    "presque muet, crête 0.0068"
+   ],
+   [
+    "en_8582392026322819617",
+    "presque muet, crête 0.0052"
+   ],
+   [
+    "en_8398257681626621326",
+    "presque muet, crête 0.0067"
+   ],
+   [
+    "en_3562415917464695718",
+    "presque muet, crête 0.0035"
+   ],
+   [
+    "en_15505806025419963341",
+    "presque muet, crête 0.0047"
+   ],
+   [
+    "en_16725549094651424150",
+    "presque muet, crête 0.0065"
+   ],
+   [
+    "en_6745531990699497785",
+    "presque muet, crête 0.0049"
+   ],
+   [
+    "en_10899527843662463911",
+    "presque muet, crête 0.0088"
+   ],
+   [
+    "en_1727490782035998315",
+    "presque muet, crête 0.0072"
+   ],
+   [
+    "en_9817077029864554533",
+    "presque muet, crête 0.0078"
+   ],
+   [
+    "en_16010170383637871536",
+    "presque muet, crête 0.0057"
+   ],
+   [
+    "en_4821372520807131",
+    "presque muet, crête 0.0055"
+   ],
+   [
+    "en_11060294228176938598",
+    "presque muet, crête 0.0055"
+   ],
+   [
+    "en_17656538893065595043",
+    "presque muet, crête 0.0039"
+   ],
+   [
+    "en_2479496904141533095",
+    "presque muet, crête 0.0069"
+   ],
+   [
+    "en_1770419804458122000",
+    "presque muet, crête 0.0095"
+   ],
+   [
+    "en_15622589675144910207",
+    "presque muet, crête 0.0074"
+   ],
+   [
+    "en_16234809612157196531",
+    "presque muet, crête 0.0085"
+   ],
+   [
+    "en_4491697341889976683",
+    "presque muet, crête 0.0058"
+   ],
+   [
+    "en_17382227205265930996",
+    "presque muet, crête 0.0059"
+   ],
+   [
+    "en_3306779845046917300",
+    "presque muet, crête 0.0062"
+   ],
+   [
+    "en_12682843461389402977",
+    "presque muet, crête 0.0048"
+   ],
+   [
+    "en_2372674739221720006",
+    "presque muet, crête 0.0056"
+   ],
+   [
+    "en_7237307653762156914",
+    "presque muet, crête 0.0076"
+   ],
+   [
+    "en_18338037673431314900",
+    "presque muet, crête 0.0053"
+   ],
+   [
+    "en_15257026998252037010",
+    "presque muet, crête 0.0081"
+   ],
+   [
+    "en_15004506730396162914",
+    "presque muet, crête 0.0074"
+   ],
+   [
+    "en_5358875111503056320",
+    "presque muet, crête 0.0065"
+   ],
+   [
+    "en_4186976662250569146",
+    "presque muet, crête 0.0058"
+   ],
+   [
+    "en_17541705185473334415",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "en_15359249341091182172",
+    "presque muet, crête 0.0060"
+   ],
+   [
+    "en_15935462347202880059",
+    "presque muet, crête 0.0094"
+   ],
+   [
+    "en_9273458614645013056",
+    "presque muet, crête 0.0079"
+   ],
+   [
+    "en_6263891810431071444",
+    "presque muet, crête 0.0073"
+   ],
+   [
+    "en_6915474618514234246",
+    "presque muet, crête 0.0024"
+   ],
+   [
+    "en_10894616243452123700",
+    "presque muet, crête 0.0051"
+   ],
+   [
+    "en_15094027080386890060",
+    "presque muet, crête 0.0078"
+   ],
+   [
+    "en_6824515440136565318",
+    "presque muet, crête 0.0043"
+   ],
+   [
+    "en_4312337355143990691",
+    "presque muet, crête 0.0034"
+   ],
+   [
+    "en_11559094331412401332",
+    "presque muet, crête 0.0036"
+   ],
+   [
+    "en_11483786862560523973",
+    "presque muet, crête 0.0036"
+   ],
+   [
+    "en_10167324587744183095",
+    "presque muet, crête 0.0061"
+   ],
+   [
+    "en_4638707534646618403",
+    "presque muet, crête 0.0063"
+   ],
+   [
+    "en_14396239747345303015",
+    "presque muet, crête 0.0073"
+   ],
+   [
+    "en_77041922762474361",
+    "presque muet, crête 0.0035"
+   ],
+   [
+    "en_17629209318705923135",
+    "presque muet, crête 0.0043"
+   ],
+   [
+    "en_3208417939957005389",
+    "presque muet, crête 0.0078"
+   ],
+   [
+    "en_2611687111227264759",
+    "presque muet, crête 0.0087"
+   ],
+   [
+    "en_8856417737463972790",
+    "presque muet, crête 0.0093"
+   ],
+   [
+    "en_5482406888941085018",
+    "presque muet, crête 0.0027"
+   ],
+   [
+    "en_2512265253579641885",
+    "presque muet, crête 0.0073"
+   ],
+   [
+    "en_1830239880893513318",
+    "presque muet, crête 0.0068"
+   ],
+   [
+    "en_4937589470390171572",
+    "presque muet, crête 0.0070"
+   ],
+   [
+    "en_12618421744672029626",
+    "presque muet, crête 0.0059"
+   ],
+   [
+    "en_7490665909832439995",
+    "presque muet, crête 0.0048"
+   ],
+   [
+    "en_3611463628224454693",
+    "presque muet, crête 0.0042"
+   ],
+   [
+    "en_7774130357954037687",
+    "presque muet, crête 0.0095"
+   ],
+   [
+    "en_163369145011818208",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "en_18192639498290469063",
+    "presque muet, crête 0.0036"
+   ],
+   [
+    "en_14648010410081654131",
+    "presque muet, crête 0.0044"
+   ],
+   [
+    "en_8065205721681723081",
+    "presque muet, crête 0.0030"
+   ],
+   [
+    "en_14278251866048014426",
+    "presque muet, crête 0.0067"
+   ],
+   [
+    "en_9804762782045252114",
+    "presque muet, crête 0.0089"
+   ],
+   [
+    "en_7233685891059653046",
+    "presque muet, crête 0.0069"
+   ],
+   [
+    "en_10938576782105608041",
+    "presque muet, crête 0.0049"
+   ],
+   [
+    "en_12239464249642485259",
+    "presque muet, crête 0.0034"
+   ],
+   [
+    "en_17858903836434412568",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "en_14693330690944350091",
+    "presque muet, crête 0.0069"
+   ],
+   [
+    "en_8055381310140725360",
+    "presque muet, crête 0.0073"
+   ],
+   [
+    "en_1038214857203833067",
+    "presque muet, crête 0.0045"
+   ],
+   [
+    "en_15695900311829620190",
+    "presque muet, crête 0.0061"
+   ],
+   [
+    "en_12921155570472263117",
+    "presque muet, crête 0.0067"
+   ],
+   [
+    "en_16721823661104667622",
+    "presque muet, crête 0.0065"
+   ],
+   [
+    "en_8742060069420489184",
+    "presque muet, crête 0.0063"
+   ],
+   [
+    "en_851494165324091609",
+    "presque muet, crête 0.0072"
+   ],
+   [
+    "en_5966925948005244453",
+    "presque muet, crête 0.0095"
+   ],
+   [
+    "en_18348048016606756393",
+    "presque muet, crête 0.0080"
+   ],
+   [
+    "en_9989642899702468851",
+    "presque muet, crête 0.0040"
+   ],
+   [
+    "en_384435163157965470",
+    "presque muet, crête 0.0031"
+   ],
+   [
+    "en_1046653381869710616",
+    "presque muet, crête 0.0052"
+   ],
+   [
+    "en_9485750708964169814",
+    "presque muet, crête 0.0043"
+   ],
+   [
+    "en_14115239728007650784",
+    "presque muet, crête 0.0073"
+   ],
+   [
+    "en_3401231636665586110",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "en_7783164194712761839",
+    "presque muet, crête 0.0054"
+   ],
+   [
+    "en_1146643745158029931",
+    "presque muet, crête 0.0066"
+   ],
+   [
+    "en_4507570726474155114",
+    "presque muet, crête 0.0067"
+   ],
+   [
+    "en_12570605547501325774",
+    "presque muet, crête 0.0061"
+   ],
+   [
+    "en_3100569628927735189",
+    "presque muet, crête 0.0050"
+   ],
+   [
+    "en_13245569655363672734",
+    "presque muet, crête 0.0047"
+   ],
+   [
+    "en_8310039609116176436",
+    "presque muet, crête 0.0060"
+   ],
+   [
+    "en_5196260640941390313",
+    "presque muet, crête 0.0064"
+   ],
+   [
+    "en_13153302236168048197",
+    "presque muet, crête 0.0082"
+   ],
+   [
+    "en_11665346626937246597",
+    "presque muet, crête 0.0071"
+   ],
+   [
+    "en_14337122471415370884",
+    "presque muet, crête 0.0035"
+   ],
+   [
+    "en_17158526797037461547",
+    "presque muet, crête 0.0089"
+   ],
+   [
+    "en_517532078886085321",
+    "presque muet, crête 0.0062"
+   ],
+   [
+    "en_6933250279887426793",
+    "presque muet, crête 0.0057"
+   ],
+   [
+    "en_3709475786289139797",
+    "presque muet, crête 0.0051"
+   ],
+   [
+    "en_9999528530847666097",
+    "presque muet, crête 0.0057"
+   ],
+   [
+    "en_5198402243598272340",
+    "presque muet, crête 0.0075"
+   ],
+   [
+    "en_17695442797451759106",
+    "presque muet, crête 0.0033"
+   ],
+   [
+    "en_6203495122297129260",
+    "presque muet, crête 0.0065"
+   ],
+   [
+    "en_14868402834603110105",
+    "presque muet, crête 0.0037"
+   ],
+   [
+    "en_3491234462595391279",
+    "presque muet, crête 0.0036"
+   ],
+   [
+    "en_15842229443202938478",
+    "presque muet, crête 0.0076"
+   ],
+   [
+    "en_14077379425479054842",
+    "presque muet, crête 0.0059"
+   ],
+   [
+    "en_1970151869993494628",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "en_11596505942268625598",
+    "presque muet, crête 0.0038"
+   ],
+   [
+    "en_1036771894648013441",
+    "presque muet, crête 0.0071"
+   ],
+   [
+    "en_3560085468216752165",
+    "presque muet, crête 0.0071"
+   ],
+   [
+    "en_14472713183013529731",
+    "presque muet, crête 0.0099"
+   ],
+   [
+    "en_11525263464519603482",
+    "presque muet, crête 0.0043"
+   ],
+   [
+    "en_11827077161070295147",
+    "presque muet, crête 0.0034"
+   ],
+   [
+    "en_10969774925516121312",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "en_6243143230365031162",
+    "presque muet, crête 0.0069"
+   ],
+   [
+    "en_4690800207484418897",
+    "presque muet, crête 0.0073"
+   ],
+   [
+    "en_9864990645729015969",
+    "presque muet, crête 0.0048"
+   ],
+   [
+    "en_11974497390699501411",
+    "presque muet, crête 0.0040"
+   ],
+   [
+    "en_12596201646041937807",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "en_1447510838326873839",
+    "presque muet, crête 0.0060"
+   ],
+   [
+    "en_7963255664903240942",
+    "presque muet, crête 0.0054"
+   ],
+   [
+    "en_3083929122891715513",
+    "presque muet, crête 0.0038"
+   ],
+   [
+    "en_2619313403364116566",
+    "presque muet, crête 0.0044"
+   ],
+   [
+    "en_14291047344508554279",
+    "presque muet, crête 0.0083"
+   ],
+   [
+    "en_2888426082139840822",
+    "presque muet, crête 0.0041"
+   ],
+   [
+    "en_12200368278244671662",
+    "presque muet, crête 0.0075"
+   ],
+   [
+    "en_8260950316138046112",
+    "presque muet, crête 0.0084"
+   ],
+   [
+    "en_1963592535181342965",
+    "presque muet, crête 0.0076"
+   ],
+   [
+    "en_5131184112261114926",
+    "presque muet, crête 0.0072"
+   ],
+   [
+    "en_3664511950771966320",
+    "presque muet, crête 0.0050"
+   ],
+   [
+    "en_4848767269319106744",
+    "presque muet, crête 0.0069"
+   ],
+   [
+    "en_9177065516502908766",
+    "presque muet, crête 0.0077"
+   ],
+   [
+    "en_13732033283623109766",
+    "presque muet, crête 0.0029"
+   ],
+   [
+    "en_6275116524641817120",
+    "presque muet, crête 0.0038"
+   ],
+   [
+    "en_16311865697463361030",
+    "presque muet, crête 0.0049"
+   ],
+   [
+    "en_9099003922402856523",
+    "presque muet, crête 0.0059"
+   ],
+   [
+    "en_17535235071289984666",
+    "presque muet, crête 0.0040"
+   ],
+   [
+    "en_2013850546771709559",
+    "presque muet, crête 0.0050"
+   ],
+   [
+    "en_1054805305879816018",
+    "presque muet, crête 0.0080"
+   ],
+   [
+    "en_17567046183557458641",
+    "presque muet, crête 0.0078"
+   ],
+   [
+    "en_3359859709812172802",
+    "presque muet, crête 0.0066"
+   ],
+   [
+    "en_8573379125813015407",
+    "presque muet, crête 0.0073"
+   ],
+   [
+    "en_16545276994853978309",
+    "presque muet, crête 0.0069"
+   ],
+   [
+    "en_12462354014280856258",
+    "presque muet, crête 0.0077"
+   ],
+   [
+    "en_8476150411360889825",
+    "presque muet, crête 0.0067"
+   ],
+   [
+    "en_12784232275162817860",
+    "presque muet, crête 0.0076"
+   ],
+   [
+    "en_1111475259790805601",
+    "presque muet, crête 0.0048"
+   ],
+   [
+    "en_5143306658627135996",
+    "presque muet, crête 0.0060"
+   ],
+   [
+    "en_14384731673566706407",
+    "presque muet, crête 0.0071"
+   ],
+   [
+    "en_394135166243682296",
+    "presque muet, crête 0.0078"
+   ],
+   [
+    "en_9154457394779597213",
+    "presque muet, crête 0.0062"
+   ],
+   [
+    "en_6845248534284654",
+    "presque muet, crête 0.0074"
+   ],
+   [
+    "en_9052682159806783261",
+    "presque muet, crête 0.0071"
+   ],
+   [
+    "en_15739600005438498912",
+    "presque muet, crête 0.0030"
+   ],
+   [
+    "en_7411546787616977704",
+    "presque muet, crête 0.0075"
+   ],
+   [
+    "en_12230326991067783666",
+    "presque muet, crête 0.0084"
+   ],
+   [
+    "en_16437430878550556483",
+    "presque muet, crête 0.0056"
+   ],
+   [
+    "en_7147508536410384136",
+    "presque muet, crête 0.0070"
+   ],
+   [
+    "en_4041283782469778574",
+    "presque muet, crête 0.0095"
+   ],
+   [
+    "en_9492244844910613453",
+    "presque muet, crête 0.0098"
+   ],
+   [
+    "en_9253409408372025849",
+    "presque muet, crête 0.0064"
+   ],
+   [
+    "en_1553627708563736436",
+    "presque muet, crête 0.0058"
+   ],
+   [
+    "en_10622204403793540766",
+    "presque muet, crête 0.0090"
+   ],
+   [
+    "en_10383288285905292158",
+    "presque muet, crête 0.0064"
+   ],
+   [
+    "en_3495437884024744716",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "en_13963903782504043145",
+    "presque muet, crête 0.0070"
+   ],
+   [
+    "en_4562231445388891346",
+    "presque muet, crête 0.0025"
+   ],
+   [
+    "en_1803816418609037922",
+    "presque muet, crête 0.0098"
+   ],
+   [
+    "en_4666717028619624057",
+    "presque muet, crête 0.0051"
+   ],
+   [
+    "en_9951576861356531238",
+    "presque muet, crête 0.0052"
+   ],
+   [
+    "en_2497077037159179595",
+    "presque muet, crête 0.0071"
+   ],
+   [
+    "en_4940213511640275250",
+    "presque muet, crête 0.0043"
+   ],
+   [
+    "en_12966312239837756963",
+    "presque muet, crête 0.0024"
+   ],
+   [
+    "en_12018418318980824126",
+    "presque muet, crête 0.0060"
+   ],
+   [
+    "en_12970636128542220038",
+    "presque muet, crête 0.0067"
+   ],
+   [
+    "en_15278922555301201869",
+    "presque muet, crête 0.0036"
+   ],
+   [
+    "en_1270296314827012368",
+    "presque muet, crête 0.0028"
+   ],
+   [
+    "en_6701991686450020774",
+    "presque muet, crête 0.0071"
+   ],
+   [
+    "en_14624695685248966546",
+    "presque muet, crête 0.0061"
+   ],
+   [
+    "en_1891517816131569989",
+    "presque muet, crête 0.0025"
+   ],
+   [
+    "en_4498640649175127270",
+    "presque muet, crête 0.0069"
+   ],
+   [
+    "en_17744887036120495547",
+    "presque muet, crête 0.0064"
+   ],
+   [
+    "en_6909856093066898902",
+    "presque muet, crête 0.0072"
+   ],
+   [
+    "en_2782797728435367637",
+    "presque muet, crête 0.0093"
+   ],
+   [
+    "en_15167791612734877902",
+    "presque muet, crête 0.0053"
+   ],
+   [
+    "en_246428728867349252",
+    "presque muet, crête 0.0084"
+   ],
+   [
+    "en_6603783905885843777",
+    "presque muet, crête 0.0064"
+   ],
+   [
+    "en_2690730742102184605",
+    "presque muet, crête 0.0065"
+   ],
+   [
+    "en_9544888824256877274",
+    "presque muet, crête 0.0044"
+   ],
+   [
+    "en_12820699144181559822",
+    "presque muet, crête 0.0028"
+   ],
+   [
+    "en_18284781272143232129",
+    "presque muet, crête 0.0038"
+   ],
+   [
+    "en_17107523751051309601",
+    "presque muet, crête 0.0087"
+   ],
+   [
+    "en_11459777646810052940",
+    "presque muet, crête 0.0057"
+   ],
+   [
+    "en_14944400645209157789",
+    "presque muet, crête 0.0048"
+   ],
+   [
+    "en_17390731724222522492",
+    "presque muet, crête 0.0040"
+   ],
+   [
+    "en_18050107333341461921",
+    "presque muet, crête 0.0030"
+   ],
+   [
+    "en_3130624662424273953",
+    "presque muet, crête 0.0064"
+   ],
+   [
+    "en_9192331858482440321",
+    "presque muet, crête 0.0045"
+   ],
+   [
+    "en_15462197415062072209",
+    "presque muet, crête 0.0097"
+   ],
+   [
+    "en_1531123292382678510",
+    "presque muet, crête 0.0051"
+   ],
+   [
+    "en_13713355703439016228",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "en_10933070083389897676",
+    "presque muet, crête 0.0020"
+   ],
+   [
+    "en_6075416811919407935",
+    "presque muet, crête 0.0047"
+   ],
+   [
+    "en_15824575839049156888",
+    "presque muet, crête 0.0044"
+   ],
+   [
+    "en_4872682023567074953",
+    "presque muet, crête 0.0024"
+   ],
+   [
+    "en_15038927295183526116",
+    "presque muet, crête 0.0075"
+   ],
+   [
+    "en_2437577605225034571",
+    "presque muet, crête 0.0042"
+   ],
+   [
+    "en_7961517481926142457",
+    "presque muet, crête 0.0041"
+   ],
+   [
+    "en_8473036820953240930",
+    "presque muet, crête 0.0057"
+   ],
+   [
+    "en_17498257810809617374",
+    "presque muet, crête 0.0093"
+   ],
+   [
+    "en_6162405598905036396",
+    "presque muet, crête 0.0066"
+   ],
+   [
+    "en_156130586016414879",
+    "presque muet, crête 0.0030"
+   ],
+   [
+    "en_16200495359369533302",
+    "presque muet, crête 0.0037"
+   ],
+   [
+    "en_3111983050474671345",
+    "presque muet, crête 0.0069"
+   ],
+   [
+    "en_11374239868879585530",
+    "presque muet, crête 0.0077"
+   ],
+   [
+    "en_13809395828339499811",
+    "presque muet, crête 0.0035"
+   ],
+   [
+    "en_2809748946829114692",
+    "presque muet, crête 0.0039"
+   ],
+   [
+    "en_10233995782544396174",
+    "presque muet, crête 0.0035"
+   ],
+   [
+    "en_12442340605801616197",
+    "presque muet, crête 0.0063"
+   ],
+   [
+    "en_3797667971540248320",
+    "presque muet, crête 0.0045"
+   ],
+   [
+    "en_15966297335082605286",
+    "presque muet, crête 0.0045"
+   ],
+   [
+    "en_4844570914389909899",
+    "presque muet, crête 0.0081"
+   ],
+   [
+    "en_17623856607065799247",
+    "presque muet, crête 0.0075"
+   ],
+   [
+    "en_11617272550749387741",
+    "presque muet, crête 0.0064"
+   ],
+   [
+    "en_125194026787628519",
+    "presque muet, crête 0.0052"
+   ],
+   [
+    "en_14146977097620621690",
+    "presque muet, crête 0.0047"
+   ],
+   [
+    "en_3404855403082339212",
+    "presque muet, crête 0.0041"
+   ],
+   [
+    "en_12596571867015231445",
+    "presque muet, crête 0.0045"
+   ],
+   [
+    "en_18045404733982450413",
+    "presque muet, crête 0.0060"
+   ],
+   [
+    "en_17897122138146023259",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "en_13388880723958450388",
+    "presque muet, crête 0.0067"
+   ],
+   [
+    "en_5153770112137332001",
+    "presque muet, crête 0.0051"
+   ],
+   [
+    "en_4329375098749636027",
+    "presque muet, crête 0.0045"
+   ],
+   [
+    "en_3296442401947230785",
+    "presque muet, crête 0.0049"
+   ],
+   [
+    "en_17202654907652316758",
+    "presque muet, crête 0.0039"
+   ],
+   [
+    "en_3922043533653727350",
+    "presque muet, crête 0.0023"
+   ],
+   [
+    "en_6441357835378888974",
+    "presque muet, crête 0.0042"
+   ],
+   [
+    "en_2133693849393745219",
+    "presque muet, crête 0.0066"
+   ],
+   [
+    "en_13458636098813464476",
+    "presque muet, crête 0.0033"
+   ],
+   [
+    "en_14738234113419638776",
+    "presque muet, crête 0.0060"
+   ],
+   [
+    "en_8148321977143490493",
+    "presque muet, crête 0.0071"
+   ],
+   [
+    "en_5920564818407981934",
+    "presque muet, crête 0.0076"
+   ],
+   [
+    "en_10492761258488775721",
+    "presque muet, crête 0.0049"
+   ],
+   [
+    "en_9063124481850378787",
+    "presque muet, crête 0.0049"
+   ],
+   [
+    "en_9794832621341165457",
+    "presque muet, crête 0.0065"
+   ],
+   [
+    "en_11497310594035767755",
+    "presque muet, crête 0.0080"
+   ],
+   [
+    "en_10405958125670257178",
+    "presque muet, crête 0.0075"
+   ],
+   [
+    "en_6847551837519900288",
+    "presque muet, crête 0.0094"
+   ],
+   [
+    "en_2362130555763646360",
+    "presque muet, crête 0.0059"
+   ],
+   [
+    "en_3866409166763965048",
+    "presque muet, crête 0.0051"
+   ],
+   [
+    "en_5865390219641610051",
+    "presque muet, crête 0.0049"
+   ],
+   [
+    "en_3160468870562283269",
+    "presque muet, crête 0.0058"
+   ],
+   [
+    "en_11260391063812418810",
+    "presque muet, crête 0.0037"
+   ],
+   [
+    "en_18401388433019060091",
+    "presque muet, crête 0.0059"
+   ],
+   [
+    "en_972042798956052862",
+    "presque muet, crête 0.0053"
+   ],
+   [
+    "en_12316410148883063626",
+    "presque muet, crête 0.0067"
+   ],
+   [
+    "en_12890154668042466980",
+    "presque muet, crête 0.0020"
+   ],
+   [
+    "en_8361417265277853163",
+    "presque muet, crête 0.0089"
+   ],
+   [
+    "en_727761988624859269",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "en_11820398005906165915",
+    "presque muet, crête 0.0057"
+   ],
+   [
+    "en_970996899856075411",
+    "presque muet, crête 0.0040"
+   ],
+   [
+    "en_10751756685109361684",
+    "presque muet, crête 0.0063"
+   ],
+   [
+    "en_9427596237645207989",
+    "presque muet, crête 0.0078"
+   ],
+   [
+    "en_12953138808800823203",
+    "presque muet, crête 0.0090"
+   ],
+   [
+    "en_16989675193715509568",
+    "presque muet, crête 0.0069"
+   ],
+   [
+    "en_5531306493601107261",
+    "presque muet, crête 0.0050"
+   ],
+   [
+    "en_8660282724455407027",
+    "presque muet, crête 0.0071"
+   ],
+   [
+    "en_1731561740051730459",
+    "presque muet, crête 0.0072"
+   ],
+   [
+    "en_13359752682314548",
+    "presque muet, crête 0.0055"
+   ],
+   [
+    "en_7702334162140062110",
+    "presque muet, crête 0.0062"
+   ],
+   [
+    "en_17555259562398245870",
+    "presque muet, crête 0.0034"
+   ],
+   [
+    "en_1116140877447157610",
+    "presque muet, crête 0.0050"
+   ],
+   [
+    "en_7355420232561873190",
+    "presque muet, crête 0.0079"
+   ],
+   [
+    "en_5152804099019194563",
+    "presque muet, crête 0.0045"
+   ],
+   [
+    "en_129240607624460201",
+    "presque muet, crête 0.0075"
+   ],
+   [
+    "en_1153104690713813269",
+    "presque muet, crête 0.0084"
+   ],
+   [
+    "en_14212778709566873555",
+    "presque muet, crête 0.0071"
+   ],
+   [
+    "en_9559175292465220167",
+    "presque muet, crête 0.0095"
+   ],
+   [
+    "en_18045112717362407063",
+    "presque muet, crête 0.0052"
+   ],
+   [
+    "en_9976913881674290440",
+    "presque muet, crête 0.0031"
+   ],
+   [
+    "en_17837018222808398366",
+    "presque muet, crête 0.0056"
+   ],
+   [
+    "en_12700569942235742079",
+    "presque muet, crête 0.0095"
+   ],
+   [
+    "en_12897153867514448386",
+    "presque muet, crête 0.0083"
+   ],
+   [
+    "en_15820671163473629623",
+    "presque muet, crête 0.0068"
+   ],
+   [
+    "en_5220085499631368243",
+    "presque muet, crête 0.0036"
+   ],
+   [
+    "en_10849792007407044602",
+    "presque muet, crête 0.0033"
+   ],
+   [
+    "en_17559567402304106195",
+    "presque muet, crête 0.0062"
+   ],
+   [
+    "en_3474684838723877021",
+    "presque muet, crête 0.0067"
+   ],
+   [
+    "en_14139585382582687665",
+    "presque muet, crête 0.0090"
+   ],
+   [
+    "en_17901982257181767377",
+    "presque muet, crête 0.0026"
+   ]
+  ],
+  "sons_identiques": 0,
+  "signes": ".,'\"-():;’—“”–[]/$~?‘!"
+ },
+ "de": {
+  "sons": 862,
+  "phrases": 347,
+  "textes_differents": 347,
+  "phrases_avec_plusieurs_textes": [],
+  "textes_sous_plusieurs_numeros": [],
+  "lectures_par_phrase": {
+   "1": 37,
+   "2": 105,
+   "3": 205
+  },
+  "genre": {
+   "MALE": 862
+  },
+  "lignes_en_double": 0,
+  "sons_absents": [],
+  "sons_sans_ligne": [],
+  "textes_vides": [],
+  "phrases_avec_chiffre": 70,
+  "brut_et_simple_chiffres_differents": 0,
+  "duree": {
+   "total_h": 3.1525833333333333,
+   "mediane_s": 11.4,
+   "moyenne_s": 13.166241299303943,
+   "min_s": 3.6,
+   "max_s": 47.94,
+   "p95_s": 25.916999999999998,
+   "moins_de_7s": 110,
+   "plus_de_28s": 30
+  },
+  "mots_bruts": {
+   "total": 18517,
+   "mediane": 20.0,
+   "min": 5,
+   "max": 54,
+   "uniques": 7554
+  },
+  "niveau_rms_min_p5_med_p95_max": [
+   0.0054,
+   0.0076,
+   0.0327,
+   0.0714,
+   0.0854
+  ],
+  "formats": {
+   "16000 Hz, 1 voie, 32 bits, format 3": 862
+  },
+  "defauts": [],
+  "sons_identiques": 0,
+  "signes": ",.-\"()„“:;–'/[]?’~!"
+ },
+ "es": {
+  "sons": 908,
+  "phrases": 348,
+  "textes_differents": 348,
+  "phrases_avec_plusieurs_textes": [],
+  "textes_sous_plusieurs_numeros": [],
+  "lectures_par_phrase": {
+   "1": 26,
+   "2": 84,
+   "3": 238
+  },
+  "genre": {
+   "FEMALE": 304,
+   "MALE": 604
+  },
+  "lignes_en_double": 0,
+  "sons_absents": [],
+  "sons_sans_ligne": [],
+  "textes_vides": [],
+  "phrases_avec_chiffre": 67,
+  "brut_et_simple_chiffres_differents": 0,
+  "duree": {
+   "total_h": 3.090583333333333,
+   "mediane_s": 11.64,
+   "moyenne_s": 12.253414096916298,
+   "min_s": 4.92,
+   "max_s": 30.3,
+   "p95_s": 18.999,
+   "moins_de_7s": 43,
+   "plus_de_28s": 2
+  },
+  "mots_bruts": {
+   "total": 23262,
+   "mediane": 25.0,
+   "min": 8,
+   "max": 63,
+   "uniques": 9130
+  },
+  "niveau_rms_min_p5_med_p95_max": [
+   0.0227,
+   0.0305,
+   0.0568,
+   0.1141,
+   0.1412
+  ],
+  "formats": {
+   "16000 Hz, 1 voie, 32 bits, format 3": 908
+  },
+  "defauts": [],
+  "sons_identiques": 0,
+  "signes": ",.()»«:;-'[]¿?¡!"
+ },
+ "it": {
+  "sons": 865,
+  "phrases": 346,
+  "textes_differents": 346,
+  "phrases_avec_plusieurs_textes": [],
+  "textes_sous_plusieurs_numeros": [],
+  "lectures_par_phrase": {
+   "1": 35,
+   "2": 103,
+   "3": 208
+  },
+  "genre": {
+   "FEMALE": 827,
+   "MALE": 38
+  },
+  "lignes_en_double": 0,
+  "sons_absents": [],
+  "sons_sans_ligne": [],
+  "textes_vides": [],
+  "phrases_avec_chiffre": 69,
+  "brut_et_simple_chiffres_differents": 0,
+  "duree": {
+   "total_h": 3.521183333333333,
+   "mediane_s": 13.92,
+   "moyenne_s": 14.654635838150288,
+   "min_s": 5.28,
+   "max_s": 52.92,
+   "p95_s": 24.815999999999995,
+   "moins_de_7s": 23,
+   "plus_de_28s": 17
+  },
+  "mots_bruts": {
+   "total": 20605,
+   "mediane": 22.0,
+   "min": 8,
+   "max": 71,
+   "uniques": 8468
+  },
+  "niveau_rms_min_p5_med_p95_max": [
+   0.0127,
+   0.0275,
+   0.0457,
+   0.0906,
+   0.1067
+  ],
+  "formats": {
+   "16000 Hz, 1 voie, 32 bits, format 3": 865
+  },
+  "defauts": [],
+  "sons_identiques": 0,
+  "signes": ",.'\"():-;’/%$[]–!?"
+ },
+ "nl": {
+  "sons": 364,
+  "phrases": 251,
+  "textes_differents": 251,
+  "phrases_avec_plusieurs_textes": [],
+  "textes_sous_plusieurs_numeros": [],
+  "lectures_par_phrase": {
+   "1": 151,
+   "2": 87,
+   "3": 13
+  },
+  "genre": {
+   "MALE": 364
+  },
+  "lignes_en_double": 0,
+  "sons_absents": [],
+  "sons_sans_ligne": [],
+  "textes_vides": [],
+  "phrases_avec_chiffre": 53,
+  "brut_et_simple_chiffres_differents": 0,
+  "duree": {
+   "total_h": 0.9687166666666667,
+   "mediane_s": 9.059999999999999,
+   "moyenne_s": 9.580714285714286,
+   "min_s": 3.6,
+   "max_s": 23.7,
+   "p95_s": 17.04,
+   "moins_de_7s": 93,
+   "plus_de_28s": 0
+  },
+  "mots_bruts": {
+   "total": 8288,
+   "mediane": 21.0,
+   "min": 6,
+   "max": 58,
+   "uniques": 5681
+  },
+  "niveau_rms_min_p5_med_p95_max": [
+   0.0012,
+   0.0018,
+   0.0031,
+   0.0316,
+   0.0413
+  ],
+  "formats": {
+   "16000 Hz, 1 voie, 32 bits, format 3": 364
+  },
+  "defauts": [],
+  "sons_identiques": 0,
+  "signes": ".,-'():;?%[]!–/"
+ },
+ "pl": {
+  "sons": 758,
+  "phrases": 330,
+  "textes_differents": 330,
+  "phrases_avec_plusieurs_textes": [],
+  "textes_sous_plusieurs_numeros": [],
+  "lectures_par_phrase": {
+   "1": 57,
+   "2": 118,
+   "3": 155
+  },
+  "genre": {
+   "MALE": 524,
+   "FEMALE": 234
+  },
+  "lignes_en_double": 0,
+  "sons_absents": [],
+  "sons_sans_ligne": [],
+  "textes_vides": [],
+  "phrases_avec_chiffre": 60,
+  "brut_et_simple_chiffres_differents": 0,
+  "duree": {
+   "total_h": 2.050683333333333,
+   "mediane_s": 9.42,
+   "moyenne_s": 9.739393139841688,
+   "min_s": 3.0,
+   "max_s": 24.48,
+   "p95_s": 15.84,
+   "moins_de_7s": 160,
+   "plus_de_28s": 0
+  },
+  "mots_bruts": {
+   "total": 14332,
+   "mediane": 18.0,
+   "min": 5,
+   "max": 44,
+   "uniques": 6351
+  },
+  "niveau_rms_min_p5_med_p95_max": [
+   0.0017,
+   0.0023,
+   0.0186,
+   0.0445,
+   0.063
+  ],
+  "formats": {
+   "16000 Hz, 1 voie, 32 bits, format 3": 758
+  },
+  "defauts": [],
+  "sons_identiques": 0,
+  "signes": ",.()„”–:-;/'%?[]!"
+ },
+ "pt-BR": {
+  "sons": 919,
+  "phrases": 349,
+  "textes_differents": 349,
+  "phrases_avec_plusieurs_textes": [],
+  "textes_sous_plusieurs_numeros": [],
+  "lectures_par_phrase": {
+   "1": 19,
+   "2": 90,
+   "3": 240
+  },
+  "genre": {
+   "MALE": 919
+  },
+  "lignes_en_double": 0,
+  "sons_absents": [],
+  "sons_sans_ligne": [],
+  "textes_vides": [],
+  "phrases_avec_chiffre": 73,
+  "brut_et_simple_chiffres_differents": 0,
+  "duree": {
+   "total_h": 3.238916666666667,
+   "mediane_s": 11.88,
+   "moyenne_s": 12.687812840043525,
+   "min_s": 4.44,
+   "max_s": 37.14,
+   "p95_s": 20.105999999999995,
+   "moins_de_7s": 42,
+   "plus_de_28s": 10
+  },
+  "mots_bruts": {
+   "total": 21276,
+   "mediane": 22.0,
+   "min": 7,
+   "max": 60,
+   "uniques": 8216
+  },
+  "niveau_rms_min_p5_med_p95_max": [
+   0.0175,
+   0.0271,
+   0.0626,
+   0.1491,
+   0.173
+  ],
+  "formats": {
+   "16000 Hz, 1 voie, 32 bits, format 3": 919
+  },
+  "defauts": [],
+  "sons_identiques": 0,
+  "signes": ",.-\"():;'—/“”–[]!?%"
+ },
+ "ru": {
+  "sons": 775,
+  "phrases": 344,
+  "textes_differents": 344,
+  "phrases_avec_plusieurs_textes": [],
+  "textes_sous_plusieurs_numeros": [],
+  "lectures_par_phrase": {
+   "1": 45,
+   "2": 167,
+   "3": 132
+  },
+  "genre": {
+   "MALE": 362,
+   "FEMALE": 413
+  },
+  "lignes_en_double": 0,
+  "sons_absents": [],
+  "sons_sans_ligne": [],
+  "textes_vides": [],
+  "phrases_avec_chiffre": 72,
+  "brut_et_simple_chiffres_differents": 0,
+  "duree": {
+   "total_h": 2.498283333333333,
+   "mediane_s": 11.1,
+   "moyenne_s": 11.604929032258065,
+   "min_s": 4.5,
+   "max_s": 33.84,
+   "p95_s": 19.44,
+   "moins_de_7s": 70,
+   "plus_de_28s": 2
+  },
+  "mots_bruts": {
+   "total": 15039,
+   "mediane": 18.0,
+   "min": 5,
+   "max": 51,
+   "uniques": 6774
+  },
+  "niveau_rms_min_p5_med_p95_max": [
+   0.0013,
+   0.0019,
+   0.0116,
+   0.0574,
+   0.0692
+  ],
+  "formats": {
+   "16000 Hz, 1 voie, 32 bits, format 3": 775
+  },
+  "defauts": [],
+  "sons_identiques": 0,
+  "signes": ",.\"-()—:–;!?%‑/[]№"
+ },
+ "uk": {
+  "sons": 750,
+  "phrases": 329,
+  "textes_differents": 329,
+  "phrases_avec_plusieurs_textes": [],
+  "textes_sous_plusieurs_numeros": [],
+  "lectures_par_phrase": {
+   "1": 64,
+   "2": 109,
+   "3": 156
+  },
+  "genre": {
+   "MALE": 750
+  },
+  "lignes_en_double": 0,
+  "sons_absents": [],
+  "sons_sans_ligne": [],
+  "textes_vides": [],
+  "phrases_avec_chiffre": 64,
+  "brut_et_simple_chiffres_differents": 0,
+  "duree": {
+   "total_h": 2.2625333333333333,
+   "mediane_s": 10.23,
+   "moyenne_s": 10.86016,
+   "min_s": 4.26,
+   "max_s": 28.92,
+   "p95_s": 17.252999999999997,
+   "moins_de_7s": 91,
+   "plus_de_28s": 1
+  },
+  "mots_bruts": {
+   "total": 14240,
+   "mediane": 17.0,
+   "min": 5,
+   "max": 51,
+   "uniques": 6363
+  },
+  "niveau_rms_min_p5_med_p95_max": [
+   0.0004,
+   0.0006,
+   0.0388,
+   0.1137,
+   0.1518
+  ],
+  "formats": {
+   "16000 Hz, 1 voie, 32 bits, format 3": 750
+  },
+  "defauts": [
+   [
+    "uk_16783453551236808773",
+    "presque muet, crête 0.0084"
+   ],
+   [
+    "uk_15963491081118257816",
+    "presque muet, crête 0.0092"
+   ],
+   [
+    "uk_7241737622850349236",
+    "presque muet, crête 0.0087"
+   ],
+   [
+    "uk_3813755944904737202",
+    "presque muet, crête 0.0087"
+   ],
+   [
+    "uk_16487679697406185084",
+    "presque muet, crête 0.0099"
+   ],
+   [
+    "uk_13076847693884587361",
+    "presque muet, crête 0.0055"
+   ],
+   [
+    "uk_10125576923505377212",
+    "presque muet, crête 0.0078"
+   ],
+   [
+    "uk_18073935776553585539",
+    "presque muet, crête 0.0066"
+   ],
+   [
+    "uk_8846032445152307485",
+    "presque muet, crête 0.0065"
+   ],
+   [
+    "uk_7314753011780600608",
+    "presque muet, crête 0.0054"
+   ],
+   [
+    "uk_175044549744679132",
+    "presque muet, crête 0.0090"
+   ],
+   [
+    "uk_13682589268840577535",
+    "presque muet, crête 0.0081"
+   ],
+   [
+    "uk_13451687282979336327",
+    "presque muet, crête 0.0074"
+   ],
+   [
+    "uk_16695226818244516957",
+    "presque muet, crête 0.0087"
+   ],
+   [
+    "uk_11243685309839461716",
+    "presque muet, crête 0.0081"
+   ],
+   [
+    "uk_8841790055493155793",
+    "presque muet, crête 0.0055"
+   ],
+   [
+    "uk_13704832350295329325",
+    "presque muet, crête 0.0043"
+   ],
+   [
+    "uk_817453852873435042",
+    "presque muet, crête 0.0088"
+   ],
+   [
+    "uk_5269879462048688131",
+    "presque muet, crête 0.0065"
+   ],
+   [
+    "uk_115408010408639935",
+    "presque muet, crête 0.0038"
+   ],
+   [
+    "uk_4217959126953786453",
+    "presque muet, crête 0.0047"
+   ],
+   [
+    "uk_6110197830821234367",
+    "presque muet, crête 0.0099"
+   ],
+   [
+    "uk_13011647632233325672",
+    "presque muet, crête 0.0083"
+   ],
+   [
+    "uk_5289628018337801805",
+    "presque muet, crête 0.0068"
+   ],
+   [
+    "uk_5063614851878079013",
+    "presque muet, crête 0.0056"
+   ],
+   [
+    "uk_17520720141137239569",
+    "presque muet, crête 0.0050"
+   ],
+   [
+    "uk_16399198543759989961",
+    "presque muet, crête 0.0064"
+   ],
+   [
+    "uk_1647307305208256278",
+    "presque muet, crête 0.0070"
+   ],
+   [
+    "uk_5379292109836825550",
+    "presque muet, crête 0.0065"
+   ],
+   [
+    "uk_1605256758395715020",
+    "presque muet, crête 0.0040"
+   ],
+   [
+    "uk_5825838702308828585",
+    "presque muet, crête 0.0084"
+   ],
+   [
+    "uk_253669588121590081",
+    "presque muet, crête 0.0047"
+   ],
+   [
+    "uk_6626154575309304633",
+    "presque muet, crête 0.0037"
+   ],
+   [
+    "uk_14340534824268638388",
+    "presque muet, crête 0.0073"
+   ],
+   [
+    "uk_6695965740086345035",
+    "presque muet, crête 0.0047"
+   ],
+   [
+    "uk_6762787267439099756",
+    "presque muet, crête 0.0063"
+   ],
+   [
+    "uk_14163357946080257701",
+    "presque muet, crête 0.0052"
+   ],
+   [
+    "uk_3751599387110461954",
+    "presque muet, crête 0.0051"
+   ],
+   [
+    "uk_13632473448868654216",
+    "presque muet, crête 0.0038"
+   ],
+   [
+    "uk_13226758815315737902",
+    "presque muet, crête 0.0072"
+   ],
+   [
+    "uk_3925970133168212967",
+    "presque muet, crête 0.0032"
+   ],
+   [
+    "uk_4621908056378069315",
+    "presque muet, crête 0.0099"
+   ],
+   [
+    "uk_5612756676047087966",
+    "presque muet, crête 0.0044"
+   ],
+   [
+    "uk_7053312219873802735",
+    "presque muet, crête 0.0041"
+   ],
+   [
+    "uk_6797873048906813981",
+    "presque muet, crête 0.0086"
+   ],
+   [
+    "uk_9860344929419659329",
+    "presque muet, crête 0.0069"
+   ],
+   [
+    "uk_1638268318693600098",
+    "presque muet, crête 0.0094"
+   ],
+   [
+    "uk_658158873617295703",
+    "presque muet, crête 0.0067"
+   ],
+   [
+    "uk_7801309231844093427",
+    "presque muet, crête 0.0068"
+   ],
+   [
+    "uk_11429595225259689399",
+    "presque muet, crête 0.0043"
+   ],
+   [
+    "uk_16266744819564567819",
+    "presque muet, crête 0.0081"
+   ],
+   [
+    "uk_9232258902647022612",
+    "presque muet, crête 0.0062"
+   ],
+   [
+    "uk_13558298765563176043",
+    "presque muet, crête 0.0042"
+   ],
+   [
+    "uk_1645199061851406090",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "uk_15207119305322687635",
+    "presque muet, crête 0.0042"
+   ],
+   [
+    "uk_16223223447657943401",
+    "presque muet, crête 0.0068"
+   ],
+   [
+    "uk_16519298233248780705",
+    "presque muet, crête 0.0036"
+   ],
+   [
+    "uk_17836680211971102968",
+    "presque muet, crête 0.0085"
+   ],
+   [
+    "uk_1125912715146118842",
+    "presque muet, crête 0.0037"
+   ],
+   [
+    "uk_5718557364435824006",
+    "presque muet, crête 0.0058"
+   ],
+   [
+    "uk_3974123642343458924",
+    "presque muet, crête 0.0049"
+   ],
+   [
+    "uk_13466442227499326391",
+    "presque muet, crête 0.0052"
+   ],
+   [
+    "uk_12340201221281017924",
+    "presque muet, crête 0.0047"
+   ],
+   [
+    "uk_3671486994592834888",
+    "presque muet, crête 0.0068"
+   ],
+   [
+    "uk_15338758620183207607",
+    "presque muet, crête 0.0032"
+   ],
+   [
+    "uk_9757791660141188219",
+    "presque muet, crête 0.0042"
+   ],
+   [
+    "uk_17775567120086365477",
+    "presque muet, crête 0.0075"
+   ],
+   [
+    "uk_7672713085554367938",
+    "presque muet, crête 0.0065"
+   ],
+   [
+    "uk_2222427730189227396",
+    "presque muet, crête 0.0072"
+   ],
+   [
+    "uk_6534336023455657951",
+    "presque muet, crête 0.0079"
+   ],
+   [
+    "uk_64123455494235414",
+    "presque muet, crête 0.0070"
+   ],
+   [
+    "uk_1557806801453947805",
+    "presque muet, crête 0.0085"
+   ],
+   [
+    "uk_6925143509838122843",
+    "presque muet, crête 0.0066"
+   ],
+   [
+    "uk_5020433104459274264",
+    "presque muet, crête 0.0080"
+   ],
+   [
+    "uk_14748126172566813904",
+    "presque muet, crête 0.0040"
+   ],
+   [
+    "uk_3863948189877160580",
+    "presque muet, crête 0.0053"
+   ],
+   [
+    "uk_4821683952561318087",
+    "presque muet, crête 0.0097"
+   ],
+   [
+    "uk_6286812014864111386",
+    "presque muet, crête 0.0073"
+   ],
+   [
+    "uk_13316827489861116371",
+    "presque muet, crête 0.0075"
+   ],
+   [
+    "uk_12701931191774945405",
+    "presque muet, crête 0.0045"
+   ],
+   [
+    "uk_9338860927214947673",
+    "presque muet, crête 0.0093"
+   ],
+   [
+    "uk_3712247733537315821",
+    "presque muet, crête 0.0038"
+   ],
+   [
+    "uk_5207576196791524788",
+    "presque muet, crête 0.0082"
+   ],
+   [
+    "uk_3126178431926347242",
+    "presque muet, crête 0.0090"
+   ],
+   [
+    "uk_14723530716710254038",
+    "presque muet, crête 0.0044"
+   ],
+   [
+    "uk_10881789925561997906",
+    "presque muet, crête 0.0044"
+   ],
+   [
+    "uk_15334279588399248263",
+    "presque muet, crête 0.0035"
+   ],
+   [
+    "uk_4260638407182941269",
+    "presque muet, crête 0.0096"
+   ],
+   [
+    "uk_16456083497318639181",
+    "presque muet, crête 0.0083"
+   ],
+   [
+    "uk_3696718728897597008",
+    "presque muet, crête 0.0099"
+   ],
+   [
+    "uk_1182450899807209309",
+    "presque muet, crête 0.0039"
+   ],
+   [
+    "uk_4464691066468951780",
+    "presque muet, crête 0.0050"
+   ],
+   [
+    "uk_13345985710746070647",
+    "presque muet, crête 0.0044"
+   ],
+   [
+    "uk_857726348115110010",
+    "presque muet, crête 0.0067"
+   ],
+   [
+    "uk_16428628591152504351",
+    "presque muet, crête 0.0063"
+   ],
+   [
+    "uk_3307716679983550713",
+    "presque muet, crête 0.0084"
+   ],
+   [
+    "uk_5248626507498130645",
+    "presque muet, crête 0.0072"
+   ],
+   [
+    "uk_15447151419524947923",
+    "presque muet, crête 0.0074"
+   ],
+   [
+    "uk_8153066312812998195",
+    "presque muet, crête 0.0039"
+   ],
+   [
+    "uk_5945415150448928596",
+    "presque muet, crête 0.0060"
+   ],
+   [
+    "uk_15860562843564644807",
+    "presque muet, crête 0.0043"
+   ],
+   [
+    "uk_2661192897836272758",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "uk_10999299247776921188",
+    "presque muet, crête 0.0073"
+   ],
+   [
+    "uk_10999061020252317583",
+    "presque muet, crête 0.0039"
+   ],
+   [
+    "uk_14879883797271956360",
+    "presque muet, crête 0.0074"
+   ],
+   [
+    "uk_6961632632853038331",
+    "presque muet, crête 0.0033"
+   ],
+   [
+    "uk_15797072323416769517",
+    "presque muet, crête 0.0090"
+   ],
+   [
+    "uk_12383936501511910783",
+    "presque muet, crête 0.0048"
+   ],
+   [
+    "uk_11661046372543178464",
+    "presque muet, crête 0.0069"
+   ],
+   [
+    "uk_17052805723977188009",
+    "presque muet, crête 0.0044"
+   ],
+   [
+    "uk_7956082106654436704",
+    "presque muet, crête 0.0076"
+   ],
+   [
+    "uk_18253059343604899684",
+    "presque muet, crête 0.0054"
+   ],
+   [
+    "uk_5855380960652147208",
+    "presque muet, crête 0.0079"
+   ],
+   [
+    "uk_15205978680137043418",
+    "presque muet, crête 0.0055"
+   ],
+   [
+    "uk_1545122122999214569",
+    "presque muet, crête 0.0072"
+   ],
+   [
+    "uk_14060003231561508833",
+    "presque muet, crête 0.0063"
+   ],
+   [
+    "uk_17073122593868201415",
+    "presque muet, crête 0.0039"
+   ],
+   [
+    "uk_5111591958185187198",
+    "presque muet, crête 0.0088"
+   ],
+   [
+    "uk_3349931848558343942",
+    "presque muet, crête 0.0035"
+   ],
+   [
+    "uk_8740820029919223151",
+    "presque muet, crête 0.0062"
+   ],
+   [
+    "uk_370281443941835346",
+    "presque muet, crête 0.0044"
+   ],
+   [
+    "uk_7987744162126648718",
+    "presque muet, crête 0.0085"
+   ],
+   [
+    "uk_6710301171262591209",
+    "presque muet, crête 0.0087"
+   ],
+   [
+    "uk_15294294615590686152",
+    "presque muet, crête 0.0045"
+   ],
+   [
+    "uk_11820484391475961392",
+    "presque muet, crête 0.0076"
+   ],
+   [
+    "uk_5167440769262220486",
+    "presque muet, crête 0.0062"
+   ],
+   [
+    "uk_14557379311137986740",
+    "presque muet, crête 0.0038"
+   ],
+   [
+    "uk_4504760097959803324",
+    "presque muet, crête 0.0053"
+   ],
+   [
+    "uk_3541277587578427431",
+    "presque muet, crête 0.0096"
+   ],
+   [
+    "uk_10204854852631573453",
+    "presque muet, crête 0.0068"
+   ],
+   [
+    "uk_10479653954828478799",
+    "presque muet, crête 0.0059"
+   ],
+   [
+    "uk_14947103635558822885",
+    "presque muet, crête 0.0038"
+   ],
+   [
+    "uk_12403273847417140749",
+    "presque muet, crête 0.0053"
+   ],
+   [
+    "uk_13083002729591869503",
+    "presque muet, crête 0.0050"
+   ],
+   [
+    "uk_5481478238095192397",
+    "presque muet, crête 0.0071"
+   ],
+   [
+    "uk_7177130321767122387",
+    "presque muet, crête 0.0082"
+   ],
+   [
+    "uk_8094865693928395330",
+    "presque muet, crête 0.0039"
+   ],
+   [
+    "uk_9163633538142268784",
+    "presque muet, crête 0.0037"
+   ],
+   [
+    "uk_18439229655552379104",
+    "presque muet, crête 0.0084"
+   ],
+   [
+    "uk_14189725849297096729",
+    "presque muet, crête 0.0085"
+   ],
+   [
+    "uk_6323687618625284620",
+    "presque muet, crête 0.0091"
+   ],
+   [
+    "uk_380510413813243697",
+    "presque muet, crête 0.0051"
+   ],
+   [
+    "uk_12732077854155819408",
+    "presque muet, crête 0.0046"
+   ],
+   [
+    "uk_11764929843436578009",
+    "presque muet, crête 0.0083"
+   ],
+   [
+    "uk_5786345005493283775",
+    "presque muet, crête 0.0041"
+   ],
+   [
+    "uk_16159951100838151679",
+    "presque muet, crête 0.0088"
+   ],
+   [
+    "uk_13992344413149392717",
+    "presque muet, crête 0.0042"
+   ],
+   [
+    "uk_6955396162958198587",
+    "presque muet, crête 0.0068"
+   ],
+   [
+    "uk_13002170813035940970",
+    "presque muet, crête 0.0085"
+   ],
+   [
+    "uk_13664792118303891057",
+    "presque muet, crête 0.0047"
+   ],
+   [
+    "uk_16178873210969120611",
+    "presque muet, crête 0.0049"
+   ],
+   [
+    "uk_16807047031511924525",
+    "presque muet, crête 0.0090"
+   ]
+  ],
+  "sons_identiques": 0,
+  "signes": ",.\"-'()—:–;/?!’~[]"
+ }
+}

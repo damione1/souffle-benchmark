@@ -1,0 +1,1999 @@
+{
+ "sons_trop_longs": [
+  {
+   "id": "fr_2274557611628732428",
+   "duree_s": 33.54,
+   "donne_s": {
+    "nano": 30.2,
+    "parakeet-ultra": 30.7,
+    "whisper-turbo": 29.7
+   },
+   "fautes": {
+    "nano|avec": 2,
+    "nano|sans": 0,
+    "parakeet-ultra|avec": 1,
+    "parakeet-ultra|sans": 0,
+    "whisper-turbo|avec": 2,
+    "whisper-turbo|sans": 0
+   },
+   "mots": 70
+  }
+ ],
+ "regles": {
+  "fleurs": {
+   "principal": {
+    "nano": {
+     "avec": {
+      "taux": 6.062639821029083,
+      "bas": 5.432756723203598,
+      "haut": 6.713194906826383,
+      "erreurs": 1084,
+      "mots": 17880,
+      "sons": 675,
+      "phrases": 332
+     },
+     "sans": {
+      "taux": 4.0715883668903805,
+      "bas": 3.554123293347707,
+      "haut": 4.600840082904532,
+      "erreurs": 728,
+      "mots": 17880,
+      "sons": 675,
+      "phrases": 332
+     },
+     "sans_moins_avec": {
+      "ecart": -1.9910514541387025,
+      "bas": -2.350596009053747,
+      "haut": -1.6378854905197635,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 226,
+     "degrades": 41,
+     "egaux": 408,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "parakeet-ultra": {
+     "avec": {
+      "taux": 6.286353467561521,
+      "bas": 5.686195100208925,
+      "haut": 6.908888155656833,
+      "erreurs": 1124,
+      "mots": 17880,
+      "sons": 675,
+      "phrases": 332
+     },
+     "sans": {
+      "taux": 4.41834451901566,
+      "bas": 3.7977267962004437,
+      "haut": 5.112906191821879,
+      "erreurs": 790,
+      "mots": 17880,
+      "sons": 675,
+      "phrases": 332
+     },
+     "sans_moins_avec": {
+      "ecart": -1.8680089485458613,
+      "bas": -2.3771387745527517,
+      "haut": -1.2708720591650977,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 255,
+     "degrades": 65,
+     "egaux": 355,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "whisper-turbo": {
+     "avec": {
+      "taux": 8.115212527964205,
+      "bas": 7.341680010425447,
+      "haut": 8.914744548454317,
+      "erreurs": 1451,
+      "mots": 17880,
+      "sons": 675,
+      "phrases": 332
+     },
+     "sans": {
+      "taux": 5.251677852348993,
+      "bas": 4.577831489936183,
+      "haut": 5.980142013978258,
+      "erreurs": 939,
+      "mots": 17880,
+      "sons": 675,
+      "phrases": 332
+     },
+     "sans_moins_avec": {
+      "ecart": -2.8635346756152127,
+      "bas": -3.4304615109902685,
+      "haut": -2.24334515242131,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 267,
+     "degrades": 52,
+     "egaux": 356,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "entre_modeles": {
+     "nano moins parakeet-ultra": {
+      "avec": {
+       "ecart": -0.22371364653243847,
+       "bas": -0.6061329430485151,
+       "haut": 0.17354409379098437,
+       "p_difference": 0.2718,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -0.34675615212527966,
+       "bas": -0.9048256194309738,
+       "haut": 0.13494004988016964,
+       "p_difference": 0.1744,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": -0.12304250559284116,
+       "bas": -0.6961447564321015,
+       "haut": 0.38003106844305623
+      }
+     },
+     "nano moins whisper-turbo": {
+      "avec": {
+       "ecart": -2.052572706935123,
+       "bas": -2.5941581952863726,
+       "haut": -1.5177349319845297,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -1.180089485458613,
+       "bas": -1.7174365699309169,
+       "haut": -0.6873168371557254,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 0.87248322147651,
+       "bas": 0.24585902595581086,
+       "haut": 1.459282026876931
+      }
+     },
+     "parakeet-ultra moins whisper-turbo": {
+      "avec": {
+       "ecart": -1.8288590604026846,
+       "bas": -2.3774896939658747,
+       "haut": -1.2920498462745513,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -0.8333333333333334,
+       "bas": -1.4915018820888413,
+       "haut": -0.1463535939579843,
+       "p_difference": 0.022,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 0.9955257270693513,
+       "bas": 0.3109211265048599,
+       "haut": 1.708385334571776
+      }
+     }
+    }
+   },
+   "tous les sons": {
+    "nano": {
+     "avec": {
+      "taux": 6.050139275766017,
+      "bas": 5.425930605263933,
+      "haut": 6.696618982538708,
+      "erreurs": 1086,
+      "mots": 17950,
+      "sons": 676,
+      "phrases": 332
+     },
+     "sans": {
+      "taux": 4.055710306406685,
+      "bas": 3.5384670528479294,
+      "haut": 4.588949520761571,
+      "erreurs": 728,
+      "mots": 17950,
+      "sons": 676,
+      "phrases": 332
+     },
+     "sans_moins_avec": {
+      "ecart": -1.9944289693593316,
+      "bas": -2.35332268469063,
+      "haut": -1.6414689800504125,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 227,
+     "degrades": 41,
+     "egaux": 408,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "parakeet-ultra": {
+     "avec": {
+      "taux": 6.2674094707520895,
+      "bas": 5.67213676063931,
+      "haut": 6.8845345008445245,
+      "erreurs": 1125,
+      "mots": 17950,
+      "sons": 676,
+      "phrases": 332
+     },
+     "sans": {
+      "taux": 4.401114206128134,
+      "bas": 3.784423900454337,
+      "haut": 5.091077191294659,
+      "erreurs": 790,
+      "mots": 17950,
+      "sons": 676,
+      "phrases": 332
+     },
+     "sans_moins_avec": {
+      "ecart": -1.8662952646239555,
+      "bas": -2.3726683350943865,
+      "haut": -1.2720642993539846,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 256,
+     "degrades": 65,
+     "egaux": 355,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "whisper-turbo": {
+     "avec": {
+      "taux": 8.094707520891365,
+      "bas": 7.318686109821742,
+      "haut": 8.892959332572536,
+      "erreurs": 1453,
+      "mots": 17950,
+      "sons": 676,
+      "phrases": 332
+     },
+     "sans": {
+      "taux": 5.231197771587744,
+      "bas": 4.557573624792012,
+      "haut": 5.956296986611448,
+      "erreurs": 939,
+      "mots": 17950,
+      "sons": 676,
+      "phrases": 332
+     },
+     "sans_moins_avec": {
+      "ecart": -2.863509749303621,
+      "bas": -3.4300124917025268,
+      "haut": -2.244957227323217,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 268,
+     "degrades": 52,
+     "egaux": 356,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "entre_modeles": {
+     "nano moins parakeet-ultra": {
+      "avec": {
+       "ecart": -0.21727019498607242,
+       "bas": -0.599425839797666,
+       "haut": 0.1791024169575558,
+       "p_difference": 0.2842,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -0.34540389972144847,
+       "bas": -0.9010691389921873,
+       "haut": 0.13440310889930104,
+       "p_difference": 0.1744,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": -0.12813370473537605,
+       "bas": -0.6990356232088821,
+       "haut": 0.3712953631364273
+      }
+     },
+     "nano moins whisper-turbo": {
+      "avec": {
+       "ecart": -2.0445682451253484,
+       "bas": -2.5859159229367727,
+       "haut": -1.513870704663732,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -1.1754874651810585,
+       "bas": -1.7105169470826513,
+       "haut": -0.6831464975265537,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 0.8690807799442897,
+       "bas": 0.24492481522220919,
+       "haut": 1.4531160374981589
+      }
+     },
+     "parakeet-ultra moins whisper-turbo": {
+      "avec": {
+       "ecart": -1.8272980501392757,
+       "bas": -2.375402375402375,
+       "haut": -1.2926192730175416,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -0.83008356545961,
+       "bas": -1.485481830468222,
+       "haut": -0.14579321515517682,
+       "p_difference": 0.022,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 0.9972144846796658,
+       "bas": 0.3152534209897649,
+       "haut": 1.707298567290547
+      }
+     }
+    }
+   },
+   "moins de 8.5 s": {
+    "nano": {
+     "avec": {
+      "taux": 5.712925493930016,
+      "bas": 4.698790892092337,
+      "haut": 6.807281737355611,
+      "erreurs": 240,
+      "mots": 4201,
+      "sons": 219,
+      "phrases": 142
+     },
+     "sans": {
+      "taux": 4.1894786955486785,
+      "bas": 3.356843223583472,
+      "haut": 5.107778819119026,
+      "erreurs": 176,
+      "mots": 4201,
+      "sons": 219,
+      "phrases": 142
+     },
+     "sans_moins_avec": {
+      "ecart": -1.5234467983813378,
+      "bas": -2.215667540927262,
+      "haut": -0.8671820284109681,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 43,
+     "degrades": 9,
+     "egaux": 167,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "parakeet-ultra": {
+     "avec": {
+      "taux": 6.165198762199476,
+      "bas": 5.240992044922789,
+      "haut": 7.146275705702192,
+      "erreurs": 259,
+      "mots": 4201,
+      "sons": 219,
+      "phrases": 142
+     },
+     "sans": {
+      "taux": 4.713163532492263,
+      "bas": 3.8479474909008506,
+      "haut": 5.663017284655973,
+      "erreurs": 198,
+      "mots": 4201,
+      "sons": 219,
+      "phrases": 142
+     },
+     "sans_moins_avec": {
+      "ecart": -1.4520352297072125,
+      "bas": -2.2007849981485523,
+      "haut": -0.7228719209472414,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 59,
+     "degrades": 21,
+     "egaux": 139,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "whisper-turbo": {
+     "avec": {
+      "taux": 7.807664841704356,
+      "bas": 6.66349183823897,
+      "haut": 9.04873093389441,
+      "erreurs": 328,
+      "mots": 4201,
+      "sons": 219,
+      "phrases": 142
+     },
+     "sans": {
+      "taux": 6.046179481075934,
+      "bas": 4.8383053736090424,
+      "haut": 7.504529550975006,
+      "erreurs": 254,
+      "mots": 4201,
+      "sons": 219,
+      "phrases": 142
+     },
+     "sans_moins_avec": {
+      "ecart": -1.7614853606284218,
+      "bas": -2.8224882566795055,
+      "haut": -0.5865085441599028,
+      "p_difference": 0.007,
+      "p_corrigee": 0.007
+     },
+     "ameliores": 57,
+     "degrades": 18,
+     "egaux": 144,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "entre_modeles": {
+     "nano moins parakeet-ultra": {
+      "avec": {
+       "ecart": -0.4522732682694596,
+       "bas": -1.246830713083825,
+       "haut": 0.34654109143884404,
+       "p_difference": 0.2788,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -0.5236848369435848,
+       "bas": -1.2159141619624125,
+       "haut": 0.19235508776263763,
+       "p_difference": 0.1592,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": -0.07141156867412521,
+       "bas": -0.8056646410322867,
+       "haut": 0.6345589330426603
+      }
+     },
+     "nano moins whisper-turbo": {
+      "avec": {
+       "ecart": -2.0947393477743392,
+       "bas": -3.2092381698774894,
+       "haut": -1.0164704724477545,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -1.8567007855272555,
+       "bas": -3.216051185159739,
+       "haut": -0.72626313134612,
+       "p_difference": 0.0004,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 0.23803856224708403,
+       "bas": -1.004664956736636,
+       "haut": 1.418670034945223
+      }
+     },
+     "parakeet-ultra moins whisper-turbo": {
+      "avec": {
+       "ecart": -1.6424660795048798,
+       "bas": -2.7743907094668434,
+       "haut": -0.5536145029278683,
+       "p_difference": 0.0028,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -1.3330159485836706,
+       "bas": -2.6578421822290523,
+       "haut": -0.17818509275026378,
+       "p_difference": 0.022,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 0.3094501309212092,
+       "bas": -0.9268917455124237,
+       "haut": 1.474933387550695
+      }
+     }
+    }
+   },
+   "8.5 à 11.5 s": {
+    "nano": {
+     "avec": {
+      "taux": 6.13680323544927,
+      "bas": 5.036245362152957,
+      "haut": 7.301080985291511,
+      "erreurs": 349,
+      "mots": 5687,
+      "sons": 227,
+      "phrases": 166
+     },
+     "sans": {
+      "taux": 3.745384209600844,
+      "bas": 2.894107789464976,
+      "haut": 4.619762997623955,
+      "erreurs": 213,
+      "mots": 5687,
+      "sons": 227,
+      "phrases": 166
+     },
+     "sans_moins_avec": {
+      "ecart": -2.391419025848426,
+      "bas": -3.0303162261880257,
+      "haut": -1.7937047434389477,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 85,
+     "degrades": 14,
+     "egaux": 128,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "parakeet-ultra": {
+     "avec": {
+      "taux": 6.295058906277475,
+      "bas": 5.206298470345147,
+      "haut": 7.405382606833665,
+      "erreurs": 358,
+      "mots": 5687,
+      "sons": 227,
+      "phrases": 166
+     },
+     "sans": {
+      "taux": 4.026727624406541,
+      "bas": 3.181739503821925,
+      "haut": 4.9223561163455924,
+      "erreurs": 229,
+      "mots": 5687,
+      "sons": 227,
+      "phrases": 166
+     },
+     "sans_moins_avec": {
+      "ecart": -2.2683312818709336,
+      "bas": -2.9490800821677996,
+      "haut": -1.5972049558683075,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 83,
+     "degrades": 18,
+     "egaux": 126,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "whisper-turbo": {
+     "avec": {
+      "taux": 8.51063829787234,
+      "bas": 7.273643790491851,
+      "haut": 9.801910370694031,
+      "erreurs": 484,
+      "mots": 5687,
+      "sons": 227,
+      "phrases": 166
+     },
+     "sans": {
+      "taux": 4.993845612801126,
+      "bas": 3.9675575746487173,
+      "haut": 6.081093061146252,
+      "erreurs": 284,
+      "mots": 5687,
+      "sons": 227,
+      "phrases": 166
+     },
+     "sans_moins_avec": {
+      "ecart": -3.516792685071215,
+      "bas": -4.38951120536707,
+      "haut": -2.7127786878764772,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 105,
+     "degrades": 16,
+     "egaux": 106,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "entre_modeles": {
+     "nano moins parakeet-ultra": {
+      "avec": {
+       "ecart": -0.1582556708282047,
+       "bas": -0.7762108357330069,
+       "haut": 0.4725401885236215,
+       "p_difference": 0.6274,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -0.2813434148056972,
+       "bas": -0.8353221957040573,
+       "haut": 0.2643754331383711,
+       "p_difference": 0.3218,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": -0.12308774397749253,
+       "bas": -0.8242284405391008,
+       "haut": 0.5544973258881596
+      }
+     },
+     "nano moins whisper-turbo": {
+      "avec": {
+       "ecart": -2.37383506242307,
+       "bas": -3.286588856699818,
+       "haut": -1.4860127993156809,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -1.2484614032002814,
+       "bas": -1.9681521093777057,
+       "haut": -0.5487024857836004,
+       "p_difference": 0.0002,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 1.1253736592227888,
+       "bas": 0.18269197176336846,
+       "haut": 2.1063675704653178
+      }
+     },
+     "parakeet-ultra moins whisper-turbo": {
+      "avec": {
+       "ecart": -2.2155793915948654,
+       "bas": -3.1042606880692696,
+       "haut": -1.3568987291242203,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -0.9671179883945842,
+       "bas": -1.7189489520060628,
+       "haut": -0.22903150660401983,
+       "p_difference": 0.01,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 1.2484614032002814,
+       "bas": 0.338465797147862,
+       "haut": 2.2151690397201387
+      }
+     }
+    }
+   },
+   "11.5 s et plus": {
+    "nano": {
+     "avec": {
+      "taux": 6.193693693693693,
+      "bas": 5.3152153661943515,
+      "haut": 7.104081801018116,
+      "erreurs": 495,
+      "mots": 7992,
+      "sons": 229,
+      "phrases": 157
+     },
+     "sans": {
+      "taux": 4.241741741741742,
+      "bas": 3.4687995230049116,
+      "haut": 5.031598376383837,
+      "erreurs": 339,
+      "mots": 7992,
+      "sons": 229,
+      "phrases": 157
+     },
+     "sans_moins_avec": {
+      "ecart": -1.951951951951952,
+      "bas": -2.492474676927606,
+      "haut": -1.4249636778951786,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 98,
+     "degrades": 18,
+     "egaux": 113,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "parakeet-ultra": {
+     "avec": {
+      "taux": 6.343843843843844,
+      "bas": 5.491292699580195,
+      "haut": 7.217883449144774,
+      "erreurs": 507,
+      "mots": 7992,
+      "sons": 229,
+      "phrases": 157
+     },
+     "sans": {
+      "taux": 4.542042042042042,
+      "bas": 3.4977120600401457,
+      "haut": 5.813168982588917,
+      "erreurs": 363,
+      "mots": 7992,
+      "sons": 229,
+      "phrases": 157
+     },
+     "sans_moins_avec": {
+      "ecart": -1.8018018018018018,
+      "bas": -2.672669327111395,
+      "haut": -0.6847216394728699,
+      "p_difference": 0.0042,
+      "p_corrigee": 0.0042
+     },
+     "ameliores": 113,
+     "degrades": 26,
+     "egaux": 90,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "whisper-turbo": {
+     "avec": {
+      "taux": 7.995495495495495,
+      "bas": 6.800707144422105,
+      "haut": 9.214812411723944,
+      "erreurs": 639,
+      "mots": 7992,
+      "sons": 229,
+      "phrases": 157
+     },
+     "sans": {
+      "taux": 5.0175175175175175,
+      "bas": 4.0978862178609745,
+      "haut": 6.038790552301315,
+      "erreurs": 401,
+      "mots": 7992,
+      "sons": 229,
+      "phrases": 157
+     },
+     "sans_moins_avec": {
+      "ecart": -2.977977977977978,
+      "bas": -3.911319451321007,
+      "haut": -1.996288015251267,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 105,
+     "degrades": 18,
+     "egaux": 106,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "entre_modeles": {
+     "nano moins parakeet-ultra": {
+      "avec": {
+       "ecart": -0.15015015015015015,
+       "bas": -0.7159729782163832,
+       "haut": 0.4186511462201463,
+       "p_difference": 0.5828,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -0.3003003003003003,
+       "bas": -1.3541110282137807,
+       "haut": 0.5647919749850377,
+       "p_difference": 0.5966,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": -0.15015015015015015,
+       "bas": -1.2498476752905887,
+       "haut": 0.7237382167976726
+      }
+     },
+     "nano moins whisper-turbo": {
+      "avec": {
+       "ecart": -1.8018018018018018,
+       "bas": -2.6078449874659815,
+       "haut": -1.0047468380318154,
+       "p_difference": 0.0002,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -0.7757757757757757,
+       "bas": -1.5326416666494758,
+       "haut": -0.13707377651942265,
+       "p_difference": 0.0146,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 1.026026026026026,
+       "bas": 0.07307910578100736,
+       "haut": 1.9170045932752742
+      }
+     },
+     "parakeet-ultra moins whisper-turbo": {
+      "avec": {
+       "ecart": -1.6516516516516517,
+       "bas": -2.500996269026924,
+       "haut": -0.8015507281050073,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -0.4754754754754755,
+       "bas": -1.5849609208499065,
+       "haut": 0.7464801986742152,
+       "p_difference": 0.4056,
+       "p_non_inferiorite": 0.0004
+      },
+      "changement": {
+       "ecart": 1.1761761761761762,
+       "bas": -0.013035518922977848,
+       "haut": 2.4022541609356507
+      }
+     }
+    }
+   }
+  },
+  "courante": {
+   "principal": {
+    "nano": {
+     "avec": {
+      "taux": 6.951573309529123,
+      "bas": 6.247525932895339,
+      "haut": 7.67352596416285,
+      "erreurs": 1246,
+      "mots": 17924,
+      "sons": 675,
+      "phrases": 332
+     },
+     "sans": {
+      "taux": 5.2722606561035485,
+      "bas": 4.586689741048411,
+      "haut": 6.015088087650286,
+      "erreurs": 945,
+      "mots": 17924,
+      "sons": 675,
+      "phrases": 332
+     },
+     "sans_moins_avec": {
+      "ecart": -1.6793126534255747,
+      "bas": -2.1475049930642967,
+      "haut": -1.1708881724475706,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 224,
+     "degrades": 60,
+     "egaux": 391,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "parakeet-ultra": {
+     "avec": {
+      "taux": 7.431376924793573,
+      "bas": 6.709175770681092,
+      "haut": 8.165747346175777,
+      "erreurs": 1332,
+      "mots": 17924,
+      "sons": 675,
+      "phrases": 332
+     },
+     "sans": {
+      "taux": 4.597188127650078,
+      "bas": 4.056880363953195,
+      "haut": 5.156543615456248,
+      "erreurs": 824,
+      "mots": 17924,
+      "sons": 675,
+      "phrases": 332
+     },
+     "sans_moins_avec": {
+      "ecart": -2.834188797143495,
+      "bas": -3.301451868715066,
+      "haut": -2.378581216501473,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 284,
+     "degrades": 51,
+     "egaux": 340,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "whisper-turbo": {
+     "avec": {
+      "taux": 8.893104217808524,
+      "bas": 8.05337725250936,
+      "haut": 9.7428055380404,
+      "erreurs": 1594,
+      "mots": 17924,
+      "sons": 675,
+      "phrases": 332
+     },
+     "sans": {
+      "taux": 6.070073644275832,
+      "bas": 5.31694832379035,
+      "haut": 6.882490159402979,
+      "erreurs": 1088,
+      "mots": 17924,
+      "sons": 675,
+      "phrases": 332
+     },
+     "sans_moins_avec": {
+      "ecart": -2.8230305735326935,
+      "bas": -3.404078310152158,
+      "haut": -2.1915661831130575,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 268,
+     "degrades": 51,
+     "egaux": 356,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "entre_modeles": {
+     "nano moins parakeet-ultra": {
+      "avec": {
+       "ecart": -0.4798036152644499,
+       "bas": -0.917651913851803,
+       "haut": -0.02810528778480155,
+       "p_difference": 0.0404,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": 0.6750725284534702,
+       "bas": 0.1547879064588942,
+       "haut": 1.2423791681670016,
+       "p_difference": 0.0122,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 1.15487614371792,
+       "bas": 0.5771713233544227,
+       "haut": 1.7476357060985892
+      }
+     },
+     "nano moins whisper-turbo": {
+      "avec": {
+       "ecart": -1.941530908279402,
+       "bas": -2.490740755903668,
+       "haut": -1.3900688774487782,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -0.797812988172283,
+       "bas": -1.4464813888745927,
+       "haut": -0.16397733471030135,
+       "p_difference": 0.013,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 1.143717920107119,
+       "bas": 0.42887200293196515,
+       "haut": 1.8553593695693673
+      }
+     },
+     "parakeet-ultra moins whisper-turbo": {
+      "avec": {
+       "ecart": -1.461727293014952,
+       "bas": -2.031083257821188,
+       "haut": -0.8982564104140404,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -1.4728855166257533,
+       "bas": -2.0825691169230334,
+       "haut": -0.8989771687918078,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": -0.01115822361080116,
+       "bas": -0.6865069522868894,
+       "haut": 0.6318561765445267
+      }
+     }
+    }
+   },
+   "tous les sons": {
+    "nano": {
+     "avec": {
+      "taux": 6.9352597943873295,
+      "bas": 6.230050417998629,
+      "haut": 7.65356358631024,
+      "erreurs": 1248,
+      "mots": 17995,
+      "sons": 676,
+      "phrases": 332
+     },
+     "sans": {
+      "taux": 5.251458738538483,
+      "bas": 4.567275724703203,
+      "haut": 5.9943485501732345,
+      "erreurs": 945,
+      "mots": 17995,
+      "sons": 676,
+      "phrases": 332
+     },
+     "sans_moins_avec": {
+      "ecart": -1.683801055848847,
+      "bas": -2.150180526727869,
+      "haut": -1.177088866583563,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 225,
+     "degrades": 60,
+     "egaux": 391,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "parakeet-ultra": {
+     "avec": {
+      "taux": 7.407613225896082,
+      "bas": 6.689287851428208,
+      "haut": 8.13989112862777,
+      "erreurs": 1333,
+      "mots": 17995,
+      "sons": 676,
+      "phrases": 332
+     },
+     "sans": {
+      "taux": 4.579049736037788,
+      "bas": 4.036656590480215,
+      "haut": 5.13775884905527,
+      "erreurs": 824,
+      "mots": 17995,
+      "sons": 676,
+      "phrases": 332
+     },
+     "sans_moins_avec": {
+      "ecart": -2.828563489858294,
+      "bas": -3.2937091149369015,
+      "haut": -2.374595164734781,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 285,
+     "degrades": 51,
+     "egaux": 340,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "whisper-turbo": {
+     "avec": {
+      "taux": 8.869130313976104,
+      "bas": 8.032324089434692,
+      "haut": 9.719556598128113,
+      "erreurs": 1596,
+      "mots": 17995,
+      "sons": 676,
+      "phrases": 332
+     },
+     "sans": {
+      "taux": 6.046123923312031,
+      "bas": 5.288743157937328,
+      "haut": 6.859528146105645,
+      "erreurs": 1088,
+      "mots": 17995,
+      "sons": 676,
+      "phrases": 332
+     },
+     "sans_moins_avec": {
+      "ecart": -2.8230063906640734,
+      "bas": -3.4025365795258415,
+      "haut": -2.193576314372127,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 269,
+     "degrades": 51,
+     "egaux": 356,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "entre_modeles": {
+     "nano moins parakeet-ultra": {
+      "avec": {
+       "ecart": -0.4723534315087524,
+       "bas": -0.909687548405991,
+       "haut": -0.022323729894585087,
+       "p_difference": 0.0422,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": 0.6724090025006947,
+       "bas": 0.15301716785964967,
+       "haut": 1.2369711899519613,
+       "p_difference": 0.0122,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 1.144762434009447,
+       "bas": 0.5714484152602891,
+       "haut": 1.7324356180753941
+      }
+     },
+     "nano moins whisper-turbo": {
+      "avec": {
+       "ecart": -1.9338705195887747,
+       "bas": -2.481954811585818,
+       "haut": -1.3827873968177309,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -0.7946651847735482,
+       "bas": -1.4424804281240025,
+       "haut": -0.16336040125028553,
+       "p_difference": 0.013,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 1.1392053348152265,
+       "bas": 0.42624889695068147,
+       "haut": 1.8529926713608111
+      }
+     },
+     "parakeet-ultra moins whisper-turbo": {
+      "avec": {
+       "ecart": -1.4615170880800221,
+       "bas": -2.029363633215243,
+       "haut": -0.9006472325895392,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -1.4670741872742428,
+       "bas": -2.07388546000142,
+       "haut": -0.8954023395790327,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": -0.005557099194220617,
+       "bas": -0.676111959240382,
+       "haut": 0.6352751434098084
+      }
+     }
+    }
+   },
+   "moins de 8.5 s": {
+    "nano": {
+     "avec": {
+      "taux": 6.796116504854369,
+      "bas": 5.6215654511428665,
+      "haut": 8.042689267572033,
+      "erreurs": 287,
+      "mots": 4223,
+      "sons": 219,
+      "phrases": 142
+     },
+     "sans": {
+      "taux": 5.422685294814113,
+      "bas": 4.282637217273411,
+      "haut": 6.7170012440753855,
+      "erreurs": 229,
+      "mots": 4223,
+      "sons": 219,
+      "phrases": 142
+     },
+     "sans_moins_avec": {
+      "ecart": -1.3734312100402557,
+      "bas": -2.114375431310135,
+      "haut": -0.6446852595827962,
+      "p_difference": 0.0002,
+      "p_corrigee": 0.0004
+     },
+     "ameliores": 45,
+     "degrades": 13,
+     "egaux": 161,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "parakeet-ultra": {
+     "avec": {
+      "taux": 7.246033625384798,
+      "bas": 6.118972881354113,
+      "haut": 8.51713916609615,
+      "erreurs": 306,
+      "mots": 4223,
+      "sons": 219,
+      "phrases": 142
+     },
+     "sans": {
+      "taux": 5.043807719630594,
+      "bas": 4.132013916677782,
+      "haut": 6.053152585270062,
+      "erreurs": 213,
+      "mots": 4223,
+      "sons": 219,
+      "phrases": 142
+     },
+     "sans_moins_avec": {
+      "ecart": -2.202225905754203,
+      "bas": -3.054361739242156,
+      "haut": -1.4047327364829214,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 68,
+     "degrades": 16,
+     "egaux": 135,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "whisper-turbo": {
+     "avec": {
+      "taux": 9.045702107506512,
+      "bas": 7.699484019689425,
+      "haut": 10.49514983451341,
+      "erreurs": 382,
+      "mots": 4223,
+      "sons": 219,
+      "phrases": 142
+     },
+     "sans": {
+      "taux": 7.269713473833767,
+      "bas": 5.800737704918033,
+      "haut": 8.96250784485276,
+      "erreurs": 307,
+      "mots": 4223,
+      "sons": 219,
+      "phrases": 142
+     },
+     "sans_moins_avec": {
+      "ecart": -1.7759886336727444,
+      "bas": -2.887655442128423,
+      "haut": -0.5204768026590239,
+      "p_difference": 0.0088,
+      "p_corrigee": 0.0088
+     },
+     "ameliores": 58,
+     "degrades": 18,
+     "egaux": 143,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "entre_modeles": {
+     "nano moins parakeet-ultra": {
+      "avec": {
+       "ecart": -0.4499171205304286,
+       "bas": -1.244823214257325,
+       "haut": 0.34238409431250566,
+       "p_difference": 0.29,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": 0.37887757518351883,
+       "bas": -0.5127010020974132,
+       "haut": 1.3371846651501658,
+       "p_difference": 0.435,
+       "p_non_inferiorite": 0.0011
+      },
+      "changement": {
+       "ecart": 0.8287946957139475,
+       "bas": -0.09448564754815737,
+       "haut": 1.8316930819991313
+      }
+     },
+     "nano moins whisper-turbo": {
+      "avec": {
+       "ecart": -2.249585602652143,
+       "bas": -3.360980716447322,
+       "haut": -1.1541885802910867,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -1.8470281790196543,
+       "bas": -3.189078850691865,
+       "haut": -0.6309831524220115,
+       "p_difference": 0.002,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 0.40255742363248875,
+       "bas": -0.921802551033965,
+       "haut": 1.6389745104533828
+      }
+     },
+     "parakeet-ultra moins whisper-turbo": {
+      "avec": {
+       "ecart": -1.7996684821217144,
+       "bas": -2.949464744142974,
+       "haut": -0.6926618318102784,
+       "p_difference": 0.0012,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -2.2259057542031733,
+       "bas": -3.6496696465962697,
+       "haut": -1.031904789389001,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": -0.4262372720814587,
+       "bas": -1.8138718551546447,
+       "haut": 0.8820738497386058
+      }
+     }
+    }
+   },
+   "8.5 à 11.5 s": {
+    "nano": {
+     "avec": {
+      "taux": 6.883230904302019,
+      "bas": 5.672586335832885,
+      "haut": 8.13608307406706,
+      "erreurs": 392,
+      "mots": 5695,
+      "sons": 227,
+      "phrases": 166
+     },
+     "sans": {
+      "taux": 4.723441615452151,
+      "bas": 3.736411537366868,
+      "haut": 5.7411314596932534,
+      "erreurs": 269,
+      "mots": 5695,
+      "sons": 227,
+      "phrases": 166
+     },
+     "sans_moins_avec": {
+      "ecart": -2.1597892888498684,
+      "bas": -2.9254042034956838,
+      "haut": -1.467386740936585,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 84,
+     "degrades": 17,
+     "egaux": 126,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "parakeet-ultra": {
+     "avec": {
+      "taux": 7.497805092186129,
+      "bas": 6.223476871011527,
+      "haut": 8.803264750148273,
+      "erreurs": 427,
+      "mots": 5695,
+      "sons": 227,
+      "phrases": 166
+     },
+     "sans": {
+      "taux": 4.530289727831431,
+      "bas": 3.67439036175219,
+      "haut": 5.428239247466296,
+      "erreurs": 258,
+      "mots": 5695,
+      "sons": 227,
+      "phrases": 166
+     },
+     "sans_moins_avec": {
+      "ecart": -2.967515364354697,
+      "bas": -3.7085168687725263,
+      "haut": -2.256281738165009,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 91,
+     "degrades": 16,
+     "egaux": 120,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "whisper-turbo": {
+     "avec": {
+      "taux": 9.218612818261633,
+      "bas": 7.906168006290137,
+      "haut": 10.56601790705863,
+      "erreurs": 525,
+      "mots": 5695,
+      "sons": 227,
+      "phrases": 166
+     },
+     "sans": {
+      "taux": 5.864793678665496,
+      "bas": 4.693622899328243,
+      "haut": 7.119766148666927,
+      "erreurs": 334,
+      "mots": 5695,
+      "sons": 227,
+      "phrases": 166
+     },
+     "sans_moins_avec": {
+      "ecart": -3.353819139596137,
+      "bas": -4.258530886382278,
+      "haut": -2.5202852175073627,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 104,
+     "degrades": 15,
+     "egaux": 108,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "entre_modeles": {
+     "nano moins parakeet-ultra": {
+      "avec": {
+       "ecart": -0.6145741878841089,
+       "bas": -1.4473882705796677,
+       "haut": 0.1867988680868966,
+       "p_difference": 0.1472,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": 0.19315188762071994,
+       "bas": -0.49539464855049914,
+       "haut": 0.894852462281224,
+       "p_difference": 0.6156,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 0.8077260755048288,
+       "bas": -0.038960095899475314,
+       "haut": 1.6614465566014076
+      }
+     },
+     "nano moins whisper-turbo": {
+      "avec": {
+       "ecart": -2.3353819139596137,
+       "bas": -3.3161706958715915,
+       "haut": -1.3527825532825983,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -1.1413520632133451,
+       "bas": -2.1189596148770735,
+       "haut": -0.17893497697657362,
+       "p_difference": 0.018,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 1.1940298507462686,
+       "bas": 0.14944055027282607,
+       "haut": 2.2895294594604283
+      }
+     },
+     "parakeet-ultra moins whisper-turbo": {
+      "avec": {
+       "ecart": -1.7208077260755048,
+       "bas": -2.6685399505066276,
+       "haut": -0.7815370095750127,
+       "p_difference": 0.0004,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -1.334503950834065,
+       "bas": -2.146574274172361,
+       "haut": -0.556325816100785,
+       "p_difference": 0.0001,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 0.3863037752414399,
+       "bas": -0.5851707737940302,
+       "haut": 1.4128274637701475
+      }
+     }
+    }
+   },
+   "11.5 s et plus": {
+    "nano": {
+     "avec": {
+      "taux": 7.082188358730952,
+      "bas": 6.124160495255728,
+      "haut": 8.06680242877504,
+      "erreurs": 567,
+      "mots": 8006,
+      "sons": 229,
+      "phrases": 157
+     },
+     "sans": {
+      "taux": 5.58331251561329,
+      "bas": 4.523120480056659,
+      "haut": 6.73304120087195,
+      "erreurs": 447,
+      "mots": 8006,
+      "sons": 229,
+      "phrases": 157
+     },
+     "sans_moins_avec": {
+      "ecart": -1.4988758431176616,
+      "bas": -2.2816561398340256,
+      "haut": -0.5787289457567151,
+      "p_difference": 0.0016,
+      "p_corrigee": 0.0016
+     },
+     "ameliores": 95,
+     "degrades": 30,
+     "egaux": 104,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "parakeet-ultra": {
+     "avec": {
+      "taux": 7.481888583562328,
+      "bas": 6.529774418994544,
+      "haut": 8.48832963686559,
+      "erreurs": 599,
+      "mots": 8006,
+      "sons": 229,
+      "phrases": 157
+     },
+     "sans": {
+      "taux": 4.409193105171122,
+      "bas": 3.6292264157795566,
+      "haut": 5.239154494944755,
+      "erreurs": 353,
+      "mots": 8006,
+      "sons": 229,
+      "phrases": 157
+     },
+     "sans_moins_avec": {
+      "ecart": -3.0726954783912066,
+      "bas": -3.7797638187391684,
+      "haut": -2.4031771928422563,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 125,
+     "degrades": 19,
+     "egaux": 85,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "whisper-turbo": {
+     "avec": {
+      "taux": 8.581064201848614,
+      "bas": 7.338306134103061,
+      "haut": 9.834140044090265,
+      "erreurs": 687,
+      "mots": 8006,
+      "sons": 229,
+      "phrases": 157
+     },
+     "sans": {
+      "taux": 5.58331251561329,
+      "bas": 4.600721019662765,
+      "haut": 6.620553359683795,
+      "erreurs": 447,
+      "mots": 8006,
+      "sons": 229,
+      "phrases": 157
+     },
+     "sans_moins_avec": {
+      "ecart": -2.9977516862353233,
+      "bas": -3.942055779738836,
+      "haut": -1.99718254606739,
+      "p_difference": 0.0001,
+      "p_corrigee": 0.00030000000000000003
+     },
+     "ameliores": 106,
+     "degrades": 18,
+     "egaux": 105,
+     "lecture": "le découpage ajoute des fautes, au moins 1 point"
+    },
+    "entre_modeles": {
+     "nano moins parakeet-ultra": {
+      "avec": {
+       "ecart": -0.39970022483137646,
+       "bas": -1.0265661920762321,
+       "haut": 0.2180869071504163,
+       "p_difference": 0.2084,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": 1.1741194104421684,
+       "bas": 0.3246870574623213,
+       "haut": 2.147842311452174,
+       "p_difference": 0.0064,
+       "p_non_inferiorite": 0.0434
+      },
+      "changement": {
+       "ecart": 1.5738196352735447,
+       "bas": 0.6829567973367728,
+       "haut": 2.5991693615001976
+      }
+     },
+     "nano moins whisper-turbo": {
+      "avec": {
+       "ecart": -1.4988758431176616,
+       "bas": -2.3195237029931577,
+       "haut": -0.6954443681629268,
+       "p_difference": 0.0004,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": 0.0,
+       "bas": -0.9672910038698919,
+       "haut": 0.967160343926922,
+       "p_difference": 0.9906,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": 1.4988758431176616,
+       "bas": 0.3265829166874839,
+       "haut": 2.6869226657488676
+      }
+     },
+     "parakeet-ultra moins whisper-turbo": {
+      "avec": {
+       "ecart": -1.0991756182862853,
+       "bas": -1.9913657887646485,
+       "haut": -0.21276196608942774,
+       "p_difference": 0.0146,
+       "p_non_inferiorite": 0.0001
+      },
+      "sans": {
+       "ecart": -1.1741194104421684,
+       "bas": -2.0760957535071856,
+       "haut": -0.35657439562806253,
+       "p_difference": 0.0034,
+       "p_non_inferiorite": 0.0001
+      },
+      "changement": {
+       "ecart": -0.0749437921558831,
+       "bas": -1.1284473688663763,
+       "haut": 0.9233438965020986
+      }
+     }
+    }
+   }
+  }
+ },
+ "effets_de_bord": {
+  "nano|avec": {
+   "vide": {
+    "nombre": 0,
+    "ids": []
+   },
+   "tronque": {
+    "nombre": 0,
+    "ids": []
+   },
+   "bloc_oublie": {
+    "nombre": 3,
+    "ids": [
+     "fr_3279074841800784693",
+     "fr_1532251563850813188",
+     "fr_14218582064729914931"
+    ]
+   },
+   "repetition": {
+    "nombre": 1,
+    "ids": [
+     "fr_14247434250013172097"
+    ]
+   },
+   "ajout_fin": {
+    "nombre": 7,
+    "ids": [
+     "fr_5583809432188860335",
+     "fr_12131971660452738342",
+     "fr_2223767058180697343",
+     "fr_17338748029224301554",
+     "fr_306765481508614838",
+     "fr_3292214861722888809",
+     "fr_9755490567928863556"
+    ]
+   }
+  },
+  "nano|sans": {
+   "vide": {
+    "nombre": 0,
+    "ids": []
+   },
+   "tronque": {
+    "nombre": 0,
+    "ids": []
+   },
+   "bloc_oublie": {
+    "nombre": 1,
+    "ids": [
+     "fr_14540129547604519203"
+    ]
+   },
+   "repetition": {
+    "nombre": 2,
+    "ids": [
+     "fr_2717766324364632627",
+     "fr_14247434250013172097"
+    ]
+   },
+   "ajout_fin": {
+    "nombre": 0,
+    "ids": []
+   }
+  },
+  "parakeet-ultra|avec": {
+   "vide": {
+    "nombre": 0,
+    "ids": []
+   },
+   "tronque": {
+    "nombre": 0,
+    "ids": []
+   },
+   "bloc_oublie": {
+    "nombre": 4,
+    "ids": [
+     "fr_16241586185849988251",
+     "fr_9058075681698274221",
+     "fr_3279074841800784693",
+     "fr_17885323158320780436"
+    ]
+   },
+   "repetition": {
+    "nombre": 0,
+    "ids": []
+   },
+   "ajout_fin": {
+    "nombre": 22,
+    "ids": [
+     "fr_5583809432188860335",
+     "fr_16241994582612171470",
+     "fr_6630670683326806541",
+     "fr_530200512798810100",
+     "fr_4671515428415792482",
+     "fr_14695303530827374599",
+     "fr_18224148165506643663",
+     "fr_12131971660452738342",
+     "fr_14541665863789988341",
+     "fr_17338748029224301554",
+     "fr_17596903299215091892",
+     "fr_11537679603629573994",
+     "fr_8048456904739408213",
+     "fr_306765481508614838",
+     "fr_16596041856027581235",
+     "fr_16132267734225650963",
+     "fr_7672015740007656557",
+     "fr_4088577714441894427",
+     "fr_6412727914279282068",
+     "fr_9755490567928863556",
+     "fr_8625649060138032882",
+     "fr_16430247717013095999"
+    ]
+   }
+  },
+  "parakeet-ultra|sans": {
+   "vide": {
+    "nombre": 0,
+    "ids": []
+   },
+   "tronque": {
+    "nombre": 0,
+    "ids": []
+   },
+   "bloc_oublie": {
+    "nombre": 0,
+    "ids": []
+   },
+   "repetition": {
+    "nombre": 0,
+    "ids": []
+   },
+   "ajout_fin": {
+    "nombre": 8,
+    "ids": [
+     "fr_2470164086297473470",
+     "fr_9182067139125495353",
+     "fr_17087096902724341712",
+     "fr_14971502000224121121",
+     "fr_5626587633335144215",
+     "fr_5576770007857336719",
+     "fr_613268077554581158",
+     "fr_10451502537136425109"
+    ]
+   }
+  },
+  "whisper-turbo|avec": {
+   "vide": {
+    "nombre": 0,
+    "ids": []
+   },
+   "tronque": {
+    "nombre": 3,
+    "ids": [
+     "fr_18138136126505624776",
+     "fr_14631242853567952666",
+     "fr_1593903879117138804"
+    ]
+   },
+   "bloc_oublie": {
+    "nombre": 14,
+    "ids": [
+     "fr_9747669897173511466",
+     "fr_17087096902724341712",
+     "fr_17815512019716102082",
+     "fr_18138136126505624776",
+     "fr_15046212832826875024",
+     "fr_9058075681698274221",
+     "fr_3279074841800784693",
+     "fr_14631242853567952666",
+     "fr_1552217295927142200",
+     "fr_1593903879117138804",
+     "fr_16845455022240045713",
+     "fr_2171666593138007192",
+     "fr_8293934506053704601",
+     "fr_2761421994358578930"
+    ]
+   },
+   "repetition": {
+    "nombre": 1,
+    "ids": [
+     "fr_13957746081811148824"
+    ]
+   },
+   "ajout_fin": {
+    "nombre": 8,
+    "ids": [
+     "fr_9454369584239797373",
+     "fr_5583809432188860335",
+     "fr_1536958056158826795",
+     "fr_2442077088303431914",
+     "fr_1772204777132524877",
+     "fr_16596041856027581235",
+     "fr_3292214861722888809",
+     "fr_9755490567928863556"
+    ]
+   }
+  },
+  "whisper-turbo|sans": {
+   "vide": {
+    "nombre": 0,
+    "ids": []
+   },
+   "tronque": {
+    "nombre": 0,
+    "ids": []
+   },
+   "bloc_oublie": {
+    "nombre": 2,
+    "ids": [
+     "fr_9747669897173511466",
+     "fr_17885323158320780436"
+    ]
+   },
+   "repetition": {
+    "nombre": 0,
+    "ids": []
+   },
+   "ajout_fin": {
+    "nombre": 2,
+    "ids": [
+     "fr_1536958056158826795",
+     "fr_8242393670634015978"
+    ]
+   }
+  }
+ },
+ "temps_ms": {
+  "nano": {
+   "decodages finaux, temoins avec": {
+    "n": 100,
+    "mediane": 160.759,
+    "c95": 255.58694999999997
+   },
+   "decodages finaux, memes sons sans": {
+    "n": 100,
+    "mediane": 163.55149999999998,
+    "c95": 243.38455
+   },
+   "decodages finaux, tous sans": {
+    "n": 676,
+    "mediane": 170.313,
+    "c95": 265.65475
+   },
+   "total avec apercus, temoins avec": {
+    "n": 100,
+    "mediane": 182.54304150000002,
+    "c95": 280.79376694999996
+   },
+   "total, memes sons sans": {
+    "n": 100,
+    "mediane": 163.6457085,
+    "c95": 243.49660444999998
+   },
+   "total, tous sans": {
+    "n": 676,
+    "mediane": 170.399042,
+    "c95": 265.7538335
+   }
+  },
+  "parakeet-ultra": {
+   "decodages finaux, temoins avec": {
+    "n": 100,
+    "mediane": 135.018,
+    "c95": 215.39024999999998
+   },
+   "decodages finaux, memes sons sans": {
+    "n": 100,
+    "mediane": 134.72750000000002,
+    "c95": 211.80264999999997
+   },
+   "decodages finaux, tous sans": {
+    "n": 676,
+    "mediane": 140.6895,
+    "c95": 227.21025
+   },
+   "total avec apercus, temoins avec": {
+    "n": 100,
+    "mediane": 152.7855205,
+    "c95": 242.3908455
+   },
+   "total, memes sons sans": {
+    "n": 100,
+    "mediane": 134.80624949999998,
+    "c95": 211.91445449999998
+   },
+   "total, tous sans": {
+    "n": 676,
+    "mediane": 140.800833,
+    "c95": 227.31412525
+   }
+  },
+  "whisper-turbo": {
+   "decodages finaux, temoins avec": {
+    "n": 100,
+    "mediane": 2124.798,
+    "c95": 3192.2328499999994
+   },
+   "decodages finaux, memes sons sans": {
+    "n": 100,
+    "mediane": 1137.9245,
+    "c95": 1213.4789999999998
+   },
+   "decodages finaux, tous sans": {
+    "n": 676,
+    "mediane": 1139.8765,
+    "c95": 1225.572
+   },
+   "total avec apercus, temoins avec": {
+    "n": 100,
+    "mediane": 3655.851729,
+    "c95": 5266.5014830499995
+   },
+   "total, memes sons sans": {
+    "n": 100,
+    "mediane": 1138.0254375,
+    "c95": 1213.62095865
+   },
+   "total, tous sans": {
+    "n": 676,
+    "mediane": 1139.9438335,
+    "c95": 1225.73703125
+   }
+  }
+ },
+ "controle_technique": {
+  "nano": {
+   "erreurs_sans": 0,
+   "alertes_sans": 0,
+   "sons_avec_un_seul_decodage_sans": 676,
+   "apercus_sans": 0,
+   "fenetres_par_son_temoins_avec": 2.58,
+   "temoins_decodes_en_une_seule_fenetre": 26,
+   "sons_avec_pause_ajoutee_sans": 571,
+   "temoins_avec_pause_ajoutee_avec": 38,
+   "memes_temoins_avec_pause_ajoutee_sans": 85,
+   "rejets_pas_de_parole_sans": 0,
+   "temoins_identiques_a_fleurs": 100,
+   "langues_whisper_sans": {}
+  },
+  "parakeet-ultra": {
+   "erreurs_sans": 0,
+   "alertes_sans": 0,
+   "sons_avec_un_seul_decodage_sans": 676,
+   "apercus_sans": 0,
+   "fenetres_par_son_temoins_avec": 2.58,
+   "temoins_decodes_en_une_seule_fenetre": 26,
+   "sons_avec_pause_ajoutee_sans": 571,
+   "temoins_avec_pause_ajoutee_avec": 36,
+   "memes_temoins_avec_pause_ajoutee_sans": 85,
+   "rejets_pas_de_parole_sans": 0,
+   "temoins_identiques_a_fleurs": 100,
+   "langues_whisper_sans": {}
+  },
+  "whisper-turbo": {
+   "erreurs_sans": 0,
+   "alertes_sans": 0,
+   "sons_avec_un_seul_decodage_sans": 676,
+   "apercus_sans": 0,
+   "fenetres_par_son_temoins_avec": 2.58,
+   "temoins_decodes_en_une_seule_fenetre": 19,
+   "sons_avec_pause_ajoutee_sans": 0,
+   "temoins_avec_pause_ajoutee_avec": 0,
+   "memes_temoins_avec_pause_ajoutee_sans": 0,
+   "rejets_pas_de_parole_sans": 0,
+   "temoins_identiques_a_fleurs": 100,
+   "langues_whisper_sans": {
+    "en": 1,
+    "fr": 675
+   }
+  }
+ }
+}

@@ -2,6 +2,8 @@
 
 Copyright 2026 Damien Goehrig.
 
+This page covers the study on synthetic voices. The study on FLEURS contains texts by other authors and has its own page: [studies/fleurs-read-speech/LICENSING.md](studies/fleurs-read-speech/LICENSING.md).
+
 | What | Licence | Text |
 |---|---|---|
 | Programs: every `.py`, `.sh` and `.rs` file, including those in `frozen/`, and the two Cargo files of `programs/bench-tool/` | GPL-3.0-or-later, like the Soufflé app | [LICENSE](LICENSE) |
