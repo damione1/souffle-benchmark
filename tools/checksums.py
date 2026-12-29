@@ -2,7 +2,7 @@
 import hashlib, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP = {"checksums/SHA256SUMS", "RESULTS_STATUS.md"}
+SKIP = {"checksums/SHA256SUMS", "RESULTS_STATUS.md", ".git"}
 files = []
 for d, ds, fs in os.walk(ROOT):
     ds[:] = [x for x in ds if x not in (".git", "__pycache__") and not (d == ROOT and x == "studies")]
