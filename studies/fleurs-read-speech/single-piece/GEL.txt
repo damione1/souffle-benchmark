@@ -1,0 +1,14 @@
+# GEL du test sans découpage : 2026-12-28 [heure retirée]
+# Fait avant la compilation de l'app d'essai et avant toute mesure. Contrôle : cd ici, puis shasum -a 256 -c GEL.txt
+97daadc04fa5d3eaaf7f48fe8f1d122c364ca0acfa7ad1c412b1c1a9f185ffcf  PROTOCOLE.md
+12f72d7df11b09d6e609a9d731506e1bf29a24f34da8f3708170a10e4cc4c1a6  scripts/calcul.py
+04d4517da007b3c3feb7c0cc5a3813aab03e5cea89470ecd7713724e65f9a249  scripts/commun.py
+847b788145dc2788da58e2f32691b54eadf2e4ed0546a7ace12fd7f05ba7edde  scripts/controle.py
+a4279fd0771164afae995931e9c21720af8a9a132e34f4eb768d3af27f60f69d  scripts/lancer.sh
+3a0cf7b0305b570eb6e4e3d046b1617f1c875d282ca053dfd4376446e1907242  scripts/mesurer.py
+1118937276848d0de61e0fe0036cf4cf93d20154af2339b9d9ce706dc4310f04  scripts/plan.py
+5158989c6f9cbb5a9e52a262e6149852e4326c0ab98a73fcc5c41803ef3d72fa  scripts/verifier.py
+644f4b7930e14baf1c2b821cf0a5c80bb139eb142ecea73f184c31ec85b1a627  plan-controle.jsonl
+e1525375f236a5830dd81387b4de08f7da3899fe2fb1e391062a22e021491111  plan-principal.jsonl
+eb90c2b743edda5f9513d31aee146f6dc77039b473604ee3a8a454e0f8ac509e  ../2026-12-27-fleurs-etude3/brut/principal.jsonl
+2c129062da473f73130a0d3b1e40cbce52009c24aa43cfb656686bbd1f91d972  ../2026-12-27-fleurs-etude3/exploration/verif_fr.py

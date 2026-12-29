@@ -1,0 +1,24 @@
+{
+  "ru": {
+    "whisper-q5": {
+      "fautes": 1383,
+      "mots": 14945
+    },
+    "parakeet-ultra": {
+      "fautes": 1055,
+      "mots": 14945
+    },
+    "parakeet-v3-nouveau": {
+      "fautes": 1112,
+      "mots": 14945
+    },
+    "gigaam": {
+      "fautes": 535,
+      "mots": 14945
+    },
+    "whisper-turbo": {
+      "fautes": 1400,
+      "mots": 14945
+    }
+  }
+}

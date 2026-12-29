@@ -1,0 +1,163 @@
+diff --git a/app/src/engine/batch_session.rs b/app/src/engine/batch_session.rs
+index 042536ae..f022fca6 100644
+--- a/app/src/engine/batch_session.rs
++++ b/app/src/engine/batch_session.rs
+@@ -1,5 +1,5 @@
+ //! Source-separated batch state; both lanes borrow one loaded ASR model.
+-use super::batch_windows::{PreviewPolicy, SAMPLE_RATE, drain_ready_windows};
++use super::batch_windows::{PreviewPolicy, SAMPLE_RATE, drain_ready_windows, journal, whole_sound};
+ use super::{EngineError, Speaker, TranscriptionSegment};
+ use crate::filter::{
+     AudioFilterChain, PipelineConfig, build_audio_filters, resolve_vad_model_path,
+@@ -189,6 +189,9 @@ impl BatchSession {
+         };
+         lane.pcm.extend_from_slice(pcm);
+         lane.chosen = language.map(str::to_owned);
++        if whole_sound() {
++            return Ok(vec![]);
++        }
+         let (mut segments, finalized) = Self::finals(lane, None, language, &mut decode)?;
+         if !finalized {
+             segments.extend(Self::preview(
+@@ -301,7 +304,16 @@ impl BatchSession {
+             (None, Some(heard)) => WindowLanguage::Heard(heard),
+             (None, None) => WindowLanguage::Unknown,
+         };
++        let started = Instant::now();
+         let (mut segments, detected) = decode(pcm, original, known)?;
++        journal(|| {
++            format!(
++                "final fenetre={} ms={:.3} segments={}",
++                original.len(),
++                started.elapsed().as_secs_f64() * 1000.0,
++                segments.len()
++            )
++        });
+         normalize_window_timestamps(&mut segments, original.len());
+         remember_detected_language(&mut lane.language, language, detected, &segments);
+         for s in &mut segments {
+@@ -329,7 +341,15 @@ impl BatchSession {
+                 if !Lane::speech(gate, pcm) {
+                     return Ok(vec![]);
+                 }
++                let started = Instant::now();
+                 let (mut segments, _) = decode(pcm, pcm, lang)?;
++                journal(|| {
++                    format!(
++                        "apercu fenetre={} ms={:.3}",
++                        pcm.len(),
++                        started.elapsed().as_secs_f64() * 1000.0
++                    )
++                });
+                 normalize_window_timestamps(&mut segments, pcm.len());
+                 for s in &mut segments {
+                     s.start_time += offset;
+diff --git a/app/src/engine/batch_windows.rs b/app/src/engine/batch_windows.rs
+index 65d6d2c8..9dc66005 100644
+--- a/app/src/engine/batch_windows.rs
++++ b/app/src/engine/batch_windows.rs
+@@ -131,6 +131,24 @@ fn empty_preview(offset: f64) -> TranscriptionSegment {
+     }
+ }
+ 
++/// Trial build only. `SOUFFLE_ESSAI_SANS_DECOUPAGE=1` keeps the whole sound
++/// for one decode at flush: no cut and no preview.
++pub(super) fn whole_sound() -> bool {
++    static ON: std::sync::LazyLock<bool> = std::sync::LazyLock::new(|| {
++        std::env::var("SOUFFLE_ESSAI_SANS_DECOUPAGE").is_ok_and(|v| v == "1")
++    });
++    *ON
++}
++
++/// Trial build only. `SOUFFLE_ESSAI_JOURNAL=1` describes each decode on stderr.
++pub(super) fn journal(line: impl FnOnce() -> String) {
++    static ON: std::sync::LazyLock<bool> =
++        std::sync::LazyLock::new(|| std::env::var("SOUFFLE_ESSAI_JOURNAL").is_ok_and(|v| v == "1"));
++    if *ON {
++        eprintln!("essai {}", line());
++    }
++}
++
+ const MIN_CUT_SAMPLES: usize = SAMPLE_RATE as usize * 4;
+ const MAX_CUT_SAMPLES: usize = SAMPLE_RATE as usize * 7;
+ 
+diff --git a/app/src/engine/cohere.rs b/app/src/engine/cohere.rs
+index 70ec1598..6849fc8d 100644
+--- a/app/src/engine/cohere.rs
++++ b/app/src/engine/cohere.rs
+@@ -110,6 +110,16 @@ fn decode_window(
+     let mut audio = vec![0.0; pause];
+     audio.extend_from_slice(&window[span.clone()]);
+     audio.resize((audio.len() + pause).max(MIN_INFERENCE_SAMPLES), 0.0);
++    super::batch_windows::journal(|| {
++        format!(
++            "audio fenetre={} debut={} fin={} pause={} donne={}",
++            window.len(),
++            span.start,
++            span.end,
++            pause,
++            audio.len()
++        )
++    });
+     let text = decode(&audio)?;
+ 
+     if crate::debug::transcription_debug_enabled() {
+diff --git a/app/src/engine/parakeet.rs b/app/src/engine/parakeet.rs
+index f69a5e3d..65fcf633 100644
+--- a/app/src/engine/parakeet.rs
++++ b/app/src/engine/parakeet.rs
+@@ -90,8 +90,18 @@ fn decode_window(
+     let pause = if said_alone { PAUSE_SAMPLES } else { 0 };
+ 
+     let mut audio = vec![0.0; pause];
+-    audio.extend_from_slice(&window[span]);
++    audio.extend_from_slice(&window[span.clone()]);
+     audio.resize((audio.len() + pause).max(MIN_INFERENCE_SAMPLES), 0.0);
++    super::batch_windows::journal(|| {
++        format!(
++            "audio fenetre={} debut={} fin={} pause={} donne={}",
++            window.len(),
++            span.start,
++            span.end,
++            pause,
++            audio.len()
++        )
++    });
+     let result = decode(audio)?;
+     // A final full stop can be timed inside the added silence.
+     let window_time = |decoded: f32| {
+diff --git a/app/src/engine/whisper.rs b/app/src/engine/whisper.rs
+index 15c566e5..811ed3fd 100644
+--- a/app/src/engine/whisper.rs
++++ b/app/src/engine/whisper.rs
+@@ -179,6 +179,14 @@ impl WhisperEngine {
+         else {
+             return Ok((vec![], None));
+         };
++        super::batch_windows::journal(|| {
++            format!(
++                "audio fenetre={} debut={} pause=0 donne={}",
++                window.len(),
++                (lead_seconds * f64::from(WHISPER_SAMPLE_RATE)).round(),
++                audio.len()
++            )
++        });
+ 
+         let mut state = model
+             .ctx
+@@ -210,6 +218,7 @@ impl WhisperEngine {
+         }
+ 
+         params.set_language(Some(language.code));
++        super::batch_windows::journal(|| format!("langue langue={}", language.code));
+ 
+         state
+             .full(params, &audio)
+@@ -233,6 +242,7 @@ impl WhisperEngine {
+ 
+             let no_speech = seg.no_speech_probability();
+             if no_speech > NO_SPEECH_PROB_THRESHOLD {
++                super::batch_windows::journal(|| format!("rejet no_speech={no_speech:.3}"));
+                 continue;
+             }
+ 

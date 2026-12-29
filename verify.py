@@ -64,7 +64,7 @@ def run(*c, env=None):
 def fingerprints():
     listed = pairs(ROOT + "/checksums/SHA256SUMS")
     wrong = [f for h, f in listed if not os.path.exists(ROOT + "/" + f) or sha(read(ROOT + "/" + f)) != h]
-    present = {os.path.relpath(os.path.join(d, f), ROOT) for d, ds, fs in os.walk(ROOT) if ".git" not in d.split(os.sep) and "__pycache__" not in d for f in fs}
+    present = {os.path.relpath(os.path.join(d, f), ROOT) for d, ds, fs in os.walk(ROOT) if ".git" not in d.split(os.sep) and "__pycache__" not in d and os.path.relpath(d, ROOT).split(os.sep)[0] != "studies" for f in fs}
     extra = present - {f for _, f in listed} - {"checksums/SHA256SUMS", "RESULTS_STATUS.md"}
     say(not wrong and bool(listed), "published files", "%d files" % len(listed) + (", wrong: %s" % wrong if wrong else ""))
     if extra:

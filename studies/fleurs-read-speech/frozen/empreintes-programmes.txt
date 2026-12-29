@@ -1,0 +1,4 @@
+d0da530f36c025e765326378245f0a9d7790e1a15443a41ad7c3388d48b4d0a0  souffle
+2317428083b61917cb0d32b2c6d0e051ae88ebea979d5cd0a02fff5949b3335b  outil-banc
+fb455915f0ab98c7c0c569033dfc55755256c877ef778d3289218ef87cbcaa56  ../Frameworks/libonnxruntime.dylib
+a35ebf52fd3ce5f1469b2a36158dba761bc47b973ea3382b3186ca15b1f5af28  ../Resources/resources/silero_vad_v4.onnx

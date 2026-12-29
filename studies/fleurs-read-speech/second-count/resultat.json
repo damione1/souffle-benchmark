@@ -1,0 +1,234 @@
+{
+  "es": {
+    "parakeet-ultra": {
+      "fautes": 1010,
+      "mots": 23237
+    },
+    "whisper-turbo": {
+      "fautes": 1272,
+      "mots": 23237
+    },
+    "nano": {
+      "fautes": 867,
+      "mots": 23237
+    },
+    "parakeet-v3-nouveau": {
+      "fautes": 1343,
+      "mots": 23237
+    },
+    "whisper-q5": {
+      "fautes": 1324,
+      "mots": 23237
+    }
+  },
+  "uk": {
+    "parakeet-ultra": {
+      "fautes": 945,
+      "mots": 14134
+    },
+    "whisper-turbo": {
+      "fautes": 1405,
+      "mots": 14134
+    },
+    "whisper-q5": {
+      "fautes": 1431,
+      "mots": 14134
+    },
+    "parakeet-v3-nouveau": {
+      "fautes": 1079,
+      "mots": 14134
+    }
+  },
+  "pl": {
+    "parakeet-v3-nouveau": {
+      "fautes": 1338,
+      "mots": 14349
+    },
+    "parakeet-ultra": {
+      "fautes": 1174,
+      "mots": 14349
+    },
+    "nano": {
+      "fautes": 1080,
+      "mots": 14349
+    },
+    "whisper-q5": {
+      "fautes": 1413,
+      "mots": 14349
+    },
+    "whisper-turbo": {
+      "fautes": 1384,
+      "mots": 14349
+    }
+  },
+  "en": {
+    "whisper-turbo": {
+      "fautes": 929,
+      "mots": 14368
+    },
+    "gigaam": {
+      "fautes": 930,
+      "mots": 14368
+    },
+    "kyutai-2.6b-en": {
+      "fautes": 737,
+      "mots": 14368
+    },
+    "parakeet-ultra": {
+      "fautes": 915,
+      "mots": 14368
+    },
+    "kyutai-1b": {
+      "fautes": 1264,
+      "mots": 14368
+    },
+    "nano": {
+      "fautes": 779,
+      "mots": 14368
+    },
+    "parakeet-v3-nouveau": {
+      "fautes": 1272,
+      "mots": 14368
+    },
+    "whisper-q5": {
+      "fautes": 948,
+      "mots": 14368
+    }
+  },
+  "pt-BR": {
+    "nano": {
+      "fautes": 986,
+      "mots": 21297
+    },
+    "whisper-q5": {
+      "fautes": 1645,
+      "mots": 21297
+    },
+    "parakeet-v3-nouveau": {
+      "fautes": 1362,
+      "mots": 21297
+    },
+    "parakeet-ultra": {
+      "fautes": 1142,
+      "mots": 21297
+    },
+    "whisper-turbo": {
+      "fautes": 1443,
+      "mots": 21297
+    }
+  },
+  "fr": {
+    "whisper-turbo": {
+      "fautes": 1422,
+      "mots": 16902
+    },
+    "whisper-q5": {
+      "fautes": 1395,
+      "mots": 16902
+    },
+    "parakeet-ultra": {
+      "fautes": 1113,
+      "mots": 16902
+    },
+    "parakeet-v3-nouveau": {
+      "fautes": 1418,
+      "mots": 16902
+    },
+    "kyutai-1b": {
+      "fautes": 2165,
+      "mots": 16902
+    },
+    "nano": {
+      "fautes": 1045,
+      "mots": 16902
+    }
+  },
+  "it": {
+    "parakeet-ultra": {
+      "fautes": 826,
+      "mots": 20633
+    },
+    "whisper-q5": {
+      "fautes": 1226,
+      "mots": 20633
+    },
+    "nano": {
+      "fautes": 651,
+      "mots": 20633
+    },
+    "parakeet-v3-nouveau": {
+      "fautes": 980,
+      "mots": 20633
+    },
+    "whisper-turbo": {
+      "fautes": 1228,
+      "mots": 20633
+    }
+  },
+  "de": {
+    "whisper-turbo": {
+      "fautes": 1665,
+      "mots": 18542
+    },
+    "parakeet-ultra": {
+      "fautes": 1018,
+      "mots": 18542
+    },
+    "whisper-q5": {
+      "fautes": 1672,
+      "mots": 18542
+    },
+    "nano": {
+      "fautes": 860,
+      "mots": 18542
+    },
+    "parakeet-v3-nouveau": {
+      "fautes": 1409,
+      "mots": 18542
+    }
+  },
+  "ru": {
+    "whisper-q5": {
+      "fautes": 1525,
+      "mots": 14945
+    },
+    "parakeet-ultra": {
+      "fautes": 1198,
+      "mots": 14945
+    },
+    "parakeet-v3-nouveau": {
+      "fautes": 1253,
+      "mots": 14945
+    },
+    "gigaam": {
+      "fautes": 659,
+      "mots": 14945
+    },
+    "whisper-turbo": {
+      "fautes": 1546,
+      "mots": 14945
+    }
+  },
+  "nl": {
+    "whisper-turbo": {
+      "fautes": 578,
+      "mots": 8287
+    },
+    "parakeet-ultra": {
+      "fautes": 597,
+      "mots": 8287
+    },
+    "whisper-q5": {
+      "fautes": 583,
+      "mots": 8287
+    },
+    "nano": {
+      "fautes": 452,
+      "mots": 8287
+    },
+    "parakeet-v3-nouveau": {
+      "fautes": 657,
+      "mots": 8287
+    }
+  }
+}
